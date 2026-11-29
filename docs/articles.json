@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T15:45:23.218715+09:00",
+ "updated_at": "2026-11-30T05:14:29.063492+09:00",
  "categories": [
   "収納・整理",
   "キッチン",
@@ -27,41 +27,41 @@
   "国内"
  ],
  "digest": {
-  "generated_at": "2026-11-29T15:47:24.568812+09:00",
+  "generated_at": "2026-11-30T05:15:48.262466+09:00",
   "days": 3,
   "period": "11月28日〜11月29日",
   "count": 45,
-  "new_count": 12,
-  "use_count": 33,
-  "overview": "100円ショップや3COINSなどの新商品や、収納・掃除・インテリアなどでの具体的な活用術を伝える記事が集まっています。",
-  "new": "3COINSの防災スヌードや財布、セリアのキャラクター文具や刺しゅうクロス、ダイソーのトレカケースなどの新作が紹介されています。",
-  "use": "セリアのノートや綿棒ケース、ダイソーの発泡ブロックや掃除グッズなど、日常の収納や汚れ落としに役立つ工夫が語られています。",
+  "new_count": 13,
+  "use_count": 32,
+  "overview": "110円から330円を中心とするダイソー、セリア、キャンドゥ、3COINSなどの便利グッズや新作雑貨について、収納術や掃除での具体的な活用法が多数紹介されている。",
+  "new": "3COINSのくまリボン柄ブランケットや土鍋、ダイソーのフリクションカーや推し活トレカケースなど、季節の防寒具や実用的な新作の発売が注目されている。",
+  "use": "カプセルトイやバッグを浮かせてすっきりと飾る収納術や、保存容器のヌルヌルを落とす掃除グッズ、旅行や雨対策での便利な使い方が詳しく取り上げられている。",
   "points": [
    {
-    "title": "浮かすバッグ収納",
-    "body": "セリアのアイテムを使ってバッグの床置きを防ぎ、すっきりと浮かせて収納する便利な工夫が紹介されています。"
+    "title": "フタがお椀になる土鍋",
+    "body": "3COINSの「フタがお椀になる土鍋」は一人暮らしの鍋料理にちょうどよいサイズで、フタがそのままお椀として使えるため洗い物が減り家事の時短につながると話題になっている。"
    },
    {
-    "title": "鍋と兼用できる土鍋",
-    "body": "3COINSのフタがお椀になる土鍋は、一人暮らしの鍋料理にちょうどよく、洗い物が減るため家事の時短につながると話題です。"
+    "title": "カプセルトイ収納ケース",
+    "body": "キャンドゥのカプセルトイディスプレイケースが好評で、コレクションをきれいに飾ることができ、使い勝手の良さから複数買いする人もいる優秀なアイテムとして紹介されている。"
    },
    {
-    "title": "缶バッジカバーの改良",
-    "body": "ダイソーの透明缶バッジカバーで氷レジンシェイカーを作った際の破れやオイル漏れを防ぐ、構造の改良手順が紹介されています。"
+    "title": "透明缶バッジカバー",
+    "body": "ダイソーの透明缶バッジカバーで氷レジンシェイカーを作るとカバーが破れベビーオイルが漏れる問題が発生し、原因を検証して構造を改良する手順が紹介されている。"
    }
   ],
   "keywords": [
    "ダイソー",
    "セリア",
    "3COINS",
-   "収納",
-   "文具"
+   "キャンドゥ",
+   "収納"
   ]
  },
  "things": [
   {
    "name": "ポーチ",
-   "count": 6
+   "count": 5
   },
   {
    "name": "ワイヤレススピーカー",
@@ -81,10 +81,6 @@
   },
   {
    "name": "グッズ",
-   "count": 3
-  },
-  {
-   "name": "バッグ",
    "count": 3
   },
   {
@@ -149,6 +145,10 @@
   },
   {
    "name": "バスケット",
+   "count": 2
+  },
+  {
+   "name": "バッグ",
    "count": 2
   },
   {
@@ -252,7 +252,6 @@
   "ヨッパン・100均紹介",
   "ヨムーノ",
   "ライブドアニュース",
-  "リアルエコノミー",
   "円谷プロ公式サイト",
   "前橋新聞-mebuku",
   "千葉テレビ放送",
@@ -269,6 +268,81 @@
  ],
  "count": 402,
  "items": [
+  {
+   "id": "fba703a5bd7211fc",
+   "url": "https://note.com/sato391/n/naaf1a4154e82",
+   "title_original": "【韓国・ソウルで格安長期滞在】最小限の生活空間コシウォンでの暮らし",
+   "source": "note #ダイソー",
+   "image": "https://assets.st-note.com/production/uploads/images/342477322/rectangle_large_type_2_3a21e0f12866d8886de025dc0e7f448d.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-11-29T13:49:08+00:00",
+   "title_ja": "ダイソーで揃えるソウルの格安生活必需品",
+   "summary_ja": "ソウルの格安賃貸『コシウォン』で、ベッドや冷蔵庫は備え付けられているが、その他の生活必需品は現地のダイソーでその日に揃えた様子をレポート。",
+   "category": "インテリア・季節",
+   "axis": "use",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "d495ddf31f3c1a94",
+   "url": "https://note.com/koreiijan/n/n382fac48bd7f",
+   "title_original": "【知らなきゃ損】100均で見つけたらチェックしたい！便利グッズ10選",
+   "source": "note #100均",
+   "image": "https://assets.st-note.com/production/uploads/images/342461083/rectangle_large_type_2_d20792b96e382e7bf75ce56d9d36712b.jpg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-11-29T13:41:27+00:00",
+   "title_ja": "100円ショップの便利グッズ10選を紹介",
+   "summary_ja": "ダイソー公式通販で見つけた、キッチンやスマホ周りで役立つ便利グッズ10点を紹介。例として、味付けたまごメーカーなど、110円（税込）でも高機能な商品が揃う。",
+   "category": "キッチン",
+   "axis": "use",
+   "things": [
+    "味付けたまごメーカー"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "995f818a15e596db",
+   "url": "https://www.youtube.com/watch?v=WbeABSlYp_g",
+   "title_original": "【ダイソー購入品】カバンなどに付けておくと超便利！ダイソーのアイデアキーホルダー4選！！",
+   "source": "100円ショップの気になる一品（ヒャッキニ）",
+   "image": "https://i4.ytimg.com/vi/WbeABSlYp_g/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-11-29T10:00:35+00:00",
+   "title_ja": "ダイソーのアイデアキーホルダー4選と活用法",
+   "summary_ja": "ダイソーで購入できるパズルキーホルダー、チャームキーホルダー、カプセルケースキーホルダー、ルーペキーホルダーの4商品を紹介。使い方次第で鍵や小物の管理が便利になる。",
+   "category": "ファッション・小物",
+   "axis": "use",
+   "things": [
+    "パズルキーホルダー",
+    "チャームキーホルダー",
+    "カプセルケースキーホルダー",
+    "ルーペキーホルダー"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "7403cf1ab03c1d3d",
+   "url": "https://www.youtube.com/watch?v=tZHLK7nyHLk",
+   "title_original": "【100均】待ってました！思わず即カゴ入れたアイテム！【ダイソー／DAISO】",
+   "source": "まんまるなライフ",
+   "image": "https://i1.ytimg.com/vi/tZHLK7nyHLk/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-11-29T10:00:07+00:00",
+   "title_ja": "ダイソー新作レンジ鍋と便利グッズ紹介",
+   "summary_ja": "ダイソーとセリアの新商品を紹介。レンジ鍋は余った食材を入れ電子レンジで加熱するだけで1人分の料理が作れ、ケーブルホルダーや鍋蓋マルチスタンドも実演して便利さをアピールしています。",
+   "category": "キッチン",
+   "axis": "new",
+   "things": [
+    "レンジ鍋",
+    "ケーブルホルダー",
+    "鍋蓋マルチスタンド"
+   ],
+   "importance": 4
+  },
   {
    "id": "50877b8f5f958e1c",
    "url": "http://www.excite.co.jp/news/article/Allabout_134686",
@@ -483,6 +557,25 @@
     "ワイヤーネット"
    ],
    "importance": 3
+  },
+  {
+   "id": "3f9762cc5f44771a",
+   "url": "https://note.com/navy_moco1170/n/n4bf83cbc98de",
+   "title_original": "にわかな抹茶道（まっちゃみち） #1｜3COINSの抹茶碗と、譲り受けた茶筅",
+   "source": "note #3COINS",
+   "image": "https://assets.st-note.com/production/uploads/images/342174972/rectangle_large_type_2_034d39b9c677df4291eb43e14b9d88ae.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-11-29T01:44:50+00:00",
+   "title_ja": "3COINSの抹茶碗と茶筅を紹介",
+   "summary_ja": "3COINSで販売されている抹茶碗と、譲り受けた茶筅を使い、抹茶道を始めた様子をレポート。手軽に本格的な抹茶体験ができる点を紹介しています。",
+   "category": "キッチン",
+   "axis": "new",
+   "things": [
+    "抹茶碗",
+    "茶筅"
+   ],
+   "importance": 2
   },
   {
    "id": "17c62755783eb6da",
@@ -7313,94 +7406,6 @@
    "axis": "use",
    "things": [
     "時計付きペンスタンド"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "f0d589e0ebb8f860",
-   "url": "https://hochi.news/articles/pub_mic_251918.html",
-   "title_original": "100均で買ったらドンピシャ！ちょこっと使いにちょうどいい！旅行にも便利なお手頃バッグ3選",
-   "source": "スポーツ報知",
-   "image": "https://hochi.news/images/publisher/pub_mic_01/2026/11/21/pub_mic_251918/cover.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-11-21T02:00:00+00:00",
-   "title_ja": "100円ショップの旅行や日常使いに便利な手頃なバッグおすすめ3選",
-   "summary_ja": "100円ショップで購入できる、ちょっとした外出や旅行のサブバッグとして活躍する手頃なバッグを3つ紹介しています。手軽に買える価格でありながら、用途に合わせて使い分けられる利便性の高さが魅力のアイテムです。",
-   "category": "ファッション・小物",
-   "axis": "use",
-   "things": [
-    "バッグ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "4b35a7961677b1c7",
-   "url": "https://hre-net.com/keizai/ryutu/96030",
-   "title_original": "「DAISO」「THREEPPY」「Standard Products」の3ブランドコラボ、北見市初登場",
-   "source": "リアルエコノミー",
-   "image": "https://hre-net.com/wordpress/wp-content/uploads/2026/11/20261119_125827.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-11-21T01:00:00+00:00",
-   "title_ja": "ダイソー・THREEPPY・Standard Productsの3ブランド複合店が北見市に初出店",
-   "summary_ja": "ダイソー、THREEPPY、Standard Productsの3つのブランドが1つに集結した複合店舗が北海道北見市に初めてオープンします。100円ショップの定番商品から300円を中心とした生活雑貨まで幅広く揃う注目のお店です。",
-   "category": "お店・ブランド",
-   "axis": "new",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "1460a4ee7ceb8a94",
-   "url": "https://article.auone.jp/78af7518-0c95-4820-a8b7-a233f7aa38de",
-   "title_original": "「他のグッズとぶつからないので安心」3COINSの“缶バッジが入る小分けケース”が推し活収納に便利。8個入り330円で中身もひと目でわかる",
-   "source": "au Webポータル",
-   "image": "https://portal.auone.jp/media/thumbnails/2026/11/21/https___news_allabout_co_jp_articles_o_134042__w640.webp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-11-21T00:10:00+00:00",
-   "title_ja": "3COINSの缶バッジが入る小分けケースが推し活収納に活躍",
-   "summary_ja": "3COINSで販売されている「缶バッジが入る小分けケース」は8個入りで330円です。ケースに入れることで他のグッズとぶつからずに保管でき、透明で中身がひと目でわかるため、推し活グッズの整理や収納に重宝します。",
-   "category": "収納・整理",
-   "axis": "use",
-   "things": [
-    "缶バッジが入る小分けケース"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "413048efa27a212e",
-   "url": "https://diamond.jp/articles/-/403726",
-   "title_original": "【3COINS】カードや診察券が30枚入った！プードルみたいな“ふわもこミニポーチ”可愛すぎて毎日持ち歩いてる！「発売日にGET」「可愛くて便利」「購入して良かった」《購入レビュー》",
-   "source": "ダイヤモンド・オンライン",
-   "image": "https://dol.ismcdn.jp/mwimgs/9/c/-/img_9c6a3679b38a1fb1d6d5f74219a2bca6138415.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-11-21T00:00:00+00:00",
-   "title_ja": "3COINSのふわもこミニポーチはカードや診察券の収納に便利",
-   "summary_ja": "3COINSのふわふわとした質感のミニポーチは、カードや診察券を約30枚収納できるアイテムです。見た目が可愛らしく持ち運びやすいデザインで、日常的な整理や外出時の持ち出しに役立ちます。",
-   "category": "ファッション・小物",
-   "axis": "use",
-   "things": [
-    "ミニポーチ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "90967a481f9ba346",
-   "url": "https://news.nicovideo.jp/watch/nw20018076?news_ref=search_search",
-   "title_original": "ダイソーで220円のポーチ→底に穴を1つ開けると…… 目からウロコのアイデアに「頭いい」「マネさせていただきます」",
-   "source": "ニコニコニュース",
-   "image": "",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-11-20T23:45:45+00:00",
-   "title_ja": "ダイソーの220円ポーチに穴を開けるアレンジ活用法が話題",
-   "summary_ja": "ダイソーで販売されている220円のポーチの底に穴を1つ開けて活用するアイデアが紹介されています。少し工夫を加えるだけで使い勝手が向上し、日常の利便性を高める工夫として注目を集めています。",
-   "category": "ファッション・小物",
-   "axis": "use",
-   "things": [
-    "ポーチ"
    ],
    "importance": 3
   },
