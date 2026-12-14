@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T21:46:02.559685+09:00",
+ "updated_at": "2026-12-14T16:33:57.839538+09:00",
  "categories": [
   "収納・整理",
   "キッチン",
@@ -27,27 +27,27 @@
   "国内"
  ],
  "digest": {
-  "generated_at": "2026-12-13T21:48:47.399288+09:00",
+  "generated_at": "2026-12-14T16:34:12.531355+09:00",
   "days": 3,
-  "period": "12月12日〜12月13日",
+  "period": "12月12日〜12月14日",
   "count": 45,
-  "new_count": 12,
-  "use_count": 33,
-  "overview": "ダイソーやセリア、3COINSなどの商品を活用した大掃除や収納術、新作のスマホグッズやインテリア小物の紹介が広く注目されています。",
-  "new": "ダイソーやセリア、3COINSから、スマホ関連のガジェットやトイレ収納ケース、水引デザインのボトル飾りなどが新たに登場しています。",
-  "use": "ダイソーやセリアの収納・掃除グッズを活用して、車内やポーチの中身を整理したり、年末の大掃除をラクにする工夫が紹介されています。",
+  "new_count": 11,
+  "use_count": 34,
+  "overview": "ダイソー、セリア、3COINSなどの収納グッズや掃除アイテムを使った具体的なアイデアや、新しい便利グッズの発売情報が多数語られています。",
+  "new": "3COINSのボードゲームやトイレ収納ケース、ダイソーの変形スプーンやMagSafe対応ステッカーなど、各店の新作アイテムが紹介されています。",
+  "use": "ダイソーの漫画本収納やセリアのS字フックによる車内整理など、身の回りの小物をすっきり片付ける具体的な活用法が多く取り上げられています。",
   "points": [
    {
-    "title": "ダイソーの大掃除グッズ",
-    "body": "ダイソーのダブルメッシュクロスなど、年末の部屋のお手入れや大掃除の作業をラクにしてくれる550円以下のお掃除グッズが複数紹介されています。"
+    "title": "マルチ小物入れポーチ",
+    "body": "3COINSのマルチ小物入れポーチは、通帳や薬の小分け、レシートや書類の整理に役立ち、ポーチをいくつも持たずにすむと評判です。"
    },
    {
-    "title": "セリアの車内収納アイデア",
-    "body": "セリアのS字フックやフックを車のバーに掛けて使うことで、車内のゴミ処理などの困りごとを解決し快適な空間にする方法が紹介されています。"
+    "title": "車内のS字フック活用",
+    "body": "セリアのS字フックを使って車内のゴミ処理などの困りごとを解決し、使い勝手を良くする快適な活用アイデアが紹介されています。"
    },
    {
-    "title": "3COINSのマルチポーチ",
-    "body": "3COINSのマルチ小物入れポーチが、通帳や薬の小分け、家計管理、レシートや書類の整理に役立つと評判になっています。"
+    "title": "ミニトートバッグチャーム",
+    "body": "ダイソーのミニトートバッグチャームは鍵や定期券、お金をまとめて収納でき、バッグの中で探す手間が省ける便利グッズとして使われています。"
    }
   ],
   "keywords": [
@@ -55,7 +55,7 @@
    "セリア",
    "3COINS",
    "収納",
-   "大掃除"
+   "掃除"
   ]
  },
  "things": [
@@ -275,6 +275,72 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "fc6bc81097d4e4d0",
+   "url": "https://note.com/keen_gecko2474/n/nf067db7a7222",
+   "title_original": "【メルカリ副業・せどり】ダイソー・セリアで少額から始める100均仕入れ！私の仕入れの脳内すべてお見せします！リサーチから販売まで完全ガイド",
+   "source": "note #100均",
+   "image": "https://assets.st-note.com/img/1797165230-WcEu2yjQD0Lb5aPGFof6eNSU.png",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-14T04:51:08+00:00",
+   "title_ja": "ダイソー・セリアで始める100均仕入れガイド",
+   "summary_ja": "ダイソーやセリアで低価格商品を仕入れ、メルカリで転売する手順をリサーチから販売まで詳しく解説。副業初心者でも少額から始められるポイントを紹介します。実際に使える商品例や注意点も併せて解説。",
+   "category": "お店・ブランド",
+   "axis": "use",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "8361df7acc72ab36",
+   "url": "https://note.com/ozora_lab/n/n6709a53adeb3",
+   "title_original": "【ボドゲ話題帖 第34回】3COINSの新ボードゲームが12月19日発売｜ボードゲーム｜3COINS｜プチプラ｜年末年始",
+   "source": "note #3COINS",
+   "image": "https://assets.st-note.com/img/1797221376-wOhZp43L95UvATMf7SyQGjdV.png",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-14T04:10:28+00:00",
+   "title_ja": "3COINSの新ボードゲームが12月19日発売",
+   "summary_ja": "3COINSで12月19日に発売される新作ボードゲームを紹介。プチプラで手軽に楽しめる年末年始のレジャー向け商品で、家族や友人と遊べる内容が期待されています。",
+   "category": "その他",
+   "axis": "new",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "03bc4bd11e3b6e75",
+   "url": "https://note.com/kbizlab/n/na4a7fce31f19",
+   "title_original": "韓国DAISO売上4.5兆ウォン、売価から決める商品企画",
+   "source": "note #ダイソー",
+   "image": "https://assets.st-note.com/production/uploads/images/344589923/rectangle_large_type_2_16dc66d176fff8511271eccf35ebe09f.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-14T03:47:54+00:00",
+   "title_ja": "韓国DAISO、売価先行の企画手法で売上4.5兆ウォンに",
+   "summary_ja": "韓国のダイソーは、先に売価を設定しそれに合わせた商品を開発する『売価先行』の企画手法を採用し、2015年の売上1兆ウォンから約4倍の4.5兆ウォンへと成長させたと報告しています。価格設定の新しい考え方が示されています。",
+   "category": "お店・ブランド",
+   "axis": "use",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "b837f84eeabae8d1",
+   "url": "https://note.com/lucky_wren8838/n/neefe0f1838ab",
+   "title_original": "誰にでもできる簡単ジャンクジャーナル 2",
+   "source": "note #セリア",
+   "image": "https://assets.st-note.com/production/uploads/images/349425143/rectangle_large_type_2_1a9340549bbf62ff3c2287e584a5cfde.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-14T02:48:16+00:00",
+   "title_ja": "セリアの材料で作るジャンクジャーナルの制作風景",
+   "summary_ja": "セリアで購入できるアイテムなどを活用したジャンクジャーナルの2冊目の制作過程を紹介しているブログ記事。手作りの楽しさやアイデアの参考に役立つ内容となっている。",
+   "category": "文具・手帳",
+   "axis": "use",
+   "things": [
+    "ジャンクジャーナル"
+   ],
+   "importance": 2
+  },
   {
    "id": "89f8f31d9dd823f1",
    "url": "https://note.com/lalalog/n/n8d179ad7e18c",
@@ -525,7 +591,7 @@
    "url": "http://www.excite.co.jp/news/article/Grape_2390736",
    "title_original": "セリアのフック、車の『バー』に掛けるだけ！ 車内が快適になる3つの活用術がこちら",
    "source": "Excite エキサイト",
-   "image": "",
+   "image": "https://s.eximg.jp/exnews/feed/Grape/8b/Grape_2390736/Grape_2390736_1.jpg",
    "media": "news",
    "region": "国内",
    "published": "2026-12-13T08:20:00+00:00",
@@ -602,7 +668,7 @@
    "url": "http://www.excite.co.jp/news/article/Grape_lifehack100yenshop2390685",
    "title_original": "ダイソーで買った『半透明ケース』 思わぬ活躍の場に「外出先で助かる」「半透明なのも便利」",
    "source": "Excite エキサイト",
-   "image": "",
+   "image": "https://s.eximg.jp/exnews/feed/Grape/44/Grape_lifehack100yenshop2390685/Grape_lifehack100yenshop2390685_1.jpg",
    "media": "news",
    "region": "国内",
    "published": "2026-12-13T07:30:00+00:00",
@@ -1551,6 +1617,27 @@
     "ブックエンド",
     "マグネットフック",
     "クッションゴム"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "6c922645e168615d",
+   "url": "https://www.youtube.com/watch?v=eWIbyxjng8U",
+   "title_original": "【100均】すごいの出てた！大満足な新商品から便利グッズ10選｜ダイソー・セリア",
+   "source": "おもち100均マニア",
+   "image": "https://i2.ytimg.com/vi/eWIbyxjng8U/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-11T12:21:32+00:00",
+   "title_ja": "ダイソーとセリアで見つけた便利なおすすめ新商品10選",
+   "summary_ja": "ダイソーやセリアで展開されている便利な新商品を10個紹介している。ラチェットツールセットや懐中電灯、汚れ磨き消しゴム、スープジャーなど、実際に使って大満足だったアイテムが多数登場する。",
+   "category": "その他",
+   "axis": "new",
+   "things": [
+    "ラチェットツールセット",
+    "懐中電灯",
+    "汚れ磨き消しゴム",
+    "スープジャー"
    ],
    "importance": 4
   },
@@ -7340,93 +7427,6 @@
    "axis": "use",
    "things": [],
    "importance": 3
-  },
-  {
-   "id": "2458cb1a9e53b772",
-   "url": "https://note.com/nemurisugi/n/n9333a7bb1b87",
-   "title_original": "うさぎのあみぐるみ 編み図（簡易版）｜ダイソーのレース糸で編む",
-   "source": "note #ダイソー",
-   "image": "https://assets.st-note.com/img/1796269815-tDAbGuan2V7KqcE9TORwfz1v.jpg",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-03T03:59:48+00:00",
-   "title_ja": "ダイソーのレース糸で編むうさぎのあみぐるみ編み図",
-   "summary_ja": "ダイソーのレース糸を使用した、うさぎのあみぐるみの作り方と編み図を紹介するブログ記事です。ハンドメイドの楽しさや具体的な編み方の手順を分かりやすくまとめています。",
-   "category": "その他",
-   "axis": "use",
-   "things": [
-    "レース糸",
-    "あみぐるみ"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "3e8d43f5f1444439",
-   "url": "https://trilltrill.jp/articles/5235683",
-   "title_original": "＜サッと挟むだけ＞でシャレる♡【3COINS新作】『主役級ヘアクリップ』が推せるッ！",
-   "source": "TRILL",
-   "image": "https://media.trilltrill.jp/articles/5235683/featured-image.31a4be588134f61a6449018eb37dfff7?w=1200",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-03T03:20:00+00:00",
-   "title_ja": "3COINSの主役級ヘアクリップの新作が登場",
-   "summary_ja": "3COINSから、挟むだけで簡単におしゃれなヘアアレンジを楽しめる新作のヘアクリップが登場しました。日々のコーディネートのアクセントとして活躍する注目のアイテムです。",
-   "category": "ファッション・小物",
-   "axis": "new",
-   "things": [
-    "ヘアクリップ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "d5b451f5a49da5e4",
-   "url": "https://mdpr.jp/other/4887613",
-   "title_original": "「黙ってりゃ100均ってバレる気しない…」「200円でも安い！」高見えシンプルインテリア",
-   "source": "モデルプレス",
-   "image": "https://img-mdpr.freetls.fastly.net/article/xgPF/nm/xgPF18gyfQMm5c4s-ugyotd3kDVL5xJNvVo1sqfGxIk.jpg?width=700&disable=upscale&format=auto&quality=80",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-03T03:18:48+00:00",
-   "title_ja": "100均の高見えするシンプルなインテリアアイテム",
-   "summary_ja": "100円ショップで購入できる、安く見えない洗練されたデザインのシンプルなインテリアアイテムを紹介しています。手頃な価格でお部屋の雰囲気を手軽に変えられると話題の商品です。",
-   "category": "インテリア・季節",
-   "axis": "new",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "8ae818ad248c9e7b",
-   "url": "https://news.yahoo.co.jp/expert/articles/3cc83a806c1b46de7131b648f4d4ae7ec33e4d28",
-   "title_original": "【セリア】発案がすごい…持ち運びに便利！【100均】（akaneko715） - エキスパート",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/akaneko/02764568/title-1794533871615.jpeg?exp=10800",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-03T03:01:21+00:00",
-   "title_ja": "セリアの持ち運び便利アイテムが登場",
-   "summary_ja": "セリアで、持ち運びに便利な新しい発案が話題になっている商品が紹介されています。100円均一で手軽に利用できる点が注目です。通勤や旅行先での小物整理にも活躍し、使い勝手が評価されています。",
-   "category": "その他",
-   "axis": "new",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "4f520f967976d83c",
-   "url": "https://news.livedoor.com/article/detail/32966830",
-   "title_original": "【セリア】再販でやっと買えた人気アイテム！チャームも付けられる110円のType-C専用防塵キャップ",
-   "source": "ライブドアニュース",
-   "image": "",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-03T03:00:00+00:00",
-   "title_ja": "セリアのType-C専用防塵キャップが再販で登場",
-   "summary_ja": "セリアで売り切れ続出だった人気アイテム、Type-C専用防塵キャップが再販されました。110円という手頃な価格で、お気に入りのチャームを付けてカスタマイズすることも可能です。",
-   "category": "スマホ・ガジェット",
-   "axis": "new",
-   "things": [
-    "防塵キャップ"
-   ],
-   "importance": 4
   }
  ]
 }
