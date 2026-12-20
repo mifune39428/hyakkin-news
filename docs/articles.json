@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T02:04:18.102205+09:00",
+ "updated_at": "2026-12-21T06:20:04.490715+09:00",
  "categories": [
   "収納・整理",
   "キッチン",
@@ -27,27 +27,31 @@
   "国内"
  ],
  "digest": {
-  "generated_at": "2026-12-21T02:06:28.891140+09:00",
+  "generated_at": "2026-12-21T06:21:19.898122+09:00",
   "days": 3,
-  "period": "12月20日〜12月20日",
+  "period": "12月20日〜12月21日",
   "count": 45,
-  "new_count": 14,
-  "use_count": 31,
-  "overview": "12月20日に公開された45件の記事では、ダイソーやセリア、3COINSなどの100円ショップにおける年末の大掃除に役立つ掃除グッズや、手軽に試せるDIY術、アニメコラボをはじめとする新作アイテムの活用法が多数紹介されています。",
-  "new": "アニメのキャラクターグッズや文具、コスメ、収納用品などの多彩な新作が登場し、SNSなどで注目を集めています。",
-  "use": "エコバッグや布地を用いたボトルケースの自作をはじめ、身近なアイテムを収納や掃除に応用するアイデアが豊富です。",
+  "new_count": 13,
+  "use_count": 32,
+  "overview": "ダイソーやセリアなどの新作グッズの紹介や、インテリア、収納、掃除における具体的な活用アイデアを伝える記事が集まっています。",
+  "new": "ダイソーやセリアなどの新商品として、アニメグッズやコスメ、正月ミニチュア、便利ガジェットなどが続々と登場しています。",
+  "use": "エコバッグやボトルケースの手作り、ゴミ箱の浮かせ方、トイレのDIYや季節の掃除など、生活の工夫を凝らした実用的な活用術が多く語られています。",
   "points": [
    {
-    "title": "葬送のフリーレンのグッズ",
-    "body": "ダイソーからアニメ「葬送のフリーレン」の全8品が登場し、刺繍缶バッジ風ミラーやアクリルスタンド、ぬいぐるみキーホルダーなどが110円から販売されています。"
+    "title": "葬送のフリーレン",
+    "body": "ダイソーからアニメ葬送のフリーレンのグッズ全8品が発売され、アクリルスタンドやぬいぐるみキーホルダー、刺繍缶バッジ風ミラーなどが110円から展開されています。"
    },
    {
-    "title": "年末の大掃除に向けた清掃用品",
-    "body": "3COINSのオレンジオイルスポンジや、ダイソーの330円のトイレ用ハンドル、110円の洗面台用クリーナーなど、年末の汚れ対策に便利なアイテムが取り上げられています。"
+    "title": "おままごとセット",
+    "body": "ダイソーの新商品である光るキャンプおままごとセットには、電池で点灯するガスバーナーとキャンプライトが付属し、子どもの遊びやアウトドアで活用できます。"
    },
    {
-    "title": "収納や配線整理のDIYアイデア",
-    "body": "100円ショップのカーテン用フサカケを家電背面のコード固定やゴミ袋保持に応用したり、かもいフックでお風呂ドア上の収納を改善する活用法が紹介されています。"
+    "title": "ボトルケース作り",
+    "body": "100円ショップのエコバッグとカットクロスを組み合わせて、ペットボトルとテイクアウトカップを分けて収納できる仕切りポケット付きのボトルケースを手作りする工夫が紹介されています。"
+   },
+   {
+    "title": "カラーボックスDIY",
+    "body": "ダイソーの商品を活用して、中身が見えてしまうカラーボックスをすっきりと隠せるようにDIYし、見た目を美しく整理整頓するテクニックが紹介されています。"
    }
   ],
   "keywords": [
@@ -93,10 +97,6 @@
   },
   {
    "name": "ポーチ",
-   "count": 3
-  },
-  {
-   "name": "ワイヤレススピーカー",
    "count": 3
   },
   {
@@ -160,10 +160,6 @@
    "count": 2
   },
   {
-   "name": "ジャンクジャーナル",
-   "count": 2
-  },
-  {
    "name": "ステレオイヤホン",
    "count": 2
   },
@@ -208,7 +204,15 @@
    "count": 2
   },
   {
+   "name": "ラップ",
+   "count": 2
+  },
+  {
    "name": "ワイヤレスイヤホン",
+   "count": 2
+  },
+  {
+   "name": "ワイヤレススピーカー",
    "count": 2
   },
   {
@@ -294,6 +298,75 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "62fcab8afddc705e",
+   "url": "https://yomuno.jp/posts/145203",
+   "title_original": "この\"ブラック\"は完売前に絶対欲しい！【セリア】「今を逃したら1年後!?」「110円に見えないよ…」今まで見たことない3選",
+   "source": "ヨムーノ",
+   "image": "https://image.yomuno.jp/store/article/145203/header_image/large-bb4567bb26635f2a3c07cf2c0e78807c.jpeg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T21:01:00+00:00",
+   "title_ja": "セリアの売り切れ注意な黒いアイテム3選",
+   "summary_ja": "セリアで販売されている、110円とは思えないデザインのブラック系アイテム3選を紹介する記事。買い逃すと後悔しそうな注目の商品を取り上げています。",
+   "category": "インテリア・季節",
+   "axis": "new",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "31e56816d83782a2",
+   "url": "https://note.com/jazzy_okapi9919/n/ne25b40185f68",
+   "title_original": "ゴミ箱を浮かせる方法は？買って2年8か月の母の本音",
+   "source": "note #100均",
+   "image": "https://assets.st-note.com/production/uploads/images/352978631/rectangle_large_type_2_ed8b837aa3c13b9a1c9594b3d707fddc.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T20:11:53+00:00",
+   "title_ja": "セリアのアイテムを使ったゴミ箱の浮かせ方",
+   "summary_ja": "床掃除の手間を減らすため、ゴミ箱を浮かせて設置する方法について2年使用した感想を交えて紹介しているブログ記事。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "ゴミ箱"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "a6ef96ca3c267e1b",
+   "url": "https://note.com/tsbase/n/n5eb36d31029c",
+   "title_original": "ガンプラの仕分けトレイを比較：110円の小分けケースと1,089円の専用トレイ2個組",
+   "source": "note #セリア",
+   "image": "https://assets.st-note.com/production/uploads/images/352929936/rectangle_large_type_2_08b3366445c7d7b8676ebff7d4e6c6cf.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T19:46:45+00:00",
+   "title_ja": "セリアの小分けケースと専用トレイの比較",
+   "summary_ja": "ガンプラ制作時のパーツ紛失を防ぐため、110円の小分けケースと1,089円の専用トレイを比較して使い勝手を検証している記事。",
+   "category": "文具・手帳",
+   "axis": "use",
+   "things": [
+    "小分けケース",
+    "トレイ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "9727244c78b7cbae",
+   "url": "https://note.com/kurashi_plus21/n/nfe0edb152c25",
+   "title_original": "お金をかけずに、いい暮らし。今日から始める小さな節約。",
+   "source": "note #ダイソー",
+   "image": "https://assets.st-note.com/production/uploads/images/352966366/rectangle_large_type_2_47116934d905d82f403efb56af91c89f.jpg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T18:04:33+00:00",
+   "title_ja": "ダイソーの買い物で実践できる小さな節約術",
+   "summary_ja": "100円ショップでの買い物を例に挙げ、本当に必要かを見極めることや、単価で比較して選ぶといった今日から始められる節約のコツを紹介しているブログ記事。",
+   "category": "その他",
+   "axis": "use",
+   "things": [],
+   "importance": 3
+  },
   {
    "id": "9e121b079b8ddce4",
    "url": "https://news.yahoo.co.jp/articles/aae9d0f815f37290b32d0416273fcfe912eba201",
@@ -705,6 +778,24 @@
    "importance": 4
   },
   {
+   "id": "59a1983dbf0a7fbb",
+   "url": "https://topics.smt.docomo.ne.jp/article/grapee/trend/grapee-2394621",
+   "title_original": "ダイソーの『バッグハンガー』で悩み解決 収納スペースが広がる便利な活用法2選",
+   "source": "ｄメニューニュース",
+   "image": "https://img.topics.smt.news.goo.ne.jp/picture/grapee/m_grapee-2394621.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T08:25:00+00:00",
+   "title_ja": "ダイソー バッグハンガーで収納スペース拡大法",
+   "summary_ja": "ダイソーのバッグハンガーを使うと、バッグの形を保ちつつ収納スペースが広がり、2つの活用法で整理が楽になる。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "バッグハンガー"
+   ],
+   "importance": 3
+  },
+  {
    "id": "518cc4b3c45529b6",
    "url": "https://note.com/92lp/n/n4038bd3cc660",
    "title_original": "3COINSとStandard Productsにとって、300円とは何なのか？",
@@ -721,6 +812,40 @@
     "保存容器"
    ],
    "importance": 3
+  },
+  {
+   "id": "7f07a8071996b6a9",
+   "url": "https://trilltrill.jp/articles/5276451",
+   "title_original": "【ダイソー】便利で大当たり。わざわざ買いに行きたい調理グッズ3選",
+   "source": "TRILL",
+   "image": "https://media.trilltrill.jp/articles/5276451/featured-image.8c758bc1bed526036f687c20bda9c450?w=1200",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T07:34:30+00:00",
+   "title_ja": "ダイソー 調理グッズ3選 が便利で大当たり",
+   "summary_ja": "ダイソーの調理グッズ3選は、使い勝手が良く大当たりと評判。わざわざ店頭へ足を運びたくなる便利アイテムが揃う。",
+   "category": "キッチン",
+   "axis": "use",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "3ae3ee0954ec9730",
+   "url": "https://news.livedoor.com/article/image_detail/33108165/?img_id=58387779",
+   "title_original": "【画像】「とにかく可愛い！！」ダイソーの“リコリス・リコイル”グッズに反響。110円アクスタに「激安やな」の声も",
+   "source": "ライブドアニュース",
+   "image": "https://image.news.livedoor.com/newsimage/stf/2/7/278b9_300_863a5b1a_13b93d82.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T07:15:00+00:00",
+   "title_ja": "ダイソー 110円 リコリス・リコイル アクスタが話題",
+   "summary_ja": "ダイソーで販売されたリコリス・リコイルのアクスタは110円と激安。可愛さが話題となり、コレクターやファンから高評価を得ている。",
+   "category": "キャラクター・コラボ",
+   "axis": "new",
+   "things": [
+    "リコリス・リコイル アクスタ"
+   ],
+   "importance": 4
   },
   {
    "id": "72c42d3232563452",
@@ -1928,6 +2053,26 @@
    "axis": "use",
    "things": [
     "チャック付きポリ袋"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "1fe731f300a2490a",
+   "url": "https://article.auone.jp/526eb3ac-ca76-48e8-bde3-2d1630031ee5",
+   "title_original": "【ダイソー】アルカリ電解水と重曹で電子レンジをリセット！蒸気で庫内を拭き、焦げはラップでこすると…",
+   "source": "au Webポータル",
+   "image": "https://portal.auone.jp/media/thumbnails/2026/12/20/106066_w1280.webp",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-19T06:30:35+00:00",
+   "title_ja": "ダイソーでアルカリ電解水と重曹を使い電子レンジをリセット",
+   "summary_ja": "ダイソーのアルカリ電解水と重曹を組み合わせ、蒸気で庫内を拭き、焦げはラップでこすって電子レンジを簡単にリセットする方法を紹介しています。",
+   "category": "掃除・洗濯",
+   "axis": "use",
+   "things": [
+    "アルカリ電解水",
+    "重曹",
+    "ラップ"
    ],
    "importance": 3
   },
@@ -6952,6 +7097,24 @@
    "importance": 3
   },
   {
+   "id": "c9529e7bf8e4232a",
+   "url": "https://news.livedoor.com/topics/detail/33055995",
+   "title_original": "ダイソーの推し活マルチバッグ ポケット充実でぬい活に人気 (2026年12月14日掲載)",
+   "source": "ライブドアニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-14T04:45:00+00:00",
+   "title_ja": "ダイソーの推し活マルチバッグ、ポケット多数でぬい活に好評",
+   "summary_ja": "ダイソーの推し活マルチバッグはポケットが多数配置され、ぬいぐるみの収納や展示に便利と好評だ。低価格ながら使い勝手が良く、推し活ファンの間で話題になっている。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "マルチバッグ"
+   ],
+   "importance": 4
+  },
+  {
    "id": "8361df7acc72ab36",
    "url": "https://note.com/ozora_lab/n/n6709a53adeb3",
    "title_original": "【ボドゲ話題帖 第34回】3COINSの新ボードゲームが12月19日発売｜ボードゲーム｜3COINS｜プチプラ｜年末年始",
@@ -6981,40 +7144,6 @@
    "category": "収納・整理",
    "axis": "new",
    "things": [],
-   "importance": 2
-  },
-  {
-   "id": "03bc4bd11e3b6e75",
-   "url": "https://note.com/kbizlab/n/na4a7fce31f19",
-   "title_original": "韓国DAISO売上4.5兆ウォン、売価から決める商品企画",
-   "source": "note #ダイソー",
-   "image": "https://assets.st-note.com/production/uploads/images/344589923/rectangle_large_type_2_16dc66d176fff8511271eccf35ebe09f.jpeg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-14T03:47:54+00:00",
-   "title_ja": "韓国DAISO、売価先行の企画手法で売上4.5兆ウォンに",
-   "summary_ja": "韓国のダイソーは、先に売価を設定しそれに合わせた商品を開発する『売価先行』の企画手法を採用し、2015年の売上1兆ウォンから約4倍の4.5兆ウォンへと成長させたと報告しています。価格設定の新しい考え方が示されています。",
-   "category": "お店・ブランド",
-   "axis": "use",
-   "things": [],
-   "importance": 2
-  },
-  {
-   "id": "b837f84eeabae8d1",
-   "url": "https://note.com/lucky_wren8838/n/neefe0f1838ab",
-   "title_original": "誰にでもできる簡単ジャンクジャーナル 2",
-   "source": "note #セリア",
-   "image": "https://assets.st-note.com/production/uploads/images/349425143/rectangle_large_type_2_1a9340549bbf62ff3c2287e584a5cfde.jpeg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-14T02:48:16+00:00",
-   "title_ja": "セリアの材料で作るジャンクジャーナルの制作風景",
-   "summary_ja": "セリアで購入できるアイテムなどを活用したジャンクジャーナルの2冊目の制作過程を紹介しているブログ記事。手作りの楽しさやアイデアの参考に役立つ内容となっている。",
-   "category": "文具・手帳",
-   "axis": "use",
-   "things": [
-    "ジャンクジャーナル"
-   ],
    "importance": 2
   },
   {
@@ -7102,40 +7231,6 @@
    "axis": "use",
    "things": [],
    "importance": 4
-  },
-  {
-   "id": "89f8f31d9dd823f1",
-   "url": "https://note.com/lalalog/n/n8d179ad7e18c",
-   "title_original": "【40代顎変形症】両顎手術の入院準備まとめ！神アイテムNo.1と買わなくてよかった失敗談",
-   "source": "note #ダイソー",
-   "image": "https://assets.st-note.com/production/uploads/images/347408382/rectangle_large_type_2_7052e60500ad32128222177c2b84e4c8.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-13T11:48:58+00:00",
-   "title_ja": "ダイソーの100均グッズが入院準備に活躍！両顎手術で役立った物と不要だった物",
-   "summary_ja": "両顎骨切り手術の入院準備において、ダイソーの100均グッズの中で実際に役立ったアイテムや、逆に買って使わなかった不要な物の失敗談を体験者が紹介しています。病院からの案内に加えて、事前の準備に活用できる情報がまとめられています。",
-   "category": "その他",
-   "axis": "use",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "c2caa6a00ef8e968",
-   "url": "https://note.com/aoko123/n/n9d8352bc8e61",
-   "title_original": "3行日記(2026年12月13日)",
-   "source": "note #100均",
-   "image": "https://assets.st-note.com/img/1797161939-2rPeh3vzolAg4bkqNTLsm9pu.png",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-13T11:40:57+00:00",
-   "title_ja": "セリアやキャンドゥで買えるエジプト系グッズ！蓄光で光るメジェド神のワッペン",
-   "summary_ja": "セリアやキャンドゥで販売されているエジプトモチーフのグッズから、暗闇で光る蓄光仕様のメジェド神のワッペンを購入したレポートです。個性的なテーマの商品が展開されている様子が紹介されています。",
-   "category": "キャラクター・コラボ",
-   "axis": "new",
-   "things": [
-    "メジェド神のワッペン"
-   ],
-   "importance": 2
   },
   {
    "id": "4128d7d288ef4917",
@@ -7348,100 +7443,6 @@
    "things": [
     "フック",
     "バー"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "b077c2be44916b9b",
-   "url": "https://www.buzzfeed.com/jp/buzzfeedjapanlife/daiso-cleaning-tools",
-   "title_original": "年末の大掃除ラクになるじゃん！ダイソーの『優秀お掃除グッズ』SNSで話題の「ダブルメッシュクロス」など3選をご紹介！",
-   "source": "BuzzFeed",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/05/thumb/65mULUTjH.jpg?crop=773:515;192,219&resize=1250:830",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T08:01:03+00:00",
-   "title_ja": "ダイソーのダブルメッシュクロスなど年末の大掃除に役立つ掃除グッズ",
-   "summary_ja": "年末の大掃除をラクにしてくれるダイソーの優秀なお掃除グッズを3選で紹介。SNSで話題を集めているダブルメッシュクロスなどを取り上げている。",
-   "category": "掃除・洗濯",
-   "axis": "use",
-   "things": [
-    "ダブルメッシュクロス",
-    "お掃除グッズ"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "84c981857cd8bbd6",
-   "url": "https://hochi.news/articles/20261126-YHK1T51003.html?genre=life",
-   "title_original": "「なんで今までなかったんだろう？」【3COINS】の『一人で採寸しやすいメジャー』に「感動」",
-   "source": "スポーツ報知",
-   "image": "https://hochi.news/images/subsite/yohakuto/2026/11/26/20261126-YHK1I51009-C.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T08:00:00+00:00",
-   "title_ja": "一人で採寸しやすい3COINSのメジャーが便利",
-   "summary_ja": "3COINSで販売されている一人で採寸しやすいメジャーが便利だと話題。使いやすさに感動の声が上がっている注目のアイテム。",
-   "category": "その他",
-   "axis": "use",
-   "things": [
-    "メジャー"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "d21320c501b3c5fb",
-   "url": "https://www.youtube.com/watch?v=e74dnAoMWRc",
-   "title_original": "【100均】ダイソー｜すごい新作出た！買って大正解だったおすすめ便利グッズ4選【DAISO】",
-   "source": "とも【100均紹介】",
-   "image": "https://i2.ytimg.com/vi/e74dnAoMWRc/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-13T07:47:17+00:00",
-   "title_ja": "ダイソーのMagSafe対応ステッカーやワイヤレススピーカーなどの新作",
-   "summary_ja": "ダイソーで販売されている110円から1100円までの新作便利グッズ4選。MagSafe対応ステッカー丸型、携帯ケーススタンド、強力マグネットスマホスタンド、ワイヤレススピーカーが登場している。",
-   "category": "スマホ・ガジェット",
-   "axis": "new",
-   "things": [
-    "MagSafe対応ステッカー丸型",
-    "携帯ケーススタンド",
-    "強力マグネットスマホスタンド",
-    "ワイヤレススピーカー"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "8cc159bfb1a36604",
-   "url": "http://www.excite.co.jp/news/article/Grape_lifehack100yenshop2390685",
-   "title_original": "ダイソーで買った『半透明ケース』 思わぬ活躍の場に「外出先で助かる」「半透明なのも便利」",
-   "source": "Excite エキサイト",
-   "image": "https://s.eximg.jp/exnews/feed/Grape/44/Grape_lifehack100yenshop2390685/Grape_lifehack100yenshop2390685_1.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T07:30:00+00:00",
-   "title_ja": "ダイソーの半透明ケースが外出先で役立つ便利な使い道",
-   "summary_ja": "ダイソーで購入した半透明ケースが、思わぬ場面で活躍して外出先で助かると話題。中身が確認しやすい半透明な仕様も便利に使われている。",
-   "category": "収納・整理",
-   "axis": "use",
-   "things": [
-    "半透明ケース"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "9fe0e475ee16ce86",
-   "url": "https://trilltrill.jp/articles/5259832",
-   "title_original": "ダイソーの『アニマル植木鉢』を玄関へ 荷物の受け取りで助かる収納テクに「慌てずに済んで便利！」",
-   "source": "TRILL",
-   "image": "https://media.trilltrill.jp/articles/5259832/featured-image.40460f5b87aa6d9e922a5b1ecf36bfb1?w=1200",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T07:05:00+00:00",
-   "title_ja": "ダイソーのアニマル植木鉢を活用した便利な玄関収納",
-   "summary_ja": "ダイソーの『アニマル植木鉢』を玄関に置き、荷物の受け取り時に役立つ収納として活用する方法を紹介。慌てずに対応できるようになり便利だと話題になっている。",
-   "category": "インテリア・季節",
-   "axis": "use",
-   "things": [
-    "アニマル植木鉢"
    ],
    "importance": 3
   }
