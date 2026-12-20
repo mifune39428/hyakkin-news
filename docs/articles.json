@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T20:52:03.491758+09:00",
+ "updated_at": "2026-12-21T02:04:18.102205+09:00",
  "categories": [
   "収納・整理",
   "キッチン",
@@ -27,39 +27,35 @@
   "国内"
  ],
  "digest": {
-  "generated_at": "2026-12-20T20:53:57.592311+09:00",
+  "generated_at": "2026-12-21T02:06:28.891140+09:00",
   "days": 3,
-  "period": "12月19日〜12月20日",
+  "period": "12月20日〜12月20日",
   "count": 45,
   "new_count": 14,
   "use_count": 31,
-  "overview": "ダイソーやセリアなどの100円ショップや3COINSにおける、年末に向けた大掃除グッズや収納DIY、注目の新作アイテムを紹介する記事が多く集まっています。",
-  "new": "ダイソーのアニメコラボグッズや、セリアの高クオリティな毛糸、韓国ダイソー限定の梅スキンケアなど話題の新作が多数登場しています。",
-  "use": "ワイヤーネットを使った330円の棚作りやタイルシールでのDIY、掃除や収納をラクにする浮かせ技など、生活を便利にする具体的な活用術が紹介されています。",
+  "overview": "12月20日に公開された45件の記事では、ダイソーやセリア、3COINSなどの100円ショップにおける年末の大掃除に役立つ掃除グッズや、手軽に試せるDIY術、アニメコラボをはじめとする新作アイテムの活用法が多数紹介されています。",
+  "new": "アニメのキャラクターグッズや文具、コスメ、収納用品などの多彩な新作が登場し、SNSなどで注目を集めています。",
+  "use": "エコバッグや布地を用いたボトルケースの自作をはじめ、身近なアイテムを収納や掃除に応用するアイデアが豊富です。",
   "points": [
    {
-    "title": "葬送のフリーレン",
-    "body": "ダイソーからアニメ「葬送のフリーレン」のグッズ全8品が発売され、アクリルスタンドやぬいぐるみキーホルダーなどが110円から集められると注目されています。"
+    "title": "葬送のフリーレンのグッズ",
+    "body": "ダイソーからアニメ「葬送のフリーレン」の全8品が登場し、刺繍缶バッジ風ミラーやアクリルスタンド、ぬいぐるみキーホルダーなどが110円から販売されています。"
    },
    {
-    "title": "ワイヤーネット棚",
-    "body": "工具も木材カットも不要で、曲げたワイヤーネットに杉板2枚をはめ込むだけで簡単に作れる330円の棚のDIYアイデアが紹介されています。"
+    "title": "年末の大掃除に向けた清掃用品",
+    "body": "3COINSのオレンジオイルスポンジや、ダイソーの330円のトイレ用ハンドル、110円の洗面台用クリーナーなど、年末の汚れ対策に便利なアイテムが取り上げられています。"
    },
    {
-    "title": "大掃除お助けグッズ",
-    "body": "3COINSのオレンジオイルスポンジやダイソーのトイレ用ハンドルなど、年末の頑固な汚れや掃除の手間を簡単に解消する便利グッズが話題となっています。"
-   },
-   {
-    "title": "編み物グッズ",
-    "body": "ダイソーの220円から始められる毛糸やかぎ針、セリアの110円でありながら高クオリティだと絶賛されている人気の毛糸など、編み活グッズが取り上げられています。"
+    "title": "収納や配線整理のDIYアイデア",
+    "body": "100円ショップのカーテン用フサカケを家電背面のコード固定やゴミ袋保持に応用したり、かもいフックでお風呂ドア上の収納を改善する活用法が紹介されています。"
    }
   ],
   "keywords": [
    "ダイソー",
    "セリア",
    "3COINS",
-   "葬送のフリーレン",
-   "収納"
+   "収納",
+   "DIY"
   ]
  },
  "things": [
@@ -68,7 +64,15 @@
    "count": 5
   },
   {
+   "name": "エコバッグ",
+   "count": 4
+  },
+  {
    "name": "キッチングッズ",
+   "count": 4
+  },
+  {
+   "name": "シール",
    "count": 4
   },
   {
@@ -77,10 +81,6 @@
   },
   {
    "name": "アクリルスタンド",
-   "count": 3
-  },
-  {
-   "name": "シール",
    "count": 3
   },
   {
@@ -132,11 +132,11 @@
    "count": 2
   },
   {
-   "name": "エコバッグ",
+   "name": "エプロン",
    "count": 2
   },
   {
-   "name": "エプロン",
+   "name": "カットクロス",
    "count": 2
   },
   {
@@ -153,6 +153,10 @@
   },
   {
    "name": "サンリオグッズ",
+   "count": 2
+  },
+  {
+   "name": "シール帳",
    "count": 2
   },
   {
@@ -213,14 +217,6 @@
   },
   {
    "name": "伸縮収納トレー",
-   "count": 2
-  },
-  {
-   "name": "文房具",
-   "count": 2
-  },
-  {
-   "name": "杉板",
    "count": 2
   }
  ],
@@ -298,6 +294,184 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "9e121b079b8ddce4",
+   "url": "https://news.yahoo.co.jp/articles/aae9d0f815f37290b32d0416273fcfe912eba201",
+   "title_original": "100均のエコバッグとカットクロスで、ペットボトルとカップを分けて入れるケースを作ると……「どちらも入る」「たたんだときのコンパクトさ」（LIMO）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00015160-toushin-000-1-view.jpg?exp=10800",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T14:04:00+00:00",
+   "title_ja": "100均のエコバッグと布地でペットボトルとカップが入るケースを作成",
+   "summary_ja": "100均のエコバッグとカットクロスを活用し、仕切りポケット付きのボトルケースを自作するアイデアです。ペットボトルとテイクアウトカップを分けて収納でき、折りたたむとコンパクトに持ち運べる便利なケースに仕上がります。",
+   "category": "キッチン",
+   "axis": "use",
+   "things": [
+    "エコバッグ",
+    "カットクロス"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "1679229ecfe113bc",
+   "url": "https://limo.media/articles/-/152542",
+   "title_original": "100均のエコバッグとカットクロスで作る「仕切りポケット付き」ボトルケース！ペットボトルとカップを分けて入れられる",
+   "source": "LIMO | くらしとお金の経済メディア",
+   "image": "https://img.limo.media/mw/4a0f0015668462649b389036902cab68151412.jpg?v=3&variant=ogp",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T14:04:00+00:00",
+   "title_ja": "100均のエコバッグと布地で作る仕切りポケット付きボトルケース",
+   "summary_ja": "100均のエコバッグとカットクロスを組み合わせ、仕切りポケットが付いたボトルケースを手作りする工夫です。ペットボトルとカップを分けて別々に持ち運びでき、使わないときはコンパクトに折りたためます。",
+   "category": "キッチン",
+   "axis": "use",
+   "things": [
+    "エコバッグ",
+    "カットクロス"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "a484cbcc04e97aac",
+   "url": "https://note.com/rento_nweb/n/n580c8e8b6919",
+   "title_original": "水仕事で袖が濡れるプチストレスを解消！DAISOの袖を止めるバンドが神すぎた！",
+   "source": "note #100均",
+   "image": "https://assets.st-note.com/production/uploads/images/352885989/rectangle_large_type_2_19dd386f0104f8a1b8f3cdedb5c2d65e.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T14:03:07+00:00",
+   "title_ja": "ダイソーの袖止めバンドで水仕事時に袖が濡れるストレスを解消",
+   "summary_ja": "料理やお風呂掃除、食器洗いなどの水仕事をするときに、まくった袖がずり落ちて濡れてしまう悩みを解決するダイソーの袖止めバンドです。着用することで袖をしっかり固定し、作業中のイライラを解消してくれます。",
+   "category": "掃除・洗濯",
+   "axis": "use",
+   "things": [
+    "袖を止めるバンド"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "c764d64f329b142b",
+   "url": "https://note.com/shugemaru/n/ndabc3d2fd4b2",
+   "title_original": "セリアで買ったゴムいろいろ（強力・ソフト・パジャマ）を簡単にご紹介",
+   "source": "note #セリア",
+   "image": "https://assets.st-note.com/production/uploads/images/352864355/rectangle_large_type_2_5101405eed83e42b275d65b241233054.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T13:21:32+00:00",
+   "title_ja": "セリアで買える強力ゴムやソフトゴムなどのゴム製品を紹介",
+   "summary_ja": "セリアで販売されている強力ゴム、ソフトゴム、パジャマ用ゴムなどの各種ゴム製品についての紹介です。用途に合わせて選べる多様なゴムを取りそろえており、裁縫や衣類の補修に役立ちます。",
+   "category": "ファッション・小物",
+   "axis": "use",
+   "things": [
+    "強力ゴム",
+    "ソフトゴム",
+    "パジャマゴム"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "73b48801b9491095",
+   "url": "https://note.com/shugemaru/n/n0481fb814f68",
+   "title_original": "【セリア】オーガニックのコットンひも（2m）を買ってみた",
+   "source": "note #セリア",
+   "image": "https://assets.st-note.com/production/uploads/images/352864389/rectangle_large_type_2_38fde5c038e1d800e4f8bfe78cfac1cc.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T13:05:35+00:00",
+   "title_ja": "セリアのオーガニック綿ひも（2m）を紹介",
+   "summary_ja": "セリアで2メートルのオーガニック綿ひもが販売されていることを確認し、実際に購入して試した。手芸や収納に使える自然素材のひもとして注目され、価格は100円でコスパも良い。",
+   "category": "収納・整理",
+   "axis": "new",
+   "things": [
+    "オーガニック綿ひも"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "e54a5688f422c995",
+   "url": "https://note.com/limber_toucan621/n/nfee8b34612b9",
+   "title_original": "推し活手帳は100均から始めていい！お金をかけずに楽しむ自分だけの推し活",
+   "source": "note #100均",
+   "image": "https://assets.st-note.com/production/uploads/images/352862622/rectangle_large_type_2_ae2dfb78f23617641b3384ff90d30e55.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T13:03:09+00:00",
+   "title_ja": "100均で作る推し活手帳の始め方",
+   "summary_ja": "100円ショップで手に入る文具を組み合わせ、推し活用の手帳を低コストで作る方法を紹介。必要なアイテムやレイアウト例を解説し、初心者でも簡単に始められる。",
+   "category": "文具・手帳",
+   "axis": "use",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "c2627867dabd4bbb",
+   "url": "https://limo.media/articles/-/152331",
+   "title_original": "【100均DIY】カーテン用のふさかけを家電の背面に2つ 床に広がっていたコードを巻いて掛け、キッチンの引き出しにはゴミ袋を",
+   "source": "LIMO | くらしとお金の経済メディア",
+   "image": "https://img.limo.media/mw/b8602ba3542cafd4ed18d7c699e697f986831.jpg?v=3&variant=ogp",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T12:07:00+00:00",
+   "title_ja": "100均DIYでコード収納にフサカケ活用",
+   "summary_ja": "100円ショップのカーテン用フサカケを、家電背面のコード固定やキッチン引き出しのゴミ袋保持に応用したDIY例を紹介。身近なアイテムで配線整理が手軽にできる。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "カーテン用フサカケ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "9be40669e003b43e",
+   "url": "https://mamagirl.jp/0000333717",
+   "title_original": "「えっ、消しゴムなのに平行四辺形！？」「なんで折れないの？」【コクヨ】よく消えるのに折れにくい消しゴムが優秀すぎ♡",
+   "source": "mamagirl [ママガール]",
+   "image": "https://cdn.mamagirl.jp/images/11/29/55/21/jpg/hfdkoilqu94blqqeut3ijvk4pooejb.webp",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T12:00:00+00:00",
+   "title_ja": "コクヨの折れにくい平行四辺形消しゴムが話題",
+   "summary_ja": "コクヨが販売する平行四辺形の形状で折れにくく、消し味が良い消しゴムが100円ショップで注目されている。デザインと耐久性が評価され、文具好きにおすすめだ。",
+   "category": "文具・手帳",
+   "axis": "new",
+   "things": [
+    "コクヨ消しゴム"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "cf96ecaa1ad7d146",
+   "url": "https://note.com/yurara_nichiyo/n/n94f6b2931119",
+   "title_original": "福袋、安いかどうかより先に見る所。3COINSは明日12/21正午まで、中身が見える物だけ残した",
+   "source": "note #3COINS",
+   "image": "https://assets.st-note.com/production/uploads/images/352823945/rectangle_large_type_2_3762e286e5809766475c03e8e2ae15e7.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T11:45:50+00:00",
+   "title_ja": "3COINS福袋の中身チェックと選び方",
+   "summary_ja": "3COINSの福袋を開封せずに中身が見える商品だけを残す視点で、福袋の価値や選び方を考察。無駄な購入を防ぎ、欲しいアイテムだけを手に入れるポイントを紹介。",
+   "category": "お店・ブランド",
+   "axis": "use",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "bbfce5eb9cceef29",
+   "url": "https://nlab.itmedia.co.jp/cont/articles/4147969/image",
+   "title_original": "築25年戸建て賃貸のトイレ、50代女性が「海外風」にDIY 100均商品を活用して印象ガラリ「すごい」",
+   "source": "ねとらぼ",
+   "image": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1797386869_DIY.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T11:40:00+00:00",
+   "title_ja": "セルフDIYでトイレを海外風に",
+   "summary_ja": "築25年戸建て賃貸のトイレを、100円商品を活用して海外風にDIYした事例。印象をガラリと変える工夫を紹介している。",
+   "category": "インテリア・季節",
+   "axis": "use",
+   "things": [],
+   "importance": 3
+  },
   {
    "id": "a0c897e587a80a85",
    "url": "https://news.yahoo.co.jp/articles/a464042ce53a7f1e2d83c2f4af890c50fe240b17",
@@ -567,6 +741,22 @@
    "importance": 4
   },
   {
+   "id": "e93e55ab3a032afd",
+   "url": "https://news.yahoo.co.jp/expert/articles/ea0c0ed7e1f5baa9f4214ca90317f1098004d646",
+   "title_original": "【ダイソー】話題のアイテムがすご過ぎた！プチプラ価格で買えるのが嬉しい（なないろの扉） - エキスパート",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/nanaironotobira/02791622/title-1797745202873.jpeg?exp=10800",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T06:35:33+00:00",
+   "title_ja": "ダイソーの話題のアイテム",
+   "summary_ja": "ダイソーで話題を集めているプチプラ価格のアイテムを紹介。お得に買える便利な商品を取り上げている。",
+   "category": "その他",
+   "axis": "use",
+   "things": [],
+   "importance": 3
+  },
+  {
    "id": "7e741ad078567913",
    "url": "https://www.youtube.com/watch?v=MtXVVA6GgcE",
    "title_original": "【100均】ダイソー＆セリア購入品｜これは大当たり！この冬使ってほしい優秀アイテム5選【DAISO/Seria】",
@@ -606,6 +796,24 @@
    "importance": 3
   },
   {
+   "id": "f2c4ace2300efc13",
+   "url": "https://news.yahoo.co.jp/articles/97f2c6cd0900a36e22f7834238a50aa54cc3bd55/images/000",
+   "title_original": "100均のデザインペーパーを折って切って…… 3分で作れる“便利アイテム”に「かわいいな～」「作ってみました」と21万再生",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4_eLgyS7-CyHl-MjAXhZM68nwwu86XUONf0hH7MoEYhHCtcnjOCse3DvPAh_9O8cnaliDY5Bey35wu5JA3ttFTxzkA7CtsEK0z7G87kF2E3ihzeuFYeyD2HQbeXB7viypw==",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T05:43:06+00:00",
+   "title_ja": "100均デザインペーパーで作れる便利アイテム",
+   "summary_ja": "100円ショップのデザインペーパーを折って切り、たった3分で便利なアイテムが完成。動画は21万回再生され話題に。",
+   "category": "インテリア・季節",
+   "axis": "use",
+   "things": [
+    "デザインペーパー"
+   ],
+   "importance": 3
+  },
+  {
    "id": "4b09c022fb134bc8",
    "url": "https://article.auone.jp/1670d797-f101-4ca3-8e9f-11e1e08ed03c",
    "title_original": "「1年こびりついた油汚れが簡単に」3COINSの“オレンジオイルスポンジ”に注目。使い捨てで年末掃除に大活躍",
@@ -622,6 +830,40 @@
     "オレンジオイルスポンジ"
    ],
    "importance": 3
+  },
+  {
+   "id": "6dbfcbcfb65f58e6",
+   "url": "https://news.allabout.co.jp/articles/o/136100/?page=2",
+   "title_original": "「仕切りがしっかりしている」3COINSの“オーナメント収納2段ボックス”に反響。クリスマス後の片づけがはかどり、他の行事や推し活用にも",
+   "source": "All About ニュース",
+   "image": "https://ix-news.aacdn.jp/aa_news/article/2026/12/18/6b24b90a8c70f.jpg?im=AspectCrop=(16,9);Resize=(1600,900)",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T05:00:00+00:00",
+   "title_ja": "3COINSのオーナメント収納2段ボックスが好評",
+   "summary_ja": "3COINSの仕切りがしっかりしたオーナメント収納2段ボックスは、クリスマス後の片付けや他行事、推し活にも便利と好評。",
+   "category": "収納・整理",
+   "axis": "new",
+   "things": [
+    "オーナメント収納2段ボックス"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "234bb40e237e94e8",
+   "url": "https://www.oricon.co.jp/news/2499879/full",
+   "title_original": "仲里依紗、ダイソー“神アイテム”を大絶賛「もう何個か買っておけばよかった」 購入品を一挙公開し「親近感」の声",
+   "source": "オリコンニュース",
+   "image": "https://contents.oricon.co.jp/upimg/news/2500000/2499879/20260820_154239_p_o_86066488.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T04:30:00+00:00",
+   "title_ja": "仲里依紗がダイソー商品を絶賛",
+   "summary_ja": "タレント仲里依紗がダイソーの“神アイテム”を紹介し、複数購入して便利さを称賛。親近感の声が広がっている。",
+   "category": "その他",
+   "axis": "use",
+   "things": [],
+   "importance": 2
   },
   {
    "id": "f0df33e366cdcd90",
@@ -711,6 +953,24 @@
     "三つ折り財布"
    ],
    "importance": 3
+  },
+  {
+   "id": "0cfbfefe75bf963e",
+   "url": "https://www.excite.co.jp/news/article/Grape_lifehackdryingmethods2394433/image/1",
+   "title_original": "お風呂の『ドア上』にかもいフックをつけたら便利！ 寒い季節の悩みが解決する100均活用ワザ",
+   "source": "Excite エキサイト",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T02:02:00+00:00",
+   "title_ja": "100均フックでお風呂ドア上の収納を改善",
+   "summary_ja": "100円ショップのかもいフックを浴室のドア上に取り付けるだけで、寒い季節のタオルや小物の出し入れがスムーズになる活用術。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "かもいフック"
+   ],
+   "importance": 2
   },
   {
    "id": "b293c933241c9be0",
@@ -885,6 +1145,22 @@
    "things": [
     "巾着ポーチ"
    ],
+   "importance": 3
+  },
+  {
+   "id": "a64705b73e9f1a00",
+   "url": "https://news.livedoor.com/article/detail/33107493",
+   "title_original": "ダイソーさん色んな意味で驚いたよ…！「えっでか…！」「ちょっと高い…？でもまた絶対買う」",
+   "source": "ライブドアニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-19T23:00:00+00:00",
+   "title_ja": "ダイソーで驚きのサイズ感と魅力的なアイテムが登場",
+   "summary_ja": "ダイソーで思わず二度見してしまうような大きな商品や、少し価格は高くてもまた買いたくなるような魅力的なアイテムが話題になっています。詳細は明らかになっていませんが、ユーザーの間で注目を集める新しい商品です。",
+   "category": "その他",
+   "axis": "new",
+   "things": [],
    "importance": 3
   },
   {
@@ -1288,6 +1564,25 @@
    "axis": "use",
    "things": [],
    "importance": 2
+  },
+  {
+   "id": "f1830793334a1e07",
+   "url": "https://news.yahoo.co.jp/articles/9cff7ae097a9335637ea0f15d4136c2172cbba7b",
+   "title_original": "「え、たれぱんだ！？」セリアで『たれぱんだのシールとシール帳』が売られていました！当時ものっぽい【購入レビュー】（LIMO）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015152-toushin-000-1-view.jpg?exp=10800",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-19T11:10:00+00:00",
+   "title_ja": "セリアで発見した懐かしい「たれぱんだ」のシールとシール帳",
+   "summary_ja": "セリアで懐かしいたれぱんだのシールとシール帳が販売されているのを購入したレビュー記事です。当時を思い出すようなデザインのアイテムが店頭に並んでおり、ファン必見の可愛らしい商品となっています。",
+   "category": "キャラクター・コラボ",
+   "axis": "new",
+   "things": [
+    "シール",
+    "シール帳"
+   ],
+   "importance": 4
   },
   {
    "id": "dd49a5a11b0e1d99",
@@ -6859,22 +7154,6 @@
    "importance": 4
   },
   {
-   "id": "58029dfa06a34fda",
-   "url": "https://note.com/koko_sensei_ohen/n/nf2b3c46ad9e4",
-   "title_original": "ハチミツの瓶が開かない！100均グッズに助けられた",
-   "source": "note #セリア",
-   "image": "https://assets.st-note.com/production/uploads/images/349108032/rectangle_large_type_2_1da44eda248a04ca1d9d0285f9880118.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-13T10:31:17+00:00",
-   "title_ja": "固いハチミツの瓶が開かない悩みをセリアの110円便利グッズで解決",
-   "summary_ja": "固くて開かないハチミツの瓶を開ける際に、セリアで購入した110円の便利グッズを活用して困りごとを解決した体験談です。手頃な価格のアイテムでスムーズに蓋を開けられた喜びが語られています。",
-   "category": "キッチン",
-   "axis": "use",
-   "things": [],
-   "importance": 3
-  },
-  {
    "id": "55590b8b92609e50",
    "url": "https://news.yahoo.co.jp/articles/9d50f16b2ea0273dc8dc85cdb2fed1d4a4382b10",
    "title_original": "【100均】ダイソーのアルパカ調ボアで黒とベージュの「リバーシブルバッグ」をハンドメイド 手縫いで完成（LIMO）",
@@ -7163,293 +7442,6 @@
    "axis": "use",
    "things": [
     "アニマル植木鉢"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "09f0a0b59a3613b1",
-   "url": "https://www.chiba-tv.com/plus/detail/2026122316754",
-   "title_original": "100均の『ちょこっとケース』が鏡つきで便利 ポーチのごちゃつきを解消する活用法",
-   "source": "千葉テレビ放送株式会社",
-   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1504739423162008973/origin_1.webp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T06:57:19+00:00",
-   "title_ja": "ダイソーの鏡つきケースでポーチ内をすっきり整理",
-   "summary_ja": "100均の『ちょこっとケース』は鏡がついている便利なアイテム。ポーチの中で散らかりがちな小物をすっきりと解消するための活用法を紹介している。",
-   "category": "コスメ・美容",
-   "axis": "use",
-   "things": [
-    "ちょこっとケース"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "3d77f73643215bcd",
-   "url": "https://nlab.itmedia.co.jp/research/articles/4139121/amp",
-   "title_original": "「通帳や毎月の家計管理に」 3COINSの“マルチ小物入れポーチ”が大好評 「ポーチを何個も持つことなくなった」「薬を分けて入れるのに便利」（1/4） | ライフ ねとらぼリサーチ",
-   "source": "ねとらぼ",
-   "image": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1796895447_imgi_14_743781_3060748_1.jpeg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T06:45:00+00:00",
-   "title_ja": "3COINSのマルチ小物入れポーチで家計管理と小物整理",
-   "summary_ja": "3COINSのマルチ小物入れポーチが大好評。通帳や毎月の家計管理、薬の小分け、レシートや書類の整理に役立ち、ポーチをいくつも持たなくてよくなると評判。",
-   "category": "収納・整理",
-   "axis": "use",
-   "things": [
-    "マルチ小物入れポーチ"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "32f4ee08743a239e",
-   "url": "https://news.yahoo.co.jp/articles/56fa5a6e792e905dab71cc43ac4f2dfe68026a21",
-   "title_original": "通帳・薬・スキンケア用品も入る3COINSの“マルチポーチ”が便利！ 「レシートや書類をきちんと収納できる」「薬を分けて入れるのに便利」（ねとらぼ）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-10181892-it_nlab-000-1-view.jpg?exp=10800",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T06:45:00+00:00",
-   "title_ja": "通帳や薬の整理に便利な3COINSのマルチポーチ",
-   "summary_ja": "3COINSのマルチポーチは、通帳や薬、スキンケア用品などをまとめて入れられる便利なアイテム。レシートや書類をきちんと収納でき、薬を分けて入れるのにも役立つと好評。",
-   "category": "収納・整理",
-   "axis": "use",
-   "things": [
-    "マルチポーチ"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "e230e2fa85db3b3e",
-   "url": "https://note.com/kurotachi/n/n6025a33cd6c0",
-   "title_original": "衝動買いをしたぜベイビー",
-   "source": "note #3COINS",
-   "image": "https://assets.st-note.com/production/uploads/images/348983276/rectangle_large_type_2_487b7598062277f596aaddcf689a1b43.jpeg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-13T06:39:44+00:00",
-   "title_ja": "3COINSでトイカメラを購入した話題",
-   "summary_ja": "3COINSで新しくトイカメラを購入したというブログ記事。物欲の熱が冷めない中で衝動買いしたアイテムとして紹介されている。",
-   "category": "スマホ・ガジェット",
-   "axis": "new",
-   "things": [
-    "トイカメラ"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "0e7373a7ca20ca39",
-   "url": "https://news.allabout.co.jp/articles/o/135540/?page=2",
-   "title_original": "「弱でも結構効きます！」3COINSの“レッグケアマシン”が優秀。モバイルバッテリーでどこでもふくらはぎケア(2/2)",
-   "source": "All About ニュース",
-   "image": "https://ix-news.aacdn.jp/aa_news/article/2026/12/10/6b1a374b17d6e.jpg?im=AspectCrop=(16,9);Resize=(1600,900)",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T05:00:00+00:00",
-   "title_ja": "3COINSのレッグケアマシンが便利 モバイルバッテリーで使える足用ケア用品",
-   "summary_ja": "3COINSのレッグケアマシンは、モバイルバッテリーにつなぐことでどこでもふくらはぎをケアできるアイテムです。弱モードでもしっかりと刺激を感じられ、外出先や自宅で手軽に足をケアするのに役立ちます。",
-   "category": "コスメ・美容",
-   "axis": "use",
-   "things": [
-    "レッグケアマシン"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "1b6371be5706e0fd",
-   "url": "https://article.auone.jp/02745e7b-fbd8-4781-86e2-8fb38c46b65f",
-   "title_original": "「まさにマルチ収納！」3COINSの“マルチ収納トートバッグ”が好評。PCも入る大容量で、通勤にもマザーズバッグにも",
-   "source": "au Webポータル",
-   "image": "https://portal.auone.jp/media/thumbnails/2026/12/13/https___news_allabout_co_jp_articles_o_135510__w640.webp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T03:25:00+00:00",
-   "title_ja": "3COINSのマルチ収納トートバッグ PCも入る大容量で通勤やマザーズバッグに便利",
-   "summary_ja": "3COINSで販売されているマルチ収納トートバッグが注目されています。ノートパソコンが収まる大容量サイズで収納力が高く、普段の通勤用からマザーズバッグまで幅広い用途で活用できる使い勝手の良いアイテムです。",
-   "category": "ファッション・小物",
-   "axis": "use",
-   "things": [
-    "マルチ収納トートバッグ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "8743dc51136a1b9e",
-   "url": "https://www.chiba-tv.com/plus/detail/2026122316326",
-   "title_original": "セリアのこれポーチに付けといて助かった！出先での困った…を解決！ミニサイズの便利グッズ",
-   "source": "千葉テレビ放送株式会社",
-   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1504675244241455079/origin_1.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T02:43:04+00:00",
-   "title_ja": "セリアのミニサイズ便利グッズ ポーチに取り付けて外出先のトラブルを解決",
-   "summary_ja": "セリアで販売されているミニサイズの便利グッズは、ポーチなどに取り付けて持ち運びやすいアイテムです。コンパクトながら出先での突発的な困りごとに対応でき、ポーチに常備しておくと役立つと評判を集めています。",
-   "category": "ファッション・小物",
-   "axis": "use",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "744a378fef227ce1",
-   "url": "https://www.youtube.com/watch?v=CqAl_L4ELdo",
-   "title_original": "【100均】ダイソー＆セリア購入品｜買って大正解！この冬おすすめしたい優秀アイテム6選【DAISO/Seria】",
-   "source": "きこの100均パトロール",
-   "image": "https://i4.ytimg.com/vi/CqAl_L4ELdo/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-13T01:58:58+00:00",
-   "title_ja": "ダイソー・セリアの冬おすすめ100円グッズ6選",
-   "summary_ja": "ダイソーの2wayオイルボトル（350ml）やセリアのPVCインテリアマット、ラクラクアームバンド、ウェットティッシュメイクポーチなど、価格110円〜220円の便利アイテム6点を実際に使って評価し、冬の生活に役立つ活用法を紹介します。",
-   "category": "キッチン",
-   "axis": "use",
-   "things": [
-    "2wayオイルボトル",
-    "PVCインテリアマット",
-    "ラクラクアームバンド",
-    "ウェットティッシュメイクポーチ"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "7e55c28994ad4398",
-   "url": "https://trilltrill.jp/articles/5258232",
-   "title_original": "セリア『サンタブーツ』が便利 家中がスッキリする活用術",
-   "source": "TRILL",
-   "image": "https://media.trilltrill.jp/articles/5258232/featured-image.4e3eaa15a569bafe02b9b92a2894eefb?w=1200",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-12T23:20:00+00:00",
-   "title_ja": "セリアのサンタブーツを活用 家の中の小物をすっきり整理できるアイデア",
-   "summary_ja": "セリアのサンタブーツを活用した整理術が注目されています。季節のイベント用品として飾るだけでなく、家中にある散らかりがちな小物をすっきりと収納する便利アイテムとして幅広く活用することができます。",
-   "category": "収納・整理",
-   "axis": "use",
-   "things": [
-    "サンタブーツ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "4eb906db99c0241f",
-   "url": "https://hochi.news/articles/pub_mic_253806.html",
-   "title_original": "ダイソーで1000円！？デザインに一目惚れ！ミニサイズのプチ家電を徹底レビュー",
-   "source": "スポーツ報知",
-   "image": "https://hochi.news/images/publisher/pub_mic_01/2026/12/13/pub_mic_253806/cover.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-12T23:00:00+00:00",
-   "title_ja": "ダイソーの1000円で買えるミニプチ家電をレビュー",
-   "summary_ja": "ダイソーで販売されている1000円のミニサイズプチ家電についてのレビュー。デザイン性に優れ、手軽に使える小型家電の実際の使い心地や魅力が詳しく解説されている。",
-   "category": "その他",
-   "axis": "use",
-   "things": [
-    "プチ家電"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "b137c922202da015",
-   "url": "https://article.auone.jp/d24e2a65-079b-45f9-a486-c456c60a2380",
-   "title_original": "【セリア】考えた人天才！？お出かけが快適になる『優秀バンド』は買いです♪これからの季節にぴったり",
-   "source": "au Webポータル",
-   "image": "https://portal.auone.jp/media/thumbnails/2026/12/12/https___news_jp_i_1504614727682834524_w450.webp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-12T22:41:45+00:00",
-   "title_ja": "セリアのお出かけが快適になる優秀バンド",
-   "summary_ja": "セリアから、これからの季節のお出かけを快適にしてくれる優秀なバンドが登場。詳しい特徴や使い道は本文で確認できます。",
-   "category": "インテリア・季節",
-   "axis": "new",
-   "things": [
-    "バンド"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "3bbecf69cc6b622d",
-   "url": "https://news.yahoo.co.jp/expert/articles/1225a1204c19df590de71ef986c78118333f61d2",
-   "title_original": "セリアのバズりグッズをキャンドゥで発見！ズボラ歓喜？！洗い物が減らせる便利キッチングッズ（あや） - エキスパート",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/ayacp/02779163/title-1796171919294.jpeg?exp=10800",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-12T21:31:06+00:00",
-   "title_ja": "キャンドゥで見つけたセリアの洗い物減らすキッチングッズ",
-   "summary_ja": "キャンドゥで販売中の、セリア発バズりキッチングッズが紹介された。洗い物を減らす便利アイテムで、ズボラな人にも好評らしい。",
-   "category": "キッチン",
-   "axis": "use",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "e0af0a1846c1758c",
-   "url": "https://limo.media/articles/-/152457",
-   "title_original": "もうバッグの中で鍵をなくさない！ダイソーの『ミニトートバッグチャーム』が便利すぎる！お金も定期券もきちんと収納しておけちゃう",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "image": "https://img.limo.media/mw/56392377577325fa24843eab3db45cb02954256.jpg?v=3&variant=ogp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-12T21:10:00+00:00",
-   "title_ja": "ダイソーのミニトートバッグチャームで鍵紛失防止",
-   "summary_ja": "ダイソーの『ミニトートバッグチャーム』は鍵や定期券、お金をまとめて収納でき、バッグの中で探す手間が省ける便利グッズ。",
-   "category": "ファッション・小物",
-   "axis": "use",
-   "things": [
-    "ミニトートバッグチャーム"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "95f4e366242d679b",
-   "url": "https://note.com/butsuyokuism/n/n6508ba338fed",
-   "title_original": "力はいらない。器用さもいらない。ダイソーの回転式缶オープナーがいい。",
-   "source": "note #ダイソー",
-   "image": "https://assets.st-note.com/production/uploads/images/348763085/rectangle_large_type_2_8ae394b8c7efc8118fc12c50e5728d86.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-12T19:36:14+00:00",
-   "title_ja": "ダイソーの回転式缶オープナーが便利な理由",
-   "summary_ja": "ダイソーで販売されている回転式缶オープナーはハンドルを回すだけで力が不要になり、初心者でも簡単に缶を開けられる。栓抜きや缶穴あけも付いて110円で手軽に使える。",
-   "category": "キッチン",
-   "axis": "use",
-   "things": [
-    "回転式缶オープナー"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "53d981f5da474e43",
-   "url": "https://note.com/quirky_llama8973/n/n315f904d0bf0",
-   "title_original": "置くだけカンタン！海外のアレンジみたいなCozy Christmas🎄🎁✨",
-   "source": "note #セリア",
-   "image": "https://assets.st-note.com/production/uploads/images/348757255/rectangle_large_type_2_eb14c6f9602f500ae59b4c4c57a716d9.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-12T19:01:09+00:00",
-   "title_ja": "セリアのCozy Christmasデコで簡単にクリスマス飾り",
-   "summary_ja": "セリアで販売中のCozy Christmasシリーズは、置くだけで雰囲気が演出できるクリスマス装飾アイテム。手間なく手軽に季節感をプラスできる。",
-   "category": "インテリア・季節",
-   "axis": "use",
-   "things": [
-    "Cozy Christmas"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "69b39911f155db91",
-   "url": "https://note.com/yurika_blossom/n/n5063152a4363",
-   "title_original": "さいきんのはまりもの",
-   "source": "note #100均",
-   "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/0236f75cf3e7f2f88fc4081b77122ee3511ee457.png",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-12T14:36:38+00:00",
-   "title_ja": "ラインストーンシールで壁紙をデコレーション",
-   "summary_ja": "壁紙にキラキラのラインストーンシールを貼る方法を紹介。100円ショップで手に入るシールを使い、手軽に壁面にアクセントを加え、部屋の雰囲気を明るく変えることができる。",
-   "category": "インテリア・季節",
-   "axis": "use",
-   "things": [
-    "ラインストーンシール"
    ],
    "importance": 3
   }
