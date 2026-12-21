@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T06:20:04.490715+09:00",
+ "updated_at": "2026-12-21T13:54:20.277873+09:00",
  "categories": [
   "収納・整理",
   "キッチン",
@@ -27,39 +27,40 @@
   "国内"
  ],
  "digest": {
-  "generated_at": "2026-12-21T06:21:19.898122+09:00",
+  "generated_at": "2026-12-21T13:55:24.350107+09:00",
   "days": 3,
   "period": "12月20日〜12月21日",
   "count": 45,
   "new_count": 13,
   "use_count": 32,
-  "overview": "ダイソーやセリアなどの新作グッズの紹介や、インテリア、収納、掃除における具体的な活用アイデアを伝える記事が集まっています。",
-  "new": "ダイソーやセリアなどの新商品として、アニメグッズやコスメ、正月ミニチュア、便利ガジェットなどが続々と登場しています。",
-  "use": "エコバッグやボトルケースの手作り、ゴミ箱の浮かせ方、トイレのDIYや季節の掃除など、生活の工夫を凝らした実用的な活用術が多く語られています。",
+  "overview": "12月20日から12月21日の間に45件の記事が確認されました。年末に向けた収納や掃除の効率化、DIYによる住環境の改善術のほか、キャラクターコラボや新作文具のトレンドが注目されています。",
+  "new": "新作では、アニメ「葬送のフリーレン」や「トイ・ストーリー」のグッズ、キャンドゥの日本貼絵シールなど、デザイン性と話題性の高い商品が続々登場しています。",
+  "use": "使い方の記事では、ゴミ箱を浮かせて掃除を楽にする工夫や、キッチン・デスク周りの細かな悩みを100均グッズで解決するDIY術が活発に語られています。",
   "points": [
    {
-    "title": "葬送のフリーレン",
-    "body": "ダイソーからアニメ葬送のフリーレンのグッズ全8品が発売され、アクリルスタンドやぬいぐるみキーホルダー、刺繍缶バッジ風ミラーなどが110円から展開されています。"
+    "title": "掃除の便利活用法",
+    "body": "ダイソーの排水口ネットをミニモップに装着して猫の毛を取ったり、フローリングシートを活用して掃除の手間を減らすなど、日々の家事を楽にするアイデアが複数紹介されています。"
    },
    {
-    "title": "おままごとセット",
-    "body": "ダイソーの新商品である光るキャンプおままごとセットには、電池で点灯するガスバーナーとキャンプライトが付属し、子どもの遊びやアウトドアで活用できます。"
+    "title": "DIYで空間改善",
+    "body": "セリアのタイルシールやカーテン用フサカケを使い、トイレの模様替えや配線整理を行うDIY術が人気です。身近な100均アイテムで賃貸でも手軽に雰囲気を変えられます。"
    },
    {
-    "title": "ボトルケース作り",
-    "body": "100円ショップのエコバッグとカットクロスを組み合わせて、ペットボトルとテイクアウトカップを分けて収納できる仕切りポケット付きのボトルケースを手作りする工夫が紹介されています。"
+    "title": "推し活・趣味の充実",
+    "body": "キャンドゥの映画レビューノートや、ダイソーのソフトガン、100均文具を駆使した推し活手帳の作り方など、個人の趣味やオタク活動を低コストで楽しむ工夫が注目されています。"
    },
    {
-    "title": "カラーボックスDIY",
-    "body": "ダイソーの商品を活用して、中身が見えてしまうカラーボックスをすっきりと隠せるようにDIYし、見た目を美しく整理整頓するテクニックが紹介されています。"
+    "title": "収納・整理の工夫",
+    "body": "ダイソーの550円ガジェットケースやセリアの詰め替え容器など、持ち運びや整理整頓に役立つアイテムが紹介されています。帰省や旅行時の衣類仕分けにも活用されています。"
    }
   ],
   "keywords": [
    "ダイソー",
    "セリア",
    "3COINS",
-   "収納",
-   "DIY"
+   "キャンドゥ",
+   "DIY",
+   "便利"
   ]
  },
  "things": [
@@ -76,7 +77,7 @@
    "count": 4
   },
   {
-   "name": "シール",
+   "name": "ポーチ",
    "count": 4
   },
   {
@@ -88,15 +89,19 @@
    "count": 3
   },
   {
+   "name": "シール",
+   "count": 3
+  },
+  {
    "name": "スマホ用サブモニター",
    "count": 3
   },
   {
-   "name": "バッグインバッグ",
+   "name": "ノート",
    "count": 3
   },
   {
-   "name": "ポーチ",
+   "name": "ホルダー",
    "count": 3
   },
   {
@@ -106,10 +111,6 @@
   {
    "name": "収納グッズ",
    "count": 3
-  },
-  {
-   "name": "S字フック",
-   "count": 2
   },
   {
    "name": "Type-C充電池",
@@ -144,6 +145,10 @@
    "count": 2
   },
   {
+   "name": "キーホルダー",
+   "count": 2
+  },
+  {
    "name": "クリスマスリース",
    "count": 2
   },
@@ -160,10 +165,6 @@
    "count": 2
   },
   {
-   "name": "ステレオイヤホン",
-   "count": 2
-  },
-  {
    "name": "スマホスタンド",
    "count": 2
   },
@@ -176,7 +177,7 @@
    "count": 2
   },
   {
-   "name": "ノート",
+   "name": "バッグインバッグ",
    "count": 2
   },
   {
@@ -184,15 +185,7 @@
    "count": 2
   },
   {
-   "name": "フック",
-   "count": 2
-  },
-  {
    "name": "フラワーリボン",
-   "count": 2
-  },
-  {
-   "name": "ホルダー",
    "count": 2
   },
   {
@@ -222,6 +215,14 @@
   {
    "name": "伸縮収納トレー",
    "count": 2
+  },
+  {
+   "name": "排水口ネット",
+   "count": 2
+  },
+  {
+   "name": "文房具",
+   "count": 2
   }
  ],
  "sources": [
@@ -239,6 +240,7 @@
   "Infoseek",
   "JBpress",
   "K-TREND TIMES",
+  "LASISA",
   "LIMO | くらしとお金の経済メディア",
   "My-Room",
   "PR TIMES",
@@ -268,7 +270,6 @@
   "まんまるなライフ",
   "もぐナビ",
   "ウォーカープラス",
-  "ウレぴあ総研",
   "オリコンニュース",
   "キャラクター情報サイト",
   "クランクイン！",
@@ -293,11 +294,410 @@
   "時事ドットコム",
   "東洋経済オンライン",
   "横浜で暮らそう",
+  "毎日新聞",
   "福井新聞社",
   "ｄメニューニュース"
  ],
  "count": 400,
  "items": [
+  {
+   "id": "51bd2326844af886",
+   "url": "https://news.nicovideo.jp/watch/nw20156353?news_ref=50_50",
+   "title_original": "排水口ネットの意外な活用法！ ミニモップにつけたら猫の毛が取れた",
+   "source": "ニコニコニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-21T04:21:24+00:00",
+   "title_ja": "ダイソーの排水口ネットをミニモップにつけて猫の毛を取る活用法",
+   "summary_ja": "排水口ネットをミニモップにつけて使う意外な活用法を紹介しています。掃除の際に猫の毛がしっかりと取れる便利な工夫として役立ちます。",
+   "category": "掃除・洗濯",
+   "axis": "use",
+   "things": [
+    "排水口ネット",
+    "ミニモップ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "d4b0f025ee47c718",
+   "url": "https://topics.smt.docomo.ne.jp/article/ftnews/trend/ftnews-1c9772eeb16b47911a244daf197baddbe41381bc",
+   "title_original": "「ポケットが6つ」「悩みが一発解決」【ダイソー姉妹店】の550円『ポーチ』が意外とよかった",
+   "source": "ｄメニューニュース",
+   "image": "https://img.topics.smt.news.goo.ne.jp/picture/ftnews/m_ftnews-1c9772eeb16b47911a244daf197baddbe41381bc.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-21T04:05:00+00:00",
+   "title_ja": "ダイソー姉妹店の550円ポーチは6つポケット付きで悩み解決",
+   "summary_ja": "ダイソー姉妹店で販売されている550円のポーチです。ポケットが6つ付いており、日々のちょっとした収納の悩みを一発で解決できると使い勝手が好評です。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "ポーチ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "adbb976e4e04a288",
+   "url": "https://lasisa.net/post/177876",
+   "title_original": "【スリコ】車型ランチプレート880円が12月25日発売！ママだけでなく大人女子にも「これで食べたい」と大反響",
+   "source": "LASISA",
+   "image": "https://lasisa.net/wp-content/uploads/2027/12/20261221_3coins_car_lunchplate_02.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-21T03:47:17+00:00",
+   "title_ja": "3COINSの車型ランチプレート880円が12月25日発売",
+   "summary_ja": "3COINSから車型ランチプレートが880円で12月25日に発売されます。子ども用としてはもちろん、大人女子からも可愛いと話題を集めている新商品です。",
+   "category": "キッチン",
+   "axis": "new",
+   "things": [
+    "車型ランチプレート"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "d508315e8641339c",
+   "url": "https://news.nicovideo.jp/watch/nw20156172?news_ref=watch_110_nw9387448",
+   "title_original": "「10キロのお米を冷蔵庫に入れるのにちょうどいい」 3COINSの“お米保存袋セット”が便利！ 「密閉がしっかりしてる",
+   "source": "ニコニコニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-21T03:45:37+00:00",
+   "title_ja": "3COINSのお米保存袋セットは10キロのお米の冷蔵庫保存に便利",
+   "summary_ja": "3COINSのお米保存袋セットは、10キロのお米を冷蔵庫へ入れる際にちょうどよいサイズです。密閉がしっかりとしていて使いやすいと評判の便利なアイテムです。",
+   "category": "キッチン",
+   "axis": "use",
+   "things": [
+    "お米保存袋セット"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "936fe1afb0093ccd",
+   "url": "https://note.com/3c_onshop/n/n308948b50bd3",
+   "title_original": "年末年始の帰省・旅行に使える3COINSグッズ｜元無印店員が選ぶ「荷物が増える冬」に本当に効く7点と、買わなくていい条件",
+   "source": "note #3COINS",
+   "image": "https://assets.st-note.com/production/uploads/images/353124277/rectangle_large_type_2_98ac22366deb3995586132785a3a84e7.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-21T03:13:52+00:00",
+   "title_ja": "3COINSの年末年始の帰省や旅行に役立つ収納・充電グッズ7点",
+   "summary_ja": "元無印店員が選んだ、年末年始の帰省や旅行などの荷物が増える時期に役立つ3COINSのグッズ7点を紹介しています。着る前後の衣類や洗面、充電といった用途別に荷物をすっきりと分けるための実用的な活用法です。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "ポーチ"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "5e92d921e4b9c77d",
+   "url": "https://mainichi.jp/articles/20261221/orc/00m/200/105000c",
+   "title_original": "「オタクに優しい」「ありそうでなかった商品」キャンドゥの映画レビューノート ドラマや観劇にも使いたいとの声",
+   "source": "毎日新聞",
+   "image": "https://cdn.mainichi.jp/vol1/2026/12/21/20261221orc00m200105000p/0c10.jpg?1",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-21T03:05:00+00:00",
+   "title_ja": "キャンドゥの映画レビューノートがオタクに話題",
+   "summary_ja": "キャンドゥから映画レビューノートが登場した。映画だけでなくドラマや観劇の感想を記録するのにも使えると、オタク層の間で便利なアイテムとして注目を集めている。",
+   "category": "文具・手帳",
+   "axis": "new",
+   "things": [
+    "映画レビューノート"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "1d6beceb8744fab5",
+   "url": "https://news.yahoo.co.jp/articles/6e50e8eadc593a398ef89ea5538347c822cc0fb3",
+   "title_original": "ダイソー「THREEPPY」に『トイ・ストーリー』登場！ スケッチ風デザインのトラベルアイテム全21種を用意（クランクイン！）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00196541-crankinn-000-3-view.jpg?exp=10800",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-21T03:00:00+00:00",
+   "title_ja": "ダイソーのTHREEPPYにトイ・ストーリーの新作登場",
+   "summary_ja": "ダイソーのブランドTHREEPPYにトイ・ストーリーのアイテムが登場した。スケッチ風デザインが特徴のトラベルアイテムなど、全21種類を豊富に取り揃えている。",
+   "category": "キャラクター・コラボ",
+   "axis": "new",
+   "things": [
+    "トラベルアイテム"
+   ],
+   "importance": 5
+  },
+  {
+   "id": "e232a0e2636ae353",
+   "url": "https://www.gizmodo.jp/article/2612-3coins-flexible-multi-stand-review",
+   "title_original": "3COINSの「くねくね曲がる板」。スマホやノートPCが快適に使えるようになる万能ギアだった",
+   "source": "Gizmodo",
+   "image": "https://media.loom-app.com/loom/2026/12/18/79f6218a-2672-427d-b30f-176fe63bd904/original.jpg?w=1200&h=630",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-21T03:00:00+00:00",
+   "title_ja": "3COINSのくねくね曲がる板でスマホやPCが快適に",
+   "summary_ja": "3COINSのくねくね曲がる板が、スマートフォンやノートパソコンを快適に使える万能なギアとして活躍する。自由な形に変形させて便利に活用できるアイテムである。",
+   "category": "スマホ・ガジェット",
+   "axis": "use",
+   "things": [
+    "くねくね曲がる板"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "14d5e8fcb633fd42",
+   "url": "https://note.com/liroom/n/n28a9d5508fea",
+   "title_original": "ケーブルスリーブのほつれ問題、グルーガンで解決したよ",
+   "source": "note #ダイソー",
+   "image": "https://assets.st-note.com/production/uploads/images/352307772/rectangle_large_type_2_b71160fce616025f293c50891899e944.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-21T02:32:52+00:00",
+   "title_ja": "ダイソーのグルーガンでケーブルスリーブのほつれを解決",
+   "summary_ja": "デスク周りの配線に使われる網組のケーブルスリーブのほつれ問題を、グルーガンを使って上手に解決する工夫。すっきりとした見た目を維持するための便利な活用法である。",
+   "category": "スマホ・ガジェット",
+   "axis": "use",
+   "things": [
+    "ケーブルスリーブ",
+    "グルーガン"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "0c918004cc094817",
+   "url": "https://note.com/boost_brain/n/nff9261c9da92",
+   "title_original": "引き寄せノートを100均で選んだ夜、書けなかった願いの話",
+   "source": "note #100均",
+   "image": "https://assets.st-note.com/production/uploads/images/353101759/rectangle_large_type_2_3cc5661f8d8927729b1e2db18ab8c294.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-21T02:08:06+00:00",
+   "title_ja": "100均のノートで叶える引き寄せノートの選び方",
+   "summary_ja": "引き寄せノートは100均のもので十分活用できる。安心して願いが書けて後から読み返せることや、家族に見られないようバッグに入る小さめサイズを選ぶのがコツである。",
+   "category": "文具・手帳",
+   "axis": "use",
+   "things": [
+    "ノート"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "78b2f0555ca60ccd",
+   "url": "https://note.com/oochan_minimal/n/nc596463ce279",
+   "title_original": "詰め替えをミニマル化",
+   "source": "note #セリア",
+   "image": "https://assets.st-note.com/production/uploads/images/353088851/rectangle_large_type_2_db51f7f39f390d7a21d9fd772990a28f.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-21T02:04:04+00:00",
+   "title_ja": "セリアの詰め替え容器で容器をミニマル化",
+   "summary_ja": "セリアで購入した新しい詰め替え容器に変更し、日用品の詰め替えをミニマル化する工夫を紹介しています。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "詰め替え容器"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "324fdbfdc63e1e12",
+   "url": "https://grapee.jp/2392798",
+   "title_original": "『スリッパ用ラック』をキッチンに置くと？ 調理中のイライラが解消する活用ワザ【Standard Products】",
+   "source": "grapee.jp",
+   "image": "https://grapee.jp/wp-content/uploads/2026/12/G07805_main02.webp",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-21T02:00:36+00:00",
+   "title_ja": "Standard Productsのスリッパ用ラックをキッチンで活用",
+   "summary_ja": "Standard Productsのスリッパ用ラックをキッチンに置くことで、調理中のイライラを解消する便利な活用方法です。",
+   "category": "キッチン",
+   "axis": "use",
+   "things": [
+    "スリッパ用ラック"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "804b92fe2dcf8c5f",
+   "url": "https://hochi.news/articles/pub_mic_254228.html",
+   "title_original": "ダイソーのホルダーが便利すぎ！「両手が空いて楽ちん！」「サッと使える！」仕事が捗るグッズ",
+   "source": "スポーツ報知",
+   "image": "https://hochi.news/images/publisher/pub_mic_01/2026/12/21/pub_mic_254228/cover.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-21T02:00:00+00:00",
+   "title_ja": "ダイソーのホルダーで仕事が捗る便利グッズ",
+   "summary_ja": "ダイソーで販売されているホルダーを使うことで、両手が空いてサッと使えるようになり、仕事が快適に捗る便利グッズとして紹介されています。",
+   "category": "文具・手帳",
+   "axis": "use",
+   "things": [
+    "ホルダー"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "4886817e3050d5e2",
+   "url": "https://note.com/nuko_kurashi/n/nbb1303410b34",
+   "title_original": "百均のフローリングシートが、掃除を楽にしてくれた話",
+   "source": "note #ダイソー",
+   "image": "https://assets.st-note.com/production/uploads/images/353095453/rectangle_large_type_2_d3a1f82e98b98503b99095b3a69a21d6.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-21T01:57:28+00:00",
+   "title_ja": "ダイソーのフローリングシートで掃除を楽に",
+   "summary_ja": "ダイソーで販売されているフローリング用のドライシートとウェットシートを活用し、日々の掃除の手間を楽にする実例を紹介しています。",
+   "category": "掃除・洗濯",
+   "axis": "use",
+   "things": [
+    "フローリング用シート",
+    "ドライシート",
+    "ウェットシート"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "7dd630644327b1f2",
+   "url": "https://note.com/mikawa_review/n/nd43f2005aed1",
+   "title_original": "セリアで発見！地理の勉強にも使える日本地図スタンプ",
+   "source": "note #セリア",
+   "image": "https://assets.st-note.com/production/uploads/images/353082715/rectangle_large_type_2_34c6d2c04b30d401925d79cbe1ffebfb.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-21T01:29:23+00:00",
+   "title_ja": "セリアで発見した地理の勉強にも使える日本地図スタンプ",
+   "summary_ja": "セリアで日本地図スタンプを発見した。地理の勉強に役立つ便利なアイテムとして注目を集めている商品である。",
+   "category": "文具・手帳",
+   "axis": "new",
+   "things": [
+    "日本地図スタンプ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "ad2e9a477e62b592",
+   "url": "https://news.infoseek.co.jp/article/itmedia_nlab_4148753",
+   "title_original": "セリアのスマホリングをトイレに貼ると…… 目からウロコの活用術に「こんな使い方があるなんて」「めっちゃ良いアイデア」",
+   "source": "Infoseek",
+   "image": "https://media.image.infoseek.co.jp/isnews/photos/itmedia_nlab/itmedia_nlab_4148753_0-enlarge.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-21T00:45:00+00:00",
+   "title_ja": "セリアのスマホリングをトイレに貼る便利な活用術",
+   "summary_ja": "セリアのスマホリングをトイレに貼り付けて使う意外で便利な活用術が紹介されている。目からウロコのアイデアとして好評を得ている。",
+   "category": "スマホ・ガジェット",
+   "axis": "use",
+   "things": [
+    "スマホリング"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "327a03a468463a43",
+   "url": "https://mdpr.jp/gourmet/detail/4897646",
+   "title_original": "ダイソーで100円の食材が高レベル！「給料日前に大助かり！」「他にもうなにもいらんわ」",
+   "source": "モデルプレス",
+   "image": "https://img-mdpr.freetls.fastly.net/article/IGKb/nm/IGKbMXVjkD7OsJOAIKRqgDlJs7W_c3cfUJ0g63D9tXQ.jpg?width=700&disable=upscale&format=auto&quality=80",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T23:00:00+00:00",
+   "title_ja": "ダイソーで買える110円の高レベルな食材特集",
+   "summary_ja": "ダイソーで販売されている110円の食材が高レベルであると話題になっている。給料日前などに大助かりする商品として取り上げられている。",
+   "category": "キッチン",
+   "axis": "new",
+   "things": [
+    "食材"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "b9858d351a15cd9a",
+   "url": "https://hochi.news/articles/pub_mic_254578.html",
+   "title_original": "ダイソーのこれを広げると…？「保温もできるの強すぎる！」料理を守る便利カバー",
+   "source": "スポーツ報知",
+   "image": "https://hochi.news/images/publisher/pub_mic_01/2026/12/21/pub_mic_254578/cover.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T23:00:00+00:00",
+   "title_ja": "ダイソーの料理を守る保温もできる便利カバー",
+   "summary_ja": "ダイソーの広げて使う便利カバーが、料理をしっかり守りながら保温もできる機能性の高さで注目を集めている。",
+   "category": "キッチン",
+   "axis": "use",
+   "things": [
+    "便利カバー"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "f4ea930157b47267",
+   "url": "https://news.livedoor.com/article/detail/33111269",
+   "title_original": "ダイソー新シリーズ「キュンミー」のダブルエンドリップメーカー2色を徹底レビュー",
+   "source": "ライブドアニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T22:30:00+00:00",
+   "title_ja": "ダイソーのキュンミーのダブルエンドリップメーカーのレビュー",
+   "summary_ja": "ダイソーの新シリーズであるキュンミーのダブルエンドリップメーカー2色について、使用感を詳しくレビューしている。メイクでの使い心地や仕上がりを知りたいときに参考になる。",
+   "category": "コスメ・美容",
+   "axis": "use",
+   "things": [
+    "ダブルエンドリップメーカー"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "5e5840bfaeb94d9e",
+   "url": "https://note.com/tatemoji/n/n6abe004fdf67",
+   "title_original": "3COINS×クレヨンしんちゃん「HAPPY BOX」3,850円、予約は今日12月21日12時まで。7点全部使うと1点550円、3点しか使わないと1点1,283円になる分岐",
+   "source": "note #3COINS",
+   "image": "https://assets.st-note.com/production/uploads/images/352998184/rectangle_large_type_2_653a4b8effdb39e5e9fa54484d4ea7f1.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-20T21:47:53+00:00",
+   "title_ja": "3COINSとクレヨンしんちゃんのコラボHAPPY BOX予約",
+   "summary_ja": "3COINSと映画版クレヨンしんちゃんのコラボ商品HAPPY BOX 2027が3,850円で発売される。予約は公式通販のPAL CLOSET限定で12月21日12時まで受付中。",
+   "category": "キャラクター・コラボ",
+   "axis": "new",
+   "things": [
+    "HAPPY BOX"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "a53f6535da68633f",
+   "url": "https://news.yahoo.co.jp/expert/articles/c87f0bedd0f9f13f7595cd0b711810051a41f6d0",
+   "title_original": "【キャンドゥ】使ってみて330円に納得！ひと手間で雰囲気がぐっと良くなる♪便利文具アイテム（あや） - エキスパート",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/ayacp/02784635/title-1796864074754.jpeg?exp=10800",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T21:31:11+00:00",
+   "title_ja": "キャンドゥの330円の便利文具アイテムを使ってみた感想",
+   "summary_ja": "キャンドゥで販売されている330円の便利文具アイテムについて、実際に使ってみて価格に納得できた理由を紹介している。ひと手間で部屋やデスクの雰囲気を良くできる商品。",
+   "category": "文具・手帳",
+   "axis": "use",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "20de2426b74dd974",
+   "url": "https://topics.smt.docomo.ne.jp/article/ftnews/trend/ftnews-a630db8b3a55bfcc5e33c8c15a38ee333ed484a8",
+   "title_original": "これ、何に使うもの？【セリア】の『変な形の置物』が“料理中のモヤモヤ”を解決！「地味に助かる」",
+   "source": "ｄメニューニュース",
+   "image": "https://img.topics.smt.news.goo.ne.jp/picture/ftnews/m_ftnews-a630db8b3a55bfcc5e33c8c15a38ee333ed484a8.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T21:03:00+00:00",
+   "title_ja": "セリアの変な形の置物で料理中のモヤモヤを解決",
+   "summary_ja": "セリアで見つけた変な形の置物が、料理中のちょっとしたモヤモヤを解決してくれると話題になっている。どのような使い道で便利に役立つのか、実際の活用方法が紹介されている。",
+   "category": "キッチン",
+   "axis": "use",
+   "things": [
+    "置物"
+   ],
+   "importance": 3
+  },
   {
    "id": "62fcab8afddc705e",
    "url": "https://yomuno.jp/posts/145203",
@@ -862,6 +1262,24 @@
    "axis": "use",
    "things": [
     "小さな扉"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "017e40c2e3921610",
+   "url": "https://topics.smt.docomo.ne.jp/article/joshi_spa/trend/joshi_spa-1433090?page=2",
+   "title_original": "「2個買ったのに、もっと買い足したい！」3COINSの“3連キーホルダー330円”が便利すぎる。ずっと品切れだったのも納得",
+   "source": "ｄメニューニュース",
+   "image": "https://img.topics.smt.news.goo.ne.jp/-/20261218013440/img/dmenu_service-brand-logo_200x200.png",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T06:39:18+00:00",
+   "title_ja": "3COINSの3連キーホルダー",
+   "summary_ja": "3COINSで販売されている330円の3連キーホルダーです。品切れが続いていた人気商品で、使い勝手の良さから追加購入を希望する声が上がるほど便利に活用できます。",
+   "category": "ファッション・小物",
+   "axis": "use",
+   "things": [
+    "キーホルダー"
    ],
    "importance": 4
   },
@@ -6477,25 +6895,6 @@
    "importance": 4
   },
   {
-   "id": "359d1317fc5ca934",
-   "url": "https://note.com/pure_wren5326/n/n7bf167e2d7cf",
-   "title_original": "542日目 年賀状は絶滅危惧種？",
-   "source": "note #100均",
-   "image": "https://assets.st-note.com/production/uploads/images/350089707/rectangle_large_type_2_937e8c7eab3f6035b943f5aaa74ae8fa.jpg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-15T09:41:31+00:00",
-   "title_ja": "100均で年賀状作成用のハンコやシールを探す体験談",
-   "summary_ja": "年賀状作成の手間を省くため、100均でハンコやシールなどの年賀状グッズを購入しようとした体験談です。時期や店舗によっては商品が手に入らない場合があります。",
-   "category": "文具・手帳",
-   "axis": "use",
-   "things": [
-    "ハンコ",
-    "シール"
-   ],
-   "importance": 2
-  },
-  {
    "id": "c4d1bf9206195fcb",
    "url": "https://limo.media/articles/-/152924",
    "title_original": "セリアの「サンエックスユニバースの豆本みたいな消しゴム」…にゃんにゃんにゃんこやたれぱんだといった人気キャラ盛りだくさんで懐かしい 平成一桁生まれならマストバイ！100円ショップの文房具を購入レビューします | 概要 | LIMO | くらしとお金の経済メディア",
@@ -6548,24 +6947,6 @@
     "ボードゲーム"
    ],
    "importance": 4
-  },
-  {
-   "id": "457ee20b5814c917",
-   "url": "https://note.com/3syaku/n/n3408bd2db62f",
-   "title_original": "似ているゲームを、どこから「パクリ」と呼ぶのか考えてみた話",
-   "source": "note #3COINS",
-   "image": "https://assets.st-note.com/production/uploads/images/350005622/rectangle_large_type_2_5f55ef28d55dccb1f09fcc866f4c5701.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-15T09:07:27+00:00",
-   "title_ja": "3COINSのカードゲーム「私はアクター」の類似性を考察",
-   "summary_ja": "3COINSの新作カードゲーム「私はアクター」が他社の既存ゲームに類似しているという話題から、作品同士の影響や模倣の境目について考察されたブログです。どこからが過度な真似と言えるのかを考えています。",
-   "category": "その他",
-   "axis": "use",
-   "things": [
-    "私はアクター"
-   ],
-   "importance": 3
   },
   {
    "id": "47d1638503a19892",
@@ -6779,25 +7160,6 @@
     "フェイス&スカルプウォーターピーラー"
    ],
    "importance": 4
-  },
-  {
-   "id": "b63d89b0eb9cc786",
-   "url": "https://note.com/okashi_np/n/n97bf89df7569",
-   "title_original": "本日の新製品 2026/12/15(チロルチョコ、ブルボン、おやつカンパニー)",
-   "source": "note #ダイソー",
-   "image": "https://assets.st-note.com/img/1797315836-b1uMOgEAD6vypsi0a8Fk7Uhd.png",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-15T06:39:25+00:00",
-   "title_ja": "ダイソーなどの100均で買える108円の新作菓子キャラメルもち",
-   "summary_ja": "チャネル限定のお菓子として「キャラメルもち」と「キャラメルもち〈袋〉」が税込108円で登場しました。1袋5個入りで、100円ショップなどで手軽に購入できる新作スイーツです。",
-   "category": "その他",
-   "axis": "new",
-   "things": [
-    "キャラメルもち",
-    "キャラメルもち〈袋〉"
-   ],
-   "importance": 2
   },
   {
    "id": "efc2ca06ae9ba589",
@@ -7081,22 +7443,6 @@
    "importance": 3
   },
   {
-   "id": "fc6bc81097d4e4d0",
-   "url": "https://note.com/keen_gecko2474/n/nf067db7a7222",
-   "title_original": "【メルカリ副業・せどり】ダイソー・セリアで少額から始める100均仕入れ！私の仕入れの脳内すべてお見せします！リサーチから販売まで完全ガイド",
-   "source": "note #100均",
-   "image": "https://assets.st-note.com/img/1797165230-WcEu2yjQD0Lb5aPGFof6eNSU.png",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-14T04:51:08+00:00",
-   "title_ja": "ダイソー・セリアで始める100均仕入れガイド",
-   "summary_ja": "ダイソーやセリアで低価格商品を仕入れ、メルカリで転売する手順をリサーチから販売まで詳しく解説。副業初心者でも少額から始められるポイントを紹介します。実際に使える商品例や注意点も併せて解説。",
-   "category": "お店・ブランド",
-   "axis": "use",
-   "things": [],
-   "importance": 3
-  },
-  {
    "id": "c9529e7bf8e4232a",
    "url": "https://news.livedoor.com/topics/detail/33055995",
    "title_original": "ダイソーの推し活マルチバッグ ポケット充実でぬい活に人気 (2026年12月14日掲載)",
@@ -7113,338 +7459,6 @@
     "マルチバッグ"
    ],
    "importance": 4
-  },
-  {
-   "id": "8361df7acc72ab36",
-   "url": "https://note.com/ozora_lab/n/n6709a53adeb3",
-   "title_original": "【ボドゲ話題帖 第34回】3COINSの新ボードゲームが12月19日発売｜ボードゲーム｜3COINS｜プチプラ｜年末年始",
-   "source": "note #3COINS",
-   "image": "https://assets.st-note.com/img/1797221376-wOhZp43L95UvATMf7SyQGjdV.png",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-14T04:10:28+00:00",
-   "title_ja": "3COINSの新ボードゲームが12月19日発売",
-   "summary_ja": "3COINSで12月19日に発売される新作ボードゲームを紹介。プチプラで手軽に楽しめる年末年始のレジャー向け商品で、家族や友人と遊べる内容が期待されています。",
-   "category": "その他",
-   "axis": "new",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "b49b7b4718e53a6b",
-   "url": "https://www.oricon.co.jp/news/2499482/comment",
-   "title_original": "コメント | バッグを床に直接置きたくない…3COINSの330円便利グッズに「めっちゃ欲しかったやつ」「探してたのこれー」",
-   "source": "オリコンニュース",
-   "image": "https://contents.oricon.co.jp/upimg/news/2500000/2499482/20261120_105742_p_l_81160013.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-14T03:50:01+00:00",
-   "title_ja": "3COINSの330円バッグ置きグッズ登場",
-   "summary_ja": "3COINSの330円グッズは、バッグを床に直接置かずに済む便利アイテムで、欲しかった人が多数。ダブル構造で安定感があり、コスパも高評価です。",
-   "category": "収納・整理",
-   "axis": "new",
-   "things": [],
-   "importance": 2
-  },
-  {
-   "id": "222c38bb0f830486",
-   "url": "https://news.infoseek.co.jp/article/itmedia_mobile_20261214036",
-   "title_original": "【ダイソー】220円の「ステレオイヤホン」 ジッパー式で絡まりにくい、マイクやリモコンも搭載",
-   "source": "Infoseek",
-   "image": "https://media.image.infoseek.co.jp/isnews/photos/itmedia_mobile/itmedia_mobile_20261214036_0.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-14T01:05:08+00:00",
-   "title_ja": "ダイソーの220円ジッパー式ステレオイヤホン",
-   "summary_ja": "ダイソーで220円のステレオイヤホンが販売されている。ジッパー式を採用しておりコードが絡まりにくく、便利なマイクやリモコンも搭載されている。",
-   "category": "スマホ・ガジェット",
-   "axis": "new",
-   "things": [
-    "ステレオイヤホン"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "4dd8e41b80c10973",
-   "url": "https://www.itmedia.co.jp/mobile/articles/2612/14/news036.html",
-   "title_original": "【ダイソー】220円の「ステレオイヤホン」 ジッパー式で絡まりにくい、マイクやリモコンも搭載：100均ガジェットPick Up - ITmedia Mobile",
-   "source": "ITmedia",
-   "image": "https://image.itmedia.co.jp/mobile/articles/2612/14/l_asa_100item_01.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-14T01:00:00+00:00",
-   "title_ja": "ダイソー220円ステレオイヤホン発売",
-   "summary_ja": "ダイソーから220円のステレオイヤホンが発売。ジッパー式で絡まりにくく、マイクとリモコン付きと機能充実。100円ショップながら使い勝手が抜群です。",
-   "category": "スマホ・ガジェット",
-   "axis": "new",
-   "things": [
-    "ステレオイヤホン"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "c23ad8c74ae3d89b",
-   "url": "https://www.chiba-tv.com/plus/detail/amp/2026122317979",
-   "title_original": "【セリア】車の中で大活躍する110円グッズ登場♡驚きのダブル仕様！？くるっと回転でコスパも抜群",
-   "source": "千葉テレビ放送株式会社",
-   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1504977320675345739/origin_1.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T22:42:56+00:00",
-   "title_ja": "セリアの110円車内ダブル仕様グッズ",
-   "summary_ja": "セリアの110円グッズは、車内でくるっと回転するダブル仕様で、収納や小物整理に便利。コスパが高く、車内の整理整頓に役立ちます。",
-   "category": "インテリア・季節",
-   "axis": "new",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "50984df4e9c063fe",
-   "url": "https://news.yahoo.co.jp/expert/articles/1206e2e60774b3ec70ea1e6f54aa0ddda77ff719",
-   "title_original": "【キャンドゥ】とんでもなく可愛い新作ポーチ登場！ガバッと開いてみると…！機能性も文句なし♪（あや） - エキスパート",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/ayacp/02783294/title-1796693338727.jpeg?exp=10800",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T21:31:01+00:00",
-   "title_ja": "キャンドゥの可愛い新作ポーチの機能性",
-   "summary_ja": "キャンドゥから可愛い新作ポーチが登場。ガバッと開く仕様になっており、機能性も文句なしの使いやすいアイテムとなっている。",
-   "category": "ファッション・小物",
-   "axis": "new",
-   "things": [
-    "ポーチ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "7a9a56a2a5f57775",
-   "url": "https://yomuno.jp/posts/145226",
-   "title_original": "【スタンダードプロダクツ】220円〜330円で毎日のプチストレス解消！マニア激推しの「神便利グッズ」4選",
-   "source": "ヨムーノ",
-   "image": "https://image.yomuno.jp/store/article/145226/header_image/large-923a54eedee7c057bb48f70c150bd72d.jpeg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T20:01:33+00:00",
-   "title_ja": "Standard Productsの便利グッズ4選",
-   "summary_ja": "Standard Productsで220円から330円で買える、毎日の小さなストレスを解消してくれるマニア激推しの便利グッズ4選を紹介。",
-   "category": "その他",
-   "axis": "use",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "4128d7d288ef4917",
-   "url": "https://ure.pia.co.jp/articles/-/3599165",
-   "title_original": "【ディズニー】これは即買い！ダイソー「THREEPPY」の“シンデレラ新作アイテム”が格安なのに美麗クオリティ♪",
-   "source": "ウレぴあ総研",
-   "image": "https://urepia.ismcdn.jp/mwimgs/5/3/-/img_5325ebf1a1d87feaa72f3e8eb4d22fe4108477.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T11:15:00+00:00",
-   "title_ja": "ダイソーのTHREEPPYからディズニー「シンデレラ」の新作アイテムが登場",
-   "summary_ja": "ダイソーが展開するブランド「THREEPPY」から、ディズニー作品「シンデレラ」をモチーフにした新作アイテムが発売されました。手頃な価格でありながらクオリティの高いデザインに仕上げられています。",
-   "category": "キャラクター・コラボ",
-   "axis": "new",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "55590b8b92609e50",
-   "url": "https://news.yahoo.co.jp/articles/9d50f16b2ea0273dc8dc85cdb2fed1d4a4382b10",
-   "title_original": "【100均】ダイソーのアルパカ調ボアで黒とベージュの「リバーシブルバッグ」をハンドメイド 手縫いで完成（LIMO）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00015138-toushin-000-1-view.jpg?exp=10800",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T10:11:00+00:00",
-   "title_ja": "ダイソーのアルパカ調ボアで作る手縫いリバーシブルバッグのハンドメイド",
-   "summary_ja": "ダイソーで販売されているアルパカ調ボアを使用し、手縫いで黒とベージュのリバーシブルバッグをハンドメイド作成した事例です。100均の素材を活かした手芸・活用のアイデアが紹介されています。",
-   "category": "ファッション・小物",
-   "axis": "use",
-   "things": [
-    "アルパカ調ボア"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "62ae13e3604aab1e",
-   "url": "https://www.youtube.com/watch?v=haRqizYHJ6M",
-   "title_original": "【ダイソー購入品】見つけたら即買い！漫画本用収納ケース＆小物ストレージボックス",
-   "source": "100円ショップの気になる一品（ヒャッキニ）",
-   "image": "https://i1.ytimg.com/vi/haRqizYHJ6M/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-13T10:00:32+00:00",
-   "title_ja": "ダイソーの漫画本収納ケースと小物ボックスを活用",
-   "summary_ja": "ダイソーで販売中の漫画本用収納ケースと、小・大サイズの小物釣り具ストレージボックスを紹介。漫画本はもちろん、フィギュアやガンプラ、釣り道具の整理にも便利です。収納スペースを有効活用でき、見た目もすっきりします。",
-   "category": "収納・整理",
-   "axis": "use",
-   "things": [
-    "漫画本用収納ケース",
-    "小物釣り具ストレージボックス（小）",
-    "小物釣り具ストレージボックス（大）"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "d1a7b42c32a768d7",
-   "url": "https://www.youtube.com/watch?v=FPyKfkKu41g",
-   "title_original": "【100均】この発想はズルすぎる！新商品がすごい！便利＆人気アイテム【ダイソー＆セリア】",
-   "source": "まんまるなライフ",
-   "image": "https://i3.ytimg.com/vi/FPyKfkKu41g/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-13T10:00:13+00:00",
-   "title_ja": "ダイソー・セリアの新作バッグインバッグと皮入れケース付ピーラー",
-   "summary_ja": "ダイソーとセリアの新作アイテムをピックアップ。バッグインバッグはバッグの中身を整理でき、皮入れケース付ピーラーは従来にない便利さ。その他、メッシュネットフックや携帯用泡ポンプなど、使い勝手が高い商品を紹介します。",
-   "category": "収納・整理",
-   "axis": "new",
-   "things": [
-    "バッグインバッグ",
-    "皮入れケース付ピーラー",
-    "メッシュネットフック",
-    "泡で出てくる携帯用泡ポンプ"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "8cd08c92d5d87ecc",
-   "url": "https://news.allabout.co.jp/articles/o/135633",
-   "title_original": "「味噌玉の作り置きに」3COINSの“シリコーン小分け保存容器”が便利。カレー・離乳食の冷凍保存にも好評",
-   "source": "All About ニュース",
-   "image": "https://ix-news.aacdn.jp/aa_news/article/2026/12/11/6b1b91179beef.jpg?im=AspectCrop=(16,9);Resize=(1600,900)",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T10:00:00+00:00",
-   "title_ja": "3COINSのシリコーン小分け保存容器で味噌玉や離乳食を簡単保存",
-   "summary_ja": "3COINSのシリコーン製小分け保存容器は、味噌玉の作り置きやカレー、離乳食の冷凍保存に最適。シリコン素材で密閉性が高く、衛生的に小分けできるので、調理の手間が省けます。",
-   "category": "キッチン",
-   "axis": "use",
-   "things": [
-    "シリコーン小分け保存容器"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "e47bcd16f1e94cb5",
-   "url": "https://topics.smt.docomo.ne.jp/article/allaboutnews/life/allaboutnews-169933",
-   "title_original": "「お正月にぴったりですね〜！」3COINSの新作“ボトル飾り”が好評。水引デザインで日本酒を華やかに演出",
-   "source": "ｄメニューニュース",
-   "image": "https://img.topics.smt.news.goo.ne.jp/picture/allaboutnews/m_allaboutnews-169933.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T09:55:00+00:00",
-   "title_ja": "3COINSの新作水引デザインボトル飾りで日本酒を華やかに",
-   "summary_ja": "3COINSから新発売の水引デザインボトル飾りは、正月やお祝いの場で日本酒の瓶を華やかに演出。手軽に取り付けられ、和風の雰囲気をプラスします。",
-   "category": "インテリア・季節",
-   "axis": "new",
-   "things": [
-    "ボトル飾り"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "9b479dabf6048f28",
-   "url": "https://limo.media/articles/-/151905",
-   "title_original": "【3COINS】トイレの生活感を隠す！「トイレ収納ケース」など3品が550円から。最大4ロール収納や2段積みで床まわりすっきり ペーパー用は扉付きで最大4ロール、2段に積めるケースはゴミ箱にも。アイボリーでそろう3品 | 概要 | LIMO | くらしとお金の経済メディア",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "image": "https://img.limo.media/mw/47b1dcc544bc00535da4456f7532acfb102246.jpg?v=3&variant=ogp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T09:45:00+00:00",
-   "title_ja": "3COINSのアイボリー調トイレ収納ケースなど3品が550円から登場",
-   "summary_ja": "3COINSから、生活感を隠せるアイボリーカラーのトイレ収納アイテム3品が550円から登場。トイレットペーパーを最大4ロール収納できる扉付きケースや、2段積めてゴミ箱にもなるケースが用意されています。",
-   "category": "収納・整理",
-   "axis": "new",
-   "things": [
-    "トイレ収納ケース"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "91c7566f0283b846",
-   "url": "https://article.auone.jp/ed3fe38d-f3c4-4c25-b004-7270ddea0b67",
-   "title_original": "ダイソー「知らなきゃ損」「マジで衝撃！」年末の大掃除がラクになる！超使える掃除グッズ5選",
-   "source": "au Webポータル",
-   "image": "https://portal.auone.jp/media/thumbnails/2026/12/13/https___news_jp_i_1504770680418222161_w444.webp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T09:01:27+00:00",
-   "title_ja": "年末の大掃除を効率化するダイソーのおすすめ掃除グッズ5選",
-   "summary_ja": "年末の部屋のお手入れや大掃除に役立つ、ダイソーのお掃除グッズ5選を紹介します。手間のかかる掃除作業をラクにしてくれる、持っておくと便利なアイテムが活用できます。",
-   "category": "掃除・洗濯",
-   "axis": "use",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "73e0d6e7c69c4f7d",
-   "url": "https://article.auone.jp/237e85ac-79ab-4cac-b59e-4b562c216c74",
-   "title_original": "年末の大掃除ラクになるじゃん！ダイソーの「天才お掃除グッズ」3選。全部550円以下でコスパが高すぎるのよ！",
-   "source": "au Webポータル",
-   "image": "https://portal.auone.jp/media/thumbnails/2026/12/13/https___news_jp_i_1504765999084273915_w625.webp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T08:42:50+00:00",
-   "title_ja": "年末の大掃除に活用できるダイソーの550円以下のお掃除グッズ3選",
-   "summary_ja": "年末の大掃除作業を手軽にできる、ダイソーのお掃除グッズ3選を紹介します。すべて550円以下で購入できる手頃な価格帯で、手軽に大掃除の準備を整えたい方に役立つラインナップです。",
-   "category": "掃除・洗濯",
-   "axis": "use",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "feaa9bbe0e671336",
-   "url": "https://news.yahoo.co.jp/articles/09915bc03f58a745ae6014ee9bd7627329a66714",
-   "title_original": "年末の大掃除ラクになるじゃん！ダイソーの「優秀お掃除グッズ」3選。全部550円以下でコスパ抜群なんです！",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00010000-huffpost-000-1-view.jpg?exp=10800",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T08:30:02+00:00",
-   "title_ja": "ダイソーの手軽に買える550円以下の大掃除向けお掃除グッズ3選",
-   "summary_ja": "ダイソーで購入できる、年末の大掃除に重宝するお掃除グッズ3選を紹介します。全商品が550円以下と手頃な価格で揃えられ、年末の掃除作業を効率良く進める際に活用できます。",
-   "category": "掃除・洗濯",
-   "axis": "use",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "1ab7fe0e6b3acf2f",
-   "url": "https://grapee.jp/2390736",
-   "title_original": "セリアのS字フックで『車内』が快適！ ゴミ処理にも役立つ便利な活用アイディア【3選】",
-   "source": "grapee.jp",
-   "image": "https://grapee.jp/wp-content/uploads/2026/12/G07581_main03.webp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T08:20:05+00:00",
-   "title_ja": "セリアのS字フックを活用して車内を快適にするアイデア3選",
-   "summary_ja": "セリアのS字フックを使った、車内空間を快適にする活用アイデア3選を紹介します。ゴミ処理など車の中でのちょっとした困りごとを解決し、使い勝手を良くするための工夫がまとめられています。",
-   "category": "収納・整理",
-   "axis": "use",
-   "things": [
-    "S字フック"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "489b6e20d86ce132",
-   "url": "http://www.excite.co.jp/news/article/Grape_2390736",
-   "title_original": "セリアのフック、車の『バー』に掛けるだけ！ 車内が快適になる3つの活用術がこちら",
-   "source": "Excite エキサイト",
-   "image": "https://s.eximg.jp/exnews/feed/Grape/8b/Grape_2390736/Grape_2390736_1.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-13T08:20:00+00:00",
-   "title_ja": "セリアのフックで車のバーを活用して車内を快適にする方法",
-   "summary_ja": "セリアのフックを車のバーに掛けて使う方法を紹介。車内をより快適にするための3つの活用術について分かりやすく解説している。",
-   "category": "インテリア・季節",
-   "axis": "use",
-   "things": [
-    "フック",
-    "バー"
-   ],
-   "importance": 3
   }
  ]
 }
