@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T07:38:04.738833+09:00",
+ "updated_at": "2026-12-25T14:25:08.947958+09:00",
  "categories": [
   "収納・整理",
   "キッチン",
@@ -27,40 +27,40 @@
   "国内"
  ],
  "digest": {
-  "generated_at": "2026-12-25T07:40:37.968380+09:00",
+  "generated_at": "2026-12-25T14:26:46.473162+09:00",
   "days": 3,
   "period": "12月24日〜12月25日",
   "count": 45,
   "new_count": 17,
   "use_count": 28,
-  "overview": "12月24日から25日にかけて、キャラクターグッズやDIYツールなどの新作紹介のほか、収納術や掃除・調理の便利な使い方を取り上げる記事が多く見られました。",
-  "new": "キャンドゥでのエンジェルブルーやサンリオ、ダイソーのゴッホ関連グッズといったキャラクターやデザイン性の高い新作が注目を集めています。",
-  "use": "ミニキャリーケースや額縁を用いた収納の工夫、洗濯ネットの修理やキャンプの準備など、日常の不便を解消する様々な活用法が紹介されています。",
+  "overview": "12月24日から25日にかけて、100円ショップの活用術や新作に関する記事が45件集まりました。日常の困りごとを解決する収納アイデアや、キャラクターコラボの新作、季節行事を彩る手作りアイテムなどが幅広く紹介されています。",
+  "new": "キャラクターコラボやDIY工具、収納ラックなど、各社の新商品が続々と登場し、特に3COINSの収納やダイソーのツールが注目されています。",
+  "use": "収納の工夫や季節行事の準備、日用品の修理など、既存商品を本来の用途以外へ転用するアイデア記事が目立ちます。",
   "points": [
    {
-    "title": "エンジェルブルーの雑貨",
-    "body": "キャンドゥにてエンジェルブルーのキャラクター「ナカムラくん」のカラビナ付きケースやアクリルスタンドなど、全14品番のアイテムが販売されています。"
+    "title": "セリアの収納アイデア",
+    "body": "フックやミニバインダー、プランタースタンドなどを使った収納やDIY術が紹介されています。特に冷蔵庫横の活用や、猫用食器台への転用など暮らしの不便を解消する工夫が豊富です。"
    },
    {
-    "title": "ゴッホのカードセット",
-    "body": "ダイソーで販売されているゴッホの絵画デザインを用いたカードセットは、110円でありながらカード10枚とシールが付属する豪華な仕様で話題です。"
+    "title": "ダイソーの活用術",
+    "body": "水やりチェッカーやミニキャリーケース、ハンドマスクなど多岐にわたる商品が取り上げられています。推し活グッズの収納や証明写真の印刷など、日常の課題解決に活用されています。"
    },
    {
-    "title": "額縁と毛糸のジュエリーケース",
-    "body": "ダイソーの極太毛糸とセリアの額縁を組み合わせて敷き詰めることで、おしゃれで実用的なアクセサリー収納を作るDIYアイデアが紹介されています。"
+    "title": "3COINSの新作と定番",
+    "body": "スライド式収納ラックやごはん保存容器、スマホスタンド機能付きポーチなどが紹介されています。高見えするデザインや、価格以上の実用性がユーザーから高く評価されています。"
    },
    {
-    "title": "洗濯ネットの簡単ファスナー修理",
-    "body": "セリアなどの洗濯ネットで壊れやすいファスナーの引き手は、手芸コーナーで買える丸ゴムを使うことで簡単かつ安く修理できると紹介されています。"
+    "title": "キャラクターコラボ",
+    "body": "セリアのリラックマやサンリオ、キャンドゥのTHE DOGやエンジェルブルーなど、多彩なキャラクター雑貨が新作として発売され、SNS等で話題を集めています。"
    }
   ],
   "keywords": [
-   "ダイソー",
    "セリア",
-   "キャンドゥ",
+   "ダイソー",
    "3COINS",
+   "キャンドゥ",
    "収納",
-   "新作"
+   "キャラクター"
   ]
  },
  "things": [
@@ -93,11 +93,19 @@
    "count": 3
   },
   {
+   "name": "ガジェットポーチ",
+   "count": 3
+  },
+  {
    "name": "キーホルダー",
    "count": 3
   },
   {
    "name": "サンリオグッズ",
+   "count": 3
+  },
+  {
+   "name": "スマホスタンド",
    "count": 3
   },
   {
@@ -149,10 +157,6 @@
    "count": 2
   },
   {
-   "name": "ガジェットポーチ",
-   "count": 2
-  },
-  {
    "name": "ガジェット収納ケース",
    "count": 2
   },
@@ -169,15 +173,15 @@
    "count": 2
   },
   {
+   "name": "ゴミ箱",
+   "count": 2
+  },
+  {
    "name": "シリコンおかずカップ",
    "count": 2
   },
   {
    "name": "シール帳",
-   "count": 2
-  },
-  {
-   "name": "スマホスタンド",
    "count": 2
   },
   {
@@ -219,10 +223,6 @@
   {
    "name": "リップクリーム",
    "count": 2
-  },
-  {
-   "name": "ワイヤーネット",
-   "count": 2
   }
  ],
  "sources": [
@@ -238,6 +238,7 @@
   "ITmedia",
   "Infoseek",
   "K-TREND TIMES",
+  "KNB WEB",
   "LASISA",
   "LIMO | くらしとお金の経済メディア",
   "My-Room",
@@ -291,8 +292,219 @@
   "福井新聞社",
   "ｄメニューニュース"
  ],
- "count": 400,
+ "count": 403,
  "items": [
+  {
+   "id": "bc939b0a8ee68bc7",
+   "url": "https://news.yahoo.co.jp/articles/a9cec0a89ba45f9bc378943ed65b30ab1e2d1fc4",
+   "title_original": "ダイソー×セリアの材料で作るお正月アイテムがおしゃれすぎ！ 「めちゃセンス良い」「作ります！」と26万再生（ねとらぼ）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-10183183-it_nlab-000-1-view.jpg?exp=10800",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-25T05:00:00+00:00",
+   "title_ja": "ダイソーとセリアの材料で作るお正月飾り",
+   "summary_ja": "ダイソーとセリアで販売されている材料を組み合わせた、おしゃれなお正月用アイテムの作り方が紹介されています。SNSでも話題となっており、手作りで季節の飾り付けを楽しみたい人におすすめの内容です。",
+   "category": "インテリア・季節",
+   "axis": "use",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "31594ebcc0f3048b",
+   "url": "https://note.com/shiny_loris4649/n/n92e4a811b1fd",
+   "title_original": "ついに水やり！真っ白だった水やりチェッカーに、水色が戻ってきました🌱",
+   "source": "note #ダイソー",
+   "image": "https://assets.st-note.com/production/uploads/images/355358263/rectangle_large_type_2_25103b84d44d4aa0f07d9c81ace1ced7.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-25T04:54:44+00:00",
+   "title_ja": "ダイソーの水やりチェッカーで植物を管理する",
+   "summary_ja": "ダイソーの水やりチェッカーを使用した植物の管理記録です。土に挿すことで水やりのタイミングを色で確認できる仕組みを活用し、ブルーベリーの栽培に役立てています。",
+   "category": "その他",
+   "axis": "use",
+   "things": [
+    "水やりチェッカー"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "b3a376fcc84c3f17",
+   "url": "https://www.knb.ne.jp/nannan/8131/?category=3",
+   "title_original": "スリコで今年売れたものTOP20！【3COINS】収納・キッチン・雑貨の年間ランキング【2026年版】",
+   "source": "KNB WEB",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-25T03:05:09+00:00",
+   "title_ja": "3COINSの年間売れ筋商品TOP20",
+   "summary_ja": "3COINSで2026年に人気を集めた商品をランキング形式で紹介しています。収納、キッチン、雑貨などのカテゴリから、多くのユーザーに支持されたヒットアイテムを振り返ります。",
+   "category": "お店・ブランド",
+   "axis": "new",
+   "things": [],
+   "importance": 5
+  },
+  {
+   "id": "3ea8676f85fa68fb",
+   "url": "https://topics.smt.docomo.ne.jp/article/ftnews/trend/ftnews-91340b8650b3d0f1765e546ec74763b31f0725c6",
+   "title_original": "【セリア】で見つけた『謎の輪っか』→バッグにつけると“超便利”だった！「もう手放せない！」",
+   "source": "ｄメニューニュース",
+   "image": "https://img.topics.smt.news.goo.ne.jp/picture/ftnews/m_ftnews-91340b8650b3d0f1765e546ec74763b31f0725c6.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-25T03:03:00+00:00",
+   "title_ja": "セリアで見つけたバッグ用便利アイテム",
+   "summary_ja": "セリアで販売されている輪っか状のアイテムについて、バッグに取り付けると非常に便利になるという活用法を紹介しています。一度使うと手放せなくなる便利な使い方が注目されています。",
+   "category": "ファッション・小物",
+   "axis": "use",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "45af0002fcd5c086",
+   "url": "https://www.chiba-tv.com/plus/detail/2026122357124",
+   "title_original": "「ただの飾りかと思ったら…」 荷物が多い雨の日でも手が空く、100均活用術がこちら",
+   "source": "千葉テレビ放送株式会社",
+   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1509027447150790216/origin_1.webp",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-25T02:56:24+00:00",
+   "title_ja": "100均アイテムを活用して雨の日の荷物を楽にする方法",
+   "summary_ja": "雨の日に荷物が多くなる際、手が空くようにするための100均アイテムの活用術です。一見するとただの飾りや小物に見えるものが、工夫次第で便利な道具に変わるアイデアを紹介しています。",
+   "category": "その他",
+   "axis": "use",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "7355e8f06b7fc220",
+   "url": "https://article.auone.jp/bc81dc13-0718-458c-aab8-801daeb82dad",
+   "title_original": "【セリア】収納もディスプレイもこれ1つ！暮らしの不便を解消してくれる技ありフック3選",
+   "source": "au Webポータル",
+   "image": "https://portal.auone.jp/media/thumbnails/2026/12/25/https___news_jp_i_1509025460263076853_w1280.webp",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-25T02:48:25+00:00",
+   "title_ja": "セリアの暮らしの不便を解消する技ありフック3選",
+   "summary_ja": "セリアで購入できる、収納やディスプレイに役立つ技ありフック3選を紹介。暮らしの不便を解消してくれる便利な使い道がわかる。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "フック"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "11070c7bf637bacc",
+   "url": "https://nlab.itmedia.co.jp/fav/articles/4148338/2",
+   "title_original": "旅のお供に。3COINSの660円“スマホスタンドになる”ガジェットポーチの収納力や実用性を正直レビュー",
+   "source": "ねとらぼ",
+   "image": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1798022052_1797991490_1797916431_1797040894_c1a3619fe9b9246c73c505fce3545021_1200x630.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-25T02:45:00+00:00",
+   "title_ja": "3COINSのスマホスタンドになるガジェットポーチ",
+   "summary_ja": "3COINSで660円で販売されている、スマホスタンド機能付きガジェットポーチの収納力や実用性を正直にレビュー。",
+   "category": "スマホ・ガジェット",
+   "axis": "use",
+   "things": [
+    "ガジェットポーチ",
+    "スマホスタンド"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "aab6e07e58999438",
+   "url": "https://note.com/royal_viper4955/n/n3a4e653271d0",
+   "title_original": "エアコンが止まっても凍えない！家にあるもの＆100均グッズで乗り切る「真冬の停電対策」5選",
+   "source": "note #100均",
+   "image": "https://assets.st-note.com/production/uploads/images/355297723/rectangle_large_type_2_83ce42c085c8042edd759a283712a2ec.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-25T02:38:44+00:00",
+   "title_ja": "真冬の停電対策に役立つ100均グッズの活用法",
+   "summary_ja": "真冬の地震や大雪による停電に備え、エアコンが使えない状況を家にあるものと100均グッズで乗り切る防災術5選を紹介。",
+   "category": "その他",
+   "axis": "use",
+   "things": [
+    "防寒グッズ"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "369e29480c8b3746",
+   "url": "https://article.auone.jp/c2c4f004-2729-41d6-b316-0e13fa04798b",
+   "title_original": "【セリア】出先でゴミを捨てる場所がない悩みに！イヤホンケースが簡易ゴミ箱になるお出かけグッズ3選",
+   "source": "au Webポータル",
+   "image": "https://portal.auone.jp/media/thumbnails/2026/12/25/101483_w1280.webp",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-25T02:30:15+00:00",
+   "title_ja": "セリアのイヤホンケースを簡易ゴミ箱にするお出かけグッズ",
+   "summary_ja": "セリアで見つけた、出先でゴミを捨てる困りごとを解決するイヤホンケースを活用した簡易ゴミ箱などのお出かけグッズ3選。",
+   "category": "その他",
+   "axis": "use",
+   "things": [
+    "イヤホンケース",
+    "ゴミ箱"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "5938428fad288595",
+   "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-25-134693-511",
+   "title_original": "100円ショップのSeria（セリア）に「リラックマ」の文具・雑貨が登場！2026年12月末頃より順次発売開始",
+   "source": "Excite エキサイト",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-25T02:15:00+00:00",
+   "title_ja": "セリアからリラックマの文具や雑貨が2026年12月下旬より順次登場",
+   "summary_ja": "セリアにて、人気キャラクター「リラックマ」の文具や雑貨が2026年12月末頃から順次発売されます。詳細なラインナップは未定ですが、店頭に並ぶのが楽しみなコラボ商品です。",
+   "category": "キャラクター・コラボ",
+   "axis": "new",
+   "things": [
+    "文具",
+    "雑貨"
+   ],
+   "importance": 5
+  },
+  {
+   "id": "5efdd20e396bb2b6",
+   "url": "https://limo.media/articles/-/154344",
+   "title_original": "【100均DIY】体格差のある兄妹猫に「高さを変えられる食器台」 セリアのプランタースタンドを裏返すだけ",
+   "source": "LIMO | くらしとお金の経済メディア",
+   "image": "https://img.limo.media/mw/d9aaeb0cc598fdf5e4eef22f6f4cdc1798503.jpg?v=3&variant=ogp",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-25T00:31:00+00:00",
+   "title_ja": "セリアのプランタースタンドで作る猫用食器台のDIY術",
+   "summary_ja": "セリアのプランタースタンドを裏返すだけで、猫の体格に合わせて高さを調節できる食器台が作れます。DIY初心者でも手軽に工夫できる便利な活用アイデアです。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "プランタースタンド"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "417c4c3613976105",
+   "url": "https://news.infoseek.co.jp/article/itmedia_favlog_4164408",
+   "title_original": "「880円に見えない！」3COINSの“新作ベロアバッグ”が好評「セレモニーのサブバッグに」「冬らしくてかわいい」",
+   "source": "Infoseek",
+   "image": "https://media.image.infoseek.co.jp/isnews/photos/itmedia_favlog/itmedia_favlog_4164408_0.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-24T23:30:00+00:00",
+   "title_ja": "3COINSの新作ベロアバッグが880円で登場、冬の装いに最適",
+   "summary_ja": "3COINSから発売された新作のベロアバッグが、880円という価格以上の見た目で好評です。冬らしい素材感で、セレモニーシーンのサブバッグとしても活用できるデザインです。",
+   "category": "ファッション・小物",
+   "axis": "new",
+   "things": [
+    "ベロアバッグ"
+   ],
+   "importance": 5
+  },
   {
    "id": "eb53cfb0c43664cf",
    "url": "https://note.com/pcparts_game/n/n0af4538ea5b0",
@@ -346,6 +558,24 @@
     "紙コップ"
    ],
    "importance": 3
+  },
+  {
+   "id": "c3b2028c406820b2",
+   "url": "https://www.walkerplus.com/article/1419937/image17847046.html",
+   "title_original": "画像120 / 121＞3COINS×ハローキティ！レトロからシックなデザインまで3デザインのキティがかわいいコラボアイテムを7月18日より販売開始",
+   "source": "ウォーカープラス",
+   "image": "https://news.walkerplus.com/article/1419937/17829818_615.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-24T17:56:48+00:00",
+   "title_ja": "3COINSがハローキティとのコラボアイテムを7月18日より発売",
+   "summary_ja": "3COINSは7月18日より、ハローキティとのコラボレーションアイテムの販売を開始する。レトロからシックなデザインまで、3つのデザインのキティちゃんがかわいいアイテムが揃う。",
+   "category": "キャラクター・コラボ",
+   "axis": "new",
+   "things": [
+    "キティコラボアイテム"
+   ],
+   "importance": 4
   },
   {
    "id": "02abd68650aa8a43",
@@ -6342,42 +6572,6 @@
    "importance": 4
   },
   {
-   "id": "ff5945191311186c",
-   "url": "https://note.com/calm_mint3453/n/n6dee1f1e754f",
-   "title_original": "381記事目。3635文字。(何が悪いん?)大掃除いらんねん説。「馬頭琴」紛争～",
-   "source": "note #3COINS",
-   "image": "https://assets.st-note.com/production/uploads/images/351939310/rectangle_large_type_2_b49262d58b4f5da036d238eb2ad44e20.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-19T00:58:56+00:00",
-   "title_ja": "3COINSのアースカラーなホウキは大掃除に不要？",
-   "summary_ja": "3COINSのアースカラーなホウキの必要性について独自の視点で語るブログ記事です。インテリアや掃除道具としての使い方に言及しています。",
-   "category": "掃除・洗濯",
-   "axis": "use",
-   "things": [
-    "ホウキ"
-   ],
-   "importance": 1
-  },
-  {
-   "id": "b093099bd9d25b98",
-   "url": "https://note.com/deft_egret4611/n/n2a502f0ec7b8",
-   "title_original": "12月21日は締切と発売が重なる日｜鬼滅一番くじ850円はコンビニなし、3COINS福袋は正午締切3,850円",
-   "source": "note #3COINS",
-   "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/c8968557e8c0ca79d1d28ba5d0ac96fe37eaa600.png",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-19T00:32:54+00:00",
-   "title_ja": "3COINSのクレヨンしんちゃん福袋の予約が12月21日正午まで",
-   "summary_ja": "3COINSとクレヨンしんちゃんのコラボ福袋HAPPY BOX 2027の予約が、12月21日の正午に締め切られます。価格は3850円です。",
-   "category": "お店・ブランド",
-   "axis": "new",
-   "things": [
-    "HAPPY BOX 2027"
-   ],
-   "importance": 4
-  },
-  {
    "id": "d7fc7e61986d18d2",
    "url": "https://limo.media/articles/-/152445",
    "title_original": "【100均DIY】上着をちょい掛け、メガネをちょい置き セリアのU型ブラケットを壁に付けて作る収納",
@@ -7275,40 +7469,6 @@
    "importance": 3
   },
   {
-   "id": "01213f9fffb8d64d",
-   "url": "https://hochi.news/articles/pub_mic_253664.html",
-   "title_original": "セリアがすごい商品出してきた！「使い捨てるにはもったいない！」本格アウトドアグッズ",
-   "source": "スポーツ報知",
-   "image": "https://hochi.news/images/publisher/pub_mic_01/2026/12/18/pub_mic_253664/cover.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-18T02:00:00+00:00",
-   "title_ja": "セリア本格アウトドアグッズが新登場",
-   "summary_ja": "セリアが本格的なアウトドアグッズを新発売。テントやチェアなど、使い捨てではもったいない耐久性のある商品が揃い、キャンプや登山に最適です。",
-   "category": "その他",
-   "axis": "new",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "afd3679ef5873376",
-   "url": "https://news.yahoo.co.jp/articles/ac0fbb58dd754f85f0e900e35f8a9294c6fde3da",
-   "title_original": "【キャンドゥ】束ねて、掛けて、形は自由自在！謎の棒なのに優秀すぎる「ソフトマルチタイ」活用術（サンキュ！）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015000-thankyu-000-1-view.jpg?exp=10800",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-18T02:00:00+00:00",
-   "title_ja": "キャンドゥのソフトマルチタイの便利な使い方",
-   "summary_ja": "形を自由に変えて物を束ねたり掛けたりできる、キャンドゥのソフトマルチタイの活用術を紹介。自由自在に変形する謎の棒状アイテムの優秀な使い道です。",
-   "category": "収納・整理",
-   "axis": "use",
-   "things": [
-    "ソフトマルチタイ"
-   ],
-   "importance": 3
-  },
-  {
    "id": "83edebbe53b45299",
    "url": "https://topics.smt.docomo.ne.jp/article/allaboutnews/life/allaboutnews-170352",
    "title_original": "「こういうのが欲しかった」3COINSの“電池残量チェッカー”が便利。推し活ペンライトの電池チェックにもおすすめ",
@@ -7345,127 +7505,22 @@
    "importance": 4
   },
   {
-   "id": "d47d42b2cbf04f84",
-   "url": "https://news.yahoo.co.jp/articles/bda62d6f9c0472e00e6a81bea65ebdbcdfef1a38",
-   "title_original": "大掃除でやっつけたい“気になる汚れ”→セリアのアイテムを使うと…… 驚きの光景が320万再生「セリア走ります！」「全部ほしい!!」（ねとらぼ）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-10182009-it_nlab-000-1-view.jpg?exp=10800",
+   "id": "92f3c4386a7a9315",
+   "url": "https://news.mynavi.jp/article/20261215-5550275",
+   "title_original": "【ダイソー】「フィンガーストラップ」はスマホよりモバイルルーターで活躍！？",
+   "source": "マイナビニュース",
+   "image": "https://news.mynavi.jp/article/20261215-5550275/ogp_images/ogp.jpg",
    "media": "news",
    "region": "国内",
-   "published": "2026-12-18T00:30:00+00:00",
-   "title_ja": "セリアの掃除アイテムできれいにする大掃除のコツ",
-   "summary_ja": "大掃除の気になる汚れをセリアのアイテムですっきり落とす様子が話題。SNSで多くの反響を集めている、汚れをやっつけるための便利な掃除グッズです。",
-   "category": "掃除・洗濯",
-   "axis": "use",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "94a226056677a1ab",
-   "url": "https://news.yahoo.co.jp/articles/bab341733f0c0da2a4df3b21ea95f70c4a25498b?source=rss",
-   "title_original": "100均グッズで育ててよかった！ダイソー系列〈水耕栽培ポット220円〉で「サボテン」がすくすく。ガラスみたいな見た目もおしゃれ〈実践レポート〉（LIMO）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015032-toushin-000-2-view.jpg?exp=10800",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-17T23:10:00+00:00",
-   "title_ja": "ダイソー系列の水耕栽培ポットでのサボテン育成",
-   "summary_ja": "ダイソー系列の220円の水耕栽培ポットを使ってサボテンを育てる実践レポートです。ガラスのようなおしゃれな見た目を楽しめながら、植物をすくすく育てられる活用法を紹介しています。",
-   "category": "インテリア・季節",
+   "published": "2026-12-15T08:00:00+00:00",
+   "title_ja": "ダイソーのフィンガーストラップはモバイルルーターにも便利",
+   "summary_ja": "ダイソーで販売されているフィンガーストラップの活用術です。スマートフォンだけでなく、モバイルルーターに取り付けることで落下防止や持ち運びに役立つアイテムとして紹介されています。",
+   "category": "スマホ・ガジェット",
    "axis": "use",
    "things": [
-    "水耕栽培ポット",
-    "サボテン"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "04a1ea2abd7c2b21",
-   "url": "https://article.auone.jp/cc03d103-3510-489c-b56b-ff23fe2bf107",
-   "title_original": "ダイソーさん本気なの…！？700円と知って腰を抜かした！他店も青ざめる優秀アイテム3選",
-   "source": "au Webポータル",
-   "image": "https://portal.auone.jp/media/thumbnails/2026/12/18/https___michill_jp_lifestyle_254535_w1200.webp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-17T23:00:00+00:00",
-   "title_ja": "ダイソーの700円の高コスパアイテム3選",
-   "summary_ja": "ダイソーで見つけた700円の優秀なアイテム3選を紹介しています。価格以上の価値を感じられる驚きの機能や品質を備えた商品が取り上げられています。",
-   "category": "その他",
-   "axis": "new",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "dc8c282344479d45",
-   "url": "https://article.auone.jp/fe507535-9d84-4799-89f7-d8ecfa173249",
-   "title_original": "ダイソーで1000円か～…でも家中で使えて便利！ハンバーガーみたいなミニミニ家電",
-   "source": "au Webポータル",
-   "image": "https://portal.auone.jp/media/thumbnails/2026/12/18/https___michill_jp_lifestyle_253701_w1200.webp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-17T23:00:00+00:00",
-   "title_ja": "ダイソーのミニ家電が便利、価格は約1000円",
-   "summary_ja": "ダイソーで販売中のハンバーガー形ミニ家電は約1000円で、キッチンやリビングで様々な用途に使える便利アイテムです。コンパクトで場所を取らずに活躍します。",
-   "category": "キッチン",
-   "axis": "use",
-   "things": [
-    "ミニ家電"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "08e3f3b52362a73a",
-   "url": "https://news.livedoor.com/topics/detail/33090441",
-   "title_original": "ダイソーで1000円か～…でも家中で使えて便利！ハンバーガーみたいなミニミニ家電 (2026年12月18日掲載)",
-   "source": "ライブドアニュース",
-   "image": "",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-17T23:00:00+00:00",
-   "title_ja": "ダイソーのミニ家電、約1000円で登場",
-   "summary_ja": "ダイソーで販売されるハンバーガー形状のミニミニ家電が約1000円。コンパクトながら多機能で、キッチンやリビングなど様々なシーンで活躍します。",
-   "category": "キッチン",
-   "axis": "new",
-   "things": [
-    "ミニミニ家電"
+    "フィンガーストラップ"
    ],
    "importance": 3
-  },
-  {
-   "id": "2c814a49267e3500",
-   "url": "https://hochi.news/articles/pub_mic_254268.html",
-   "title_original": "ダイソー系列店で見た瞬間即買い！「とにかく見た目が大優勝♡」ジェラピケ風の便利すぎるポーチ",
-   "source": "スポーツ報知",
-   "image": "https://hochi.news/images/publisher/pub_mic_01/2026/12/18/pub_mic_254268/cover.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-17T23:00:00+00:00",
-   "title_ja": "ダイソー系列店のジェラピケ風ポーチが話題",
-   "summary_ja": "ダイソー系列店で見つかる、ジェラピケ風デザインの便利なポーチが即買いされるほど人気です。見た目の可愛さと使い勝手が評価されています。",
-   "category": "ファッション・小物",
-   "axis": "new",
-   "things": [
-    "ジェラピケ風ポーチ"
-   ],
-   "importance": 2
-  },
-  {
-   "id": "2b8cd9d721315cc3",
-   "url": "https://www.sanyonews.jp/article/2040232",
-   "title_original": "ダイソーの『荷造り紐』をひたすら編んだら…まさかの完成品に「とんでもないセンス」「おしゃれ超えて芸術品」「着てみたい！」",
-   "source": "山陽新聞",
-   "image": "https://static.sanyonews.jp/image/article/size1/0/0/b/a/00ba44f0197ce7577b9d6829190fcf8f_1.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-17T22:50:00+00:00",
-   "title_ja": "ダイソーの荷造り紐で作るアート作品",
-   "summary_ja": "ダイソーの荷造り紐を編み続けて、芸術的な完成品ができたと話題に。アクセサリーや装飾としておしゃれに活用でき、DIYの新たな可能性を示しています。",
-   "category": "収納・整理",
-   "axis": "use",
-   "things": [
-    "荷造り紐"
-   ],
-   "importance": 2
   }
  ]
 }
