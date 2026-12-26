@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T07:38:56.297157+09:00",
+ "updated_at": "2026-12-26T14:21:17.278701+09:00",
  "categories": [
   "収納・整理",
   "キッチン",
@@ -27,27 +27,27 @@
   "国内"
  ],
  "digest": {
-  "generated_at": "2026-12-26T07:39:51.983896+09:00",
+  "generated_at": "2026-12-26T14:22:24.256473+09:00",
   "days": 3,
   "period": "12月25日〜12月26日",
   "count": 45,
-  "new_count": 9,
-  "use_count": 36,
-  "overview": "ダイソー、セリア、3COINSなどの商品を活用した年末の収納術や掃除の工夫、お正月飾りの手作りアイデアに関する記事が多く集まっています。",
-  "new": "セリアのリラックマ新作雑貨や、3COINSの車内向け大容量アイテムや光るヘッドホンなどが紹介されています。",
-  "use": "セリアのワイヤーディッシュラックやダイソーの冷蔵庫スタンドなどを使った意外な収納アイデアや活用法が目立ちます。",
+  "new_count": 8,
+  "use_count": 37,
+  "overview": "100円ショップや3COINSのアイテムを使った収納術や年末年始に役立つ雑貨の活用法が多く紹介されています。",
+  "new": "セリアのリラックマやコリラックマの限定グッズや、3COINSの車内向け新作アイテム、ワイヤレスイヤホンなどが登場しています。",
+  "use": "クリアファイルや冷蔵庫スタンド、ワイヤーディッシュラックなど身近な商品を本来の用途以外に使うアイデアが多数見られます。",
   "points": [
    {
-    "title": "リラックマの新作雑貨",
-    "body": "セリアからコリラックマとチャイロイコグマがデザインされたふんわり天使モチーフのミニ引き出しや靴下など全25アイテムが110円で発売されています。"
+    "title": "お正月飾りのリメイク",
+    "body": "ダイソーのお正月飾りをリメイクしたり、セリアのキャンドルスタンドにしめ縄や門松を合わせて華やかに仕上げるハンドメイド術が紹介されています。"
    },
    {
-    "title": "ワイヤーディッシュラック",
-    "body": "セリアのワイヤーディッシュラックを壁に掛けることで、鍋の蓋やタオルをすぐに取り出せる便利な収納スペースとして活用する方法が紹介されています。"
+    "title": "収納・整理の裏ワザ",
+    "body": "セリアのワイヤーディッシュラックを壁に掛けて鍋蓋やタオル入れにしたり、ダイソーの冷蔵庫スタンドで玄関の靴を整理する活用法が語られています。"
    },
    {
-    "title": "冷蔵庫スタンドで玄関整理",
-    "body": "ダイソーの冷蔵庫スタンドをカゴの中に入れて使うことで、玄関で4人分の靴や小物をすっきりと整理する裏ワザが紹介されています。"
+    "title": "ガジェットと便利家電",
+    "body": "3COINSのANCワイヤレスイヤホンや光るヘッドホン、ダイソーの透明スマホ充電セットなど実用性やデザイン性のあるアイテムが注目されています。"
    }
   ],
   "keywords": [
@@ -62,6 +62,10 @@
   {
    "name": "ポーチ",
    "count": 6
+  },
+  {
+   "name": "毛糸",
+   "count": 5
   },
   {
    "name": "アクリルスタンド",
@@ -84,22 +88,6 @@
    "count": 4
   },
   {
-   "name": "毛糸",
-   "count": 4
-  },
-  {
-   "name": "エコバッグ",
-   "count": 3
-  },
-  {
-   "name": "キーホルダー",
-   "count": 3
-  },
-  {
-   "name": "サンリオグッズ",
-   "count": 3
-  },
-  {
    "name": "スマホスタンド",
    "count": 3
   },
@@ -116,16 +104,16 @@
    "count": 3
   },
   {
+   "name": "文具",
+   "count": 3
+  },
+  {
    "name": "造花",
    "count": 3
   },
   {
    "name": "雑貨",
    "count": 3
-  },
-  {
-   "name": "Type-C充電池",
-   "count": 2
   },
   {
    "name": "お米保存袋セット",
@@ -141,6 +129,10 @@
   },
   {
    "name": "イラスト練習帳",
+   "count": 2
+  },
+  {
+   "name": "エコバッグ",
    "count": 2
   },
   {
@@ -160,6 +152,10 @@
    "count": 2
   },
   {
+   "name": "キーホルダー",
+   "count": 2
+  },
+  {
    "name": "グッズ",
    "count": 2
   },
@@ -169,6 +165,10 @@
   },
   {
    "name": "ゴミ箱",
+   "count": 2
+  },
+  {
+   "name": "サンリオグッズ",
    "count": 2
   },
   {
@@ -230,7 +230,6 @@
   "Excite エキサイト",
   "Gizmodo",
   "Howl.link",
-  "ITmedia",
   "Infoseek",
   "K-TREND TIMES",
   "KNB WEB",
@@ -244,6 +243,7 @@
   "abvmucet25.co.in",
   "au Webポータル",
   "grapee.jp",
+  "https://kabu-ir.com/",
   "mamagirl [ママガール]",
   "note #100均",
   "note #3COINS",
@@ -271,7 +271,6 @@
   "ダイヤモンド・オンライン",
   "ナタリー",
   "ニコニコニュース",
-  "マイナビニュース",
   "モデルプレス",
   "ヨッパン・100均紹介",
   "ヨムーノ",
@@ -286,8 +285,234 @@
   "福井新聞社",
   "ｄメニューニュース"
  ],
- "count": 403,
+ "count": 400,
  "items": [
+  {
+   "id": "6cd5fbddbb41ade2",
+   "url": "https://news.nicovideo.jp/watch/nw20180817?news_ref=search_search",
+   "title_original": "家にたまったクリアファイル、捨てる前に試したい…3児ママの5つの活用術に「目から鱗」「全部めちゃくちゃやりたい」",
+   "source": "ニコニコニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T05:12:26+00:00",
+   "title_ja": "クリアファイルが生まれ変わる、ダイソーなどの活用術",
+   "summary_ja": "家にたまったクリアファイルの便利な活用方法を紹介しています。捨てる前に試したいアイデアが詰まっており、日常のちょっとした整理整頓に役立つ工夫を知ることができます。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "クリアファイル"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "801744ec2fd646d1",
+   "url": "https://www.knb.ne.jp/nannan/8134/?category=3",
+   "title_original": "年末年始の帰省・旅行に役立つ！【3COINS 2026年間ランキング】荷造り＆移動が快適になるスリコの便利グッズ ～トラベル・レジャーTOP5～｜暮らし｜nan-nan｜富山を楽しむオススメ情報",
+   "source": "KNB WEB",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T03:02:36+00:00",
+   "title_ja": "旅行で活躍する、3COINSのトラベル便利グッズ5選",
+   "summary_ja": "年末年始の帰省や旅行の移動を快適にする3COINSのアイテムをランキング形式で紹介しています。荷造りがスムーズになるトラベルやレジャー向けの便利なグッズがまとめられています。",
+   "category": "ファッション・小物",
+   "axis": "use",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "542fc9825dde5e3f",
+   "url": "https://note.com/grapee/n/n607c7ac579ff",
+   "title_original": "【掘り出し物】スリコで見つけた美容グッズ5選｜3COINSのヘアブラシ・スポンジを徹底検証",
+   "source": "note #3COINS",
+   "image": "https://assets.st-note.com/production/uploads/images/353859974/rectangle_large_type_2_478c42a569a2f6b73418b2202995cef9.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-26T03:00:00+00:00",
+   "title_ja": "3COINSで見つけた、検証済みの美容グッズ5選",
+   "summary_ja": "3COINSで販売されているヘアブラシやメイクスポンジなどの美容グッズを検証しています。洗顔やメイクの際に気になる使い心地や衛生面をサポートしてくれる便利なアイテムが選ばれています。",
+   "category": "コスメ・美容",
+   "axis": "use",
+   "things": [
+    "ヘアブラシ",
+    "メイクスポンジ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "7fbf39621befb6d9",
+   "url": "https://kabu-ir.com/article/522374253.html",
+   "title_original": "セリアに「リラックマ」の限定グッズが登場、文具・生活雑貨など全商品１１０円",
+   "source": "https://kabu-ir.com/",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T03:00:00+00:00",
+   "title_ja": "セリアにリラックマの限定グッズが全品110円で登場",
+   "summary_ja": "セリアから人気キャラクター「リラックマ」の限定グッズが新しく発売されました。文房具や生活雑貨などの全商品が110円で手に入り、ファン必見のラインナップとなっています。",
+   "category": "キャラクター・コラボ",
+   "axis": "new",
+   "things": [
+    "文具",
+    "生活雑貨"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "8450321b797941a5",
+   "url": "https://article.auone.jp/c538d158-3448-4d30-b6d1-10793c304dfb",
+   "title_original": "「すごく牛肉」100均の毛糸を編んだら…まさかの見た目に10万表示「霜降りや」「吹きましたw」",
+   "source": "au Webポータル",
+   "image": "https://portal.auone.jp/media/thumbnails/2026/12/26/https___news_jp_i_1509378803438748348_w625.webp",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T02:12:29+00:00",
+   "title_ja": "100円ショップの毛糸で作る“牛肉”風編み物",
+   "summary_ja": "100円ショップで売られる毛糸を使い、編んだ作品が霜降り牛肉のように見えると話題に。価格は100円程度で手軽に購入でき、意外な見た目がSNSで注目された。",
+   "category": "その他",
+   "axis": "use",
+   "things": [
+    "毛糸"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "8d4907b985017e49",
+   "url": "https://news.yahoo.co.jp/articles/70cc0932bb01e0fb95a1adbfa86f0707d6c4e5c9",
+   "title_original": "ダイソーで「透明なスマホの充電環境」を550円でそろえてみた 激安セットは実用に耐えるのか？（ITmedia Mobile）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00000016-zdn_m-000-1-view.jpg?exp=10800",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T02:05:13+00:00",
+   "title_ja": "ダイソーの透明スマホ充電セットが550円で実用的か",
+   "summary_ja": "ダイソーで550円で揃う透明デザインのスマホ充電アイテムを実際に使用し、見た目のすっきり感と価格の安さを評価。一方で耐久性や充電速度に課題も指摘された。",
+   "category": "スマホ・ガジェット",
+   "axis": "use",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "32a0bd90a7ce25f5",
+   "url": "https://note.com/koumeican/n/n81f51598f7e8",
+   "title_original": "燃えたトラックのあとで｜ダイソー誕生の「全部100円でええよ」に学ぶ、どん底からの立ち上がり方",
+   "source": "note #ダイソー",
+   "image": "https://assets.st-note.com/production/uploads/images/355856438/rectangle_large_type_2_3e1ac79c07de1efbd50a8e49be3c7f16.jpeg?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-26T01:38:15+00:00",
+   "title_ja": "ダイソーの『全部100円でええよ』から学ぶ立ち上がり方",
+   "summary_ja": "ダイソー創業者のエピソードを通じて、全商品を100円で提供するビジネスモデルが困難を乗り越えるヒントになる点を考察した記事。具体的な商品は出てこないが、低価格戦略の意義が語られる。",
+   "category": "お店・ブランド",
+   "axis": "use",
+   "things": [],
+   "importance": 2
+  },
+  {
+   "id": "d2fabb0dc15bbd00",
+   "url": "https://news.yahoo.co.jp/articles/7bef19324a3611efbe47a296c31b58644569c162",
+   "title_original": "【3COINS】2750円の「ANCワイヤレスイヤホンカナルタイプ」 騒音低減や遅延抑制モードを搭載（ITmedia Mobile）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00000009-zdn_m-000-1-view.jpg?exp=10800",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T01:00:15+00:00",
+   "title_ja": "3COINSのANCワイヤレスイヤホンが2750円で登場",
+   "summary_ja": "3COINSで2750円で販売されるカナル型ANCワイヤレスイヤホンは、騒音低減と遅延抑制モードを搭載し、低価格ながらノイズキャンセル機能が魅力と評価されている。",
+   "category": "スマホ・ガジェット",
+   "axis": "new",
+   "things": [
+    "ANCワイヤレスイヤホン"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "b031ff29984c1b70",
+   "url": "https://rocketnews24.com/2026/12/26/2886685",
+   "title_original": "日本の100均でこんな物騒な商品が売られる世の中に…… / キャンドゥの「パスポート用スキミング防止ケース」【100均検証】",
+   "source": "ロケットニュース24",
+   "image": "https://rocketnews24.com/wp-content/uploads/sites/2/2026/12/IMG_9960_1920.jpg?w=1200&h=630&crop=1",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T00:00:40+00:00",
+   "title_ja": "キャンドゥのパスポート用スキミング防止ケース",
+   "summary_ja": "キャンドゥで販売されているパスポート用のスキミング防止ケースについての検証記事です。防犯対策に役立つアイテムの使い心地を確認できます。",
+   "category": "ファッション・小物",
+   "axis": "use",
+   "things": [
+    "パスポート用スキミング防止ケース"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "175ff9ad935b5132",
+   "url": "https://trilltrill.jp/articles/5288442",
+   "title_original": "ダイソーの隠れた名品！雨の日のストレスから解放～！家族分も買い足したくなる便利グッズ3選",
+   "source": "TRILL",
+   "image": "https://media.trilltrill.jp/articles/5288442/featured-image.f215d50cf89923f0b31cee878f5247a7?w=1200",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-25T23:20:00+00:00",
+   "title_ja": "ダイソーの雨の日のストレスを減らす便利グッズ3選",
+   "summary_ja": "ダイソーで見つかる、雨の日のストレスを解消してくれる便利なグッズ3選を紹介する記事です。家族の分も揃えたくなるようなアイテムが取り上げられています。",
+   "category": "その他",
+   "axis": "use",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "5ab3824b4b98aa14",
+   "url": "https://nlab.itmedia.co.jp/cont/articles/4157136",
+   "title_original": "これ本当に「100均のお正月飾り」!? “超高見え”リメイクに「ランクアップしすぎてる～!!」（1/3） | ハンドメイド ねとらぼ",
+   "source": "ねとらぼ",
+   "image": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1797991405_8d3ae22041757e42baf0bc690ce227a1.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-25T23:15:00+00:00",
+   "title_ja": "ダイソーのお正月飾りを高見えリメイク",
+   "summary_ja": "ダイソーのお正月飾りをリメイクして、高級感のある見た目にランクアップさせるハンドメイドの記事です。ひと手間加えることでおしゃれな飾りに仕上げています。",
+   "category": "インテリア・季節",
+   "axis": "use",
+   "things": [
+    "お正月飾り"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "e9e59cc52e74774a",
+   "url": "https://news.livedoor.com/article/detail/33159217",
+   "title_original": "ダイソーがついにやってくれた！「300円で良いんですか…？」即レジ行きだった高コスパ商品",
+   "source": "ライブドアニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-25T23:00:00+00:00",
+   "title_ja": "ダイソーの300円の高コスパ商品",
+   "summary_ja": "ダイソーで販売されている、300円という価格以上の価値を感じられる高コスパなアイテムを紹介する記事です。思わずすぐにレジへ持って行きたくなるような商品が登場します。",
+   "category": "その他",
+   "axis": "new",
+   "things": [],
+   "importance": 4
+  },
+  {
+   "id": "d04579924496617c",
+   "url": "https://article.auone.jp/57f542c8-5215-44ac-8e29-31f5566a562e",
+   "title_original": "【ダイソー】リップ風なのに有能すぎ♡「シュッ→ゴシッ」でたった3秒スマホをリセット！",
+   "source": "au Webポータル",
+   "image": "https://portal.auone.jp/media/thumbnails/2026/12/25/https___news_jp_i_1509326790055804970_w450.webp",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-25T22:45:48+00:00",
+   "title_ja": "ダイソーのリップ風スマホ用お掃除グッズ",
+   "summary_ja": "リップスティックのような見た目で持ち運びに便利なダイソーのスマホお掃除グッズです。シュッとスプレーしてゴシッと拭き取るだけで、たった3秒でスマホ画面をきれいにリフレッシュできます。",
+   "category": "スマホ・ガジェット",
+   "axis": "use",
+   "things": [
+    "スマホお掃除グッズ"
+   ],
+   "importance": 3
+  },
   {
    "id": "5e51a8fc04d3b3bf",
    "url": "https://note.com/chihiro_dokoni/n/n5d406e36d68f",
@@ -5101,6 +5326,24 @@
    "importance": 4
   },
   {
+   "id": "2ed2a5c6f3dce87e",
+   "url": "https://abvmucet25.co.in/fashion/daisooshorudaasutorappukakakuuriba-45042",
+   "title_original": "ダイソーのショルダーストラップはどこに売ってる？2026年最新の種類・価格・売り場",
+   "source": "abvmucet25.co.in",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-20T22:50:43+00:00",
+   "title_ja": "ダイソーのショルダーストラップの種類や価格、売り場",
+   "summary_ja": "ダイソーで販売されているショルダーストラップについて、種類や価格、売り場情報をまとめています。最新の販売状況を確認したいとき役立つ内容です。",
+   "category": "スマホ・ガジェット",
+   "axis": "new",
+   "things": [
+    "ショルダーストラップ"
+   ],
+   "importance": 3
+  },
+  {
    "id": "f4ea930157b47267",
    "url": "https://news.livedoor.com/article/detail/33111269",
    "title_original": "ダイソー新シリーズ「キュンミー」のダブルエンドリップメーカー2色を徹底レビュー",
@@ -6580,24 +6823,6 @@
    "importance": 4
   },
   {
-   "id": "6f8b4cc95eb476b5",
-   "url": "https://note.com/yyi479/n/n3af9d7ace9dd",
-   "title_original": "100均のコーヒーフィルターはまずいの？ダイソーとセリアの違いやおいしく淹れるコツ調べました",
-   "source": "note #セリア",
-   "image": "https://assets.st-note.com/production/uploads/images/352249448/rectangle_large_type_2_a24e20697b3e58c66d056aae8b31a787.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-19T11:47:12+00:00",
-   "title_ja": "セリアとダイソーのコーヒーフィルターの比較",
-   "summary_ja": "100円ショップのコーヒーフィルターの味わいや、ダイソーとセリアでの違いについて調べています。消耗品の出費を抑えつつおいしく淹れるコツを解説しています。",
-   "category": "キッチン",
-   "axis": "use",
-   "things": [
-    "コーヒーフィルター"
-   ],
-   "importance": 3
-  },
-  {
    "id": "447f42558bbff7ca",
    "url": "https://topics.smt.docomo.ne.jp/article/ftnews/trend/ftnews-73945b314ed4d7ba241fe642c189dcf439c306ed",
    "title_original": "「パソコン入力で手が冷える、、」→ 【セリア】の『装着するカイロ』を試して！「これは買い！」",
@@ -6635,22 +6860,6 @@
     "ダイアリーキャニスターS"
    ],
    "importance": 4
-  },
-  {
-   "id": "92bb8cadc7e33c21",
-   "url": "https://note.com/lucky_wren8838/n/n816a936a2495",
-   "title_original": "私の好きなプチプラなミニインテリア",
-   "source": "note #セリア",
-   "image": "https://assets.st-note.com/production/uploads/images/352164445/rectangle_large_type_2_22c95874016efc7889f48dbbff748c53.jpeg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-19T11:10:50+00:00",
-   "title_ja": "【セリアほか】買い集めてきたプチプラ雑貨のインテリア",
-   "summary_ja": "今まで買い集めてきたセリアなどのプチプラ雑貨をインテリアとして紹介しています。手元にあるお気に入りの雑貨を飾る楽しみ方がわかります。",
-   "category": "インテリア・季節",
-   "axis": "use",
-   "things": [],
-   "importance": 2
   },
   {
    "id": "f1830793334a1e07",
@@ -7249,269 +7458,6 @@
    "axis": "use",
    "things": [],
    "importance": 3
-  },
-  {
-   "id": "545b561e94e6ff66",
-   "url": "https://enuchi.jp/15029/kinokuniya-shiny-bag-202612",
-   "title_original": "紀ノ国屋のエコバッグがオーロラみたいに輝く3色に、背面には昭和レトロなプリンアラモードで1,650円",
-   "source": "えんウチ",
-   "image": "https://image.enuchi.jp/upload/20261219/images/thumb_kinokuniya_shinybag.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T02:00:00+00:00",
-   "title_ja": "紀ノ国屋のエコバッグが3色・昭和レトロ柄で1,650円",
-   "summary_ja": "紀ノ国屋の新作エコバッグは、オーロラのように輝く3色展開で、背面に昭和レトロな『プリンアラモード』柄を採用。価格は1,650円で、デイリーユースにおすすめ。",
-   "category": "ファッション・小物",
-   "axis": "new",
-   "things": [
-    "エコバッグ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "1d4a2a13bcc0acff",
-   "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news012.html",
-   "title_original": "ダイソーで550円の「Type-C充電池」は実用的か？ USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果：格安雑貨店のガジェットを試す - ITmedia Mobile",
-   "source": "ITmedia",
-   "image": "https://image.itmedia.co.jp/mobile/articles/2612/19/cover_news012.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T02:00:00+00:00",
-   "title_ja": "ダイソーの550円充電池を無線マウスで試した検証結果",
-   "summary_ja": "ダイソーで550円で販売されているType-C充電池の実用性を検証した。USB Type-Cケーブルで充電し、無線マウスの電池として使用した結果について解説している。",
-   "category": "スマホ・ガジェット",
-   "axis": "use",
-   "things": [
-    "Type-C充電池"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "24eee500889b0fda",
-   "url": "https://hochi.news/articles/pub_mic_254260.html",
-   "title_original": "ダイソーのこれバッグにつけとくと便利！困ったときに助けてくれる！頼りになるキーホルダー3選",
-   "source": "スポーツ報知",
-   "image": "https://hochi.news/images/publisher/pub_mic_01/2026/12/19/pub_mic_254260/cover.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T02:00:00+00:00",
-   "title_ja": "ダイソーで見つけたバッグにつけると便利なキーホルダー3選",
-   "summary_ja": "ダイソーで購入できる、バッグに取り付けておくと困ったときに役立つキーホルダー3選を紹介する。いざという時に頼りになる便利なアイテムをまとめている。",
-   "category": "ファッション・小物",
-   "axis": "new",
-   "things": [
-    "キーホルダー"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "2c1005caa1d6d5e6",
-   "url": "https://limo.media/articles/-/152441",
-   "title_original": "テープで貼ったら子どもの作品が破れる…親の悩みを解決するダイソーグッズを活用したアイディアが約17万再生",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "image": "https://img.limo.media/mw/4a21ec0802df520ddd488ab4b07f2f41462606.jpg?v=3&variant=ogp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T01:13:00+00:00",
-   "title_ja": "子どもの作品が破れないダイソーグッズの活用アイデア",
-   "summary_ja": "テープで貼ると子どもの作品が破れてしまうという親の悩みを解決する。ダイソーのグッズを活用した便利なアイディアを紹介し、SNSで注目を集めている。",
-   "category": "文具・手帳",
-   "axis": "use",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "d7fc7e61986d18d2",
-   "url": "https://limo.media/articles/-/152445",
-   "title_original": "【100均DIY】上着をちょい掛け、メガネをちょい置き セリアのU型ブラケットを壁に付けて作る収納",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "image": "https://img.limo.media/mw/ca9408bffc89143599f8c7c397e4a817222394.jpg?v=3&variant=ogp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T00:19:00+00:00",
-   "title_ja": "セリアのU型ブラケットを壁に付けて上着やメガネの収納を作る",
-   "summary_ja": "セリアのU型ブラケットを壁面に取り付けて、上着やメガネをちょっと掛けて置くための便利な収納スペースを作るDIYの活用アイデアです。",
-   "category": "収納・整理",
-   "axis": "use",
-   "things": [
-    "U型ブラケット"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "3b3534426dc7f623",
-   "url": "https://news.yahoo.co.jp/articles/a865e86ecc6e05c5c072c4c137cf1a066bd0266b",
-   "title_original": "100均アイテムでガンプラを加工、使い勝手良さそうな商品の数々に「手軽にできるのは非常にありがたい」（ねとらぼ）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-10182200-it_nlab-000-1-view.jpg?exp=10800",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T00:15:00+00:00",
-   "title_ja": "100均アイテムを活用した手軽なガンプラ加工のアイデア",
-   "summary_ja": "100均で購入できる便利なアイテムを使ってガンプラを加工する方法です。手軽に実践できる使い勝手の良さが話題を集めています。",
-   "category": "その他",
-   "axis": "use",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "b21dc55420983727",
-   "url": "https://www.fukuishimbun.co.jp/articles/gallery/2757590?ph=1",
-   "title_original": "100均の“小銭トレー”でメイクパフ洗いがラクになる裏技、干すのは”排水口ネット”を活用",
-   "source": "福井新聞社",
-   "image": "https://fki.ismcdn.jp/mwimgs/7/7/-/img_77de65b634aad45c5c9db6b9663a222384633.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T00:06:28+00:00",
-   "title_ja": "100均の小銭トレーと排水口ネットでメイクパフ洗いをラクに",
-   "summary_ja": "100均の小銭トレーを使ってメイクパフを洗う作業を効率化し、干す際には排水口ネットを活用する便利な裏技を紹介しています。",
-   "category": "コスメ・美容",
-   "axis": "use",
-   "things": [
-    "小銭トレー",
-    "排水口ネット"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "1513a2e53b0a4ee1",
-   "url": "https://news.yahoo.co.jp/articles/1f6c0898ae904881cacf3d5630df36a43c7bc14d",
-   "title_original": "「料理はこればかり使ってる」キャンドゥで適当に買った“軽～いトング”が大当たり！ 買ってよかった理由は“先っちょの形”にあった",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015002-jspa-000-1-view.jpg?exp=10800",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-18T23:46:59+00:00",
-   "title_ja": "キャンドゥの軽いトングが使いやすい理由",
-   "summary_ja": "キャンドゥで適当に購入した軽いトングが非常に使いやすいと話題になっています。買ってよかったと感じる理由は、先端の独特な形にあるとのことです。料理の際にとても重宝する便利アイテムです。",
-   "category": "キッチン",
-   "axis": "use",
-   "things": [
-    "トング"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "c26dbbb7d48ce310",
-   "url": "https://news.livedoor.com/topics/detail/33100306",
-   "title_original": "ダイソーさんやってくれたな！つまみをスライドさせると…？ありそうでなかった便利グッズ (2026年12月19日掲載)",
-   "source": "ライブドアニュース",
-   "image": "",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-18T23:00:00+00:00",
-   "title_ja": "ダイソーのつまみをスライドさせる便利グッズ",
-   "summary_ja": "ダイソーから発売された、つまみをスライドさせて使うありそうでなかった便利グッズです。日常のちょっとした不便を解消してくれるアイデアが詰まっており、見逃せないアイテムとなっています。",
-   "category": "キッチン",
-   "axis": "use",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "32895f409405d03b",
-   "url": "https://topics.smt.docomo.ne.jp/article/ftnews/trend/ftnews-e414321b1bfc38090fba56a22af14faa5779c52a",
-   "title_original": "バッグの中、ゴソゴソ探すのもうイヤ！→【3COINS】可愛くて便利な『優秀チャーム』",
-   "source": "ｄメニューニュース",
-   "image": "https://img.topics.smt.news.goo.ne.jp/picture/ftnews/m_ftnews-e414321b1bfc38090fba56a22af14faa5779c52a.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-18T23:00:00+00:00",
-   "title_ja": "3COINSの可愛くて便利な優秀チャーム",
-   "summary_ja": "バッグの中身を探す手間を解消してくれる、3COINSの可愛いチャームです。見た目のデザイン性が高いだけでなく、実用性も兼ね備えた優れたアイテムとして紹介されています。",
-   "category": "ファッション・小物",
-   "axis": "use",
-   "things": [
-    "チャーム"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "1f44bff065fa691b",
-   "url": "https://news.yahoo.co.jp/expert/articles/96780062ac7179c45d2bcf6e1102f0f19b0c3df4",
-   "title_original": "【キャンドゥ】こんなものまで買えるの！？可愛いサンリオグッズを発見！（ユニ子＊100均スリコ大好き） - エキスパート",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/yunikohyakkinsuriko/02790644/title-1797607814128.jpeg?exp=10800",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-18T22:00:52+00:00",
-   "title_ja": "キャンドゥで見つけた可愛いサンリオグッズ",
-   "summary_ja": "キャンドゥの店舗にて、可愛らしいデザインのサンリオグッズが販売されているのが発見されました。100円ショップでも手に入る嬉しいキャラクターアイテムとして注目を集めています。",
-   "category": "キャラクター・コラボ",
-   "axis": "new",
-   "things": [
-    "サンリオグッズ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "669521554fcd9cf6",
-   "url": "https://yomuno.jp/posts/144847",
-   "title_original": "再入荷してもあっという間に在庫切れ!?まさに幻級【ダイソー系】で見つけたら即手に取って！「家中で使える」名品2選",
-   "source": "ヨムーノ",
-   "image": "https://image.yomuno.jp/store/article/144847/header_image/large-068c8a09b188f140a95c9da1386968c6.jpeg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-18T20:08:46+00:00",
-   "title_ja": "ダイソー系で見つけたら即手に取りたい幻級の名品2選",
-   "summary_ja": "ダイソー系ショップで再入荷後もすぐに在庫切れになる幻級のアイテム2選を紹介しています。家中でマルチに活躍する便利な名品です。",
-   "category": "その他",
-   "axis": "new",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "a2b858d2841f0dca",
-   "url": "https://news.livedoor.com/article/detail/33097637",
-   "title_original": "ダイソーの完全ワイヤレスイヤホンを検証！1000円で買えるノイズキャンセリングの実力とは",
-   "source": "ライブドアニュース",
-   "image": "",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-18T12:24:07+00:00",
-   "title_ja": "ダイソーの1000円ワイヤレスイヤホンのノイズキャンセリング検証",
-   "summary_ja": "ダイソーで1000円で販売されている完全ワイヤレスイヤホンについて、ノイズキャンセリングの実力を検証したレビュー記事。",
-   "category": "スマホ・ガジェット",
-   "axis": "use",
-   "things": [
-    "完全ワイヤレスイヤホン"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "62f9a30bf621eea8",
-   "url": "https://news.allabout.co.jp/articles/o/136051",
-   "title_original": "「ついに出たのか！」キャンドゥの“アップルペンシル用ペン先”に期待の声。2個入り330円の安さに驚きも",
-   "source": "All About ニュース",
-   "image": "https://ix-news.aacdn.jp/aa_news/article/2026/12/17/6b239eba1d4a2.jpg?im=AspectCrop=(16,9);Resize=(1600,900)",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-18T09:00:00+00:00",
-   "title_ja": "キャンドゥのアップルペンシル用ペン先が登場",
-   "summary_ja": "キャンドゥからアップルペンシル対応のペン先が新発売。2個入りで330円という低価格で、iPadユーザーから期待の声が寄せられています。購入方法や使い方を解説します。",
-   "category": "スマホ・ガジェット",
-   "axis": "new",
-   "things": [
-    "アップルペンシル用ペン先"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "1faa93707ac859b4",
-   "url": "https://news.mynavi.jp/article/20261218-5565467",
-   "title_original": "【3COINS】再販即完の人気ぶり！ 自在に変形できるスリコの「フレキシブルマルチスタンド」を使ってみた",
-   "source": "マイナビニュース",
-   "image": "https://news.mynavi.jp/article/20261218-5565467/ogp_images/ogp.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-18T08:03:55+00:00",
-   "title_ja": "3COINSのフレキシブルマルチスタンドの使用感",
-   "summary_ja": "再販されてもすぐに完売する3COINSのフレキシブルマルチスタンドを実際に使ってみたレビュー。自在に変形して使える便利な仕様が特徴。",
-   "category": "スマホ・ガジェット",
-   "axis": "use",
-   "things": [
-    "フレキシブルマルチスタンド"
-   ],
-   "importance": 4
   }
  ]
 }
