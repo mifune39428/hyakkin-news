@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T06:35:22.542702+09:00",
+ "updated_at": "2026-12-27T14:07:43.637415+09:00",
  "categories": [
   "収納・整理",
   "キッチン",
@@ -27,45 +27,42 @@
   "国内"
  ],
  "digest": {
-  "generated_at": "2026-12-27T06:36:47.535077+09:00",
+  "generated_at": "2026-12-27T14:09:47.089616+09:00",
   "days": 3,
   "period": "12月26日〜12月27日",
   "count": 45,
   "new_count": 12,
   "use_count": 33,
-  "overview": "100円ショップや3COINSの便利グッズの使い道や、キャラクターコラボを含む新作アイテムの紹介記事が多く集まっています。",
-  "new": "セリアやキャンドゥなどの新作から、100円プラモデルやキャラクターのシール、お正月向けのペットグッズが取り上げられています。",
-  "use": "毛糸を使ったヨガソックスの編み方や排水管ブラシの使い比べなど、生活に役立つ具体的な活用法が多数紹介されています。",
+  "overview": "ダイソーやセリアなどの100円ショップのアイテムを活用した年末の大掃除術や収納アイデア、寒い季節を乗り切る便利グッズの使い方、さらに話題の新作雑貨やキャラクターコラボ商品に関する記事が多数寄せられています。",
+  "new": "セリアのロック機能付き商品やプラモ、キャンドゥのフレークシールなど、話題の新作雑貨やコラボアイテムの紹介が目立ちます。",
+  "use": "ダイソーの掃除セットを活用した大掃除や、セリアのワイヤーラティスを使った引き出し収納など、日常の工夫や家事の効率化を伝える記事が多く見られます。",
   "points": [
    {
-    "title": "毛糸で作るヨガソックス",
-    "body": "100円ショップの毛糸2玉を使い、指先やかかとが出るヨガソックスやかぎ針編みのアクセサリーを手作りするアイデアが紹介されています。"
+    "title": "ダイソーの大掃除セット",
+    "body": "ダイソーの商品を組み合わせて税込990円で窓やキッチン、浴室などを掃除できる買い物リストを紹介しています。すべて1点110円のアイテムで年末の掃除を効率よく進められます。"
    },
    {
-    "title": "ダイソーの排水管ブラシ",
-    "body": "ダイソーで各110円で販売されているパイプクリーナー3選を使い比べ、キッチンや洗面所の掃除に役立つ特徴や違いが解説されています。"
+    "title": "セリアの引き出し収納",
+    "body": "セリアで販売されているワイヤーラティスを活用し、引き出し内部にすっきりとした収納スペースを簡単に作るDIY方法を紹介しており、材料費は100円程度で手軽に実践できます。"
    },
    {
-    "title": "キャンドゥの新作シール",
-    "body": "キャンドゥから登場した、平成の懐かしいキャラクターグッズや和風デザインのにっぽんのかわいいフレークシールが話題を集めています。"
+    "title": "キャンドゥのフレークシール",
+    "body": "キャンドゥで展開されている和風デザインの「にっぽんのかわいいフレークシール」シリーズが人気を集めており、和テイストの可愛らしいデザインが特徴です。"
    }
   ],
   "keywords": [
-   "セリア",
    "ダイソー",
+   "セリア",
    "キャンドゥ",
    "3COINS",
-   "毛糸"
+   "掃除",
+   "収納"
   ]
  },
  "things": [
   {
    "name": "毛糸",
    "count": 7
-  },
-  {
-   "name": "シール",
-   "count": 5
   },
   {
    "name": "ポーチ",
@@ -80,7 +77,15 @@
    "count": 4
   },
   {
+   "name": "シール",
+   "count": 3
+  },
+  {
    "name": "スマホスタンド",
+   "count": 3
+  },
+  {
+   "name": "ティッシュ",
    "count": 3
   },
   {
@@ -88,15 +93,11 @@
    "count": 3
   },
   {
-   "name": "ワイヤーネット",
-   "count": 3
-  },
-  {
-   "name": "便利グッズ",
-   "count": 3
-  },
-  {
    "name": "収納グッズ",
+   "count": 3
+  },
+  {
+   "name": "掃除グッズ",
    "count": 3
   },
   {
@@ -108,15 +109,15 @@
    "count": 3
   },
   {
-   "name": "造花",
-   "count": 3
-  },
-  {
    "name": "雑貨",
    "count": 3
   },
   {
    "name": "お米保存袋セット",
+   "count": 2
+  },
+  {
+   "name": "なないろの扉",
    "count": 2
   },
   {
@@ -172,15 +173,7 @@
    "count": 2
   },
   {
-   "name": "シール帳",
-   "count": 2
-  },
-  {
    "name": "スマホ用サブモニター",
-   "count": 2
-  },
-  {
-   "name": "ティッシュ",
    "count": 2
   },
   {
@@ -218,6 +211,14 @@
   {
    "name": "仕切りポーチ",
    "count": 2
+  },
+  {
+   "name": "排水口ネット",
+   "count": 2
+  },
+  {
+   "name": "映画レビューノート",
+   "count": 2
   }
  ],
  "sources": [
@@ -250,6 +251,7 @@
   "note #3COINS",
   "note #セリア",
   "note #ダイソー",
+  "www.diarypoint.com",
   "いこーよニュース",
   "えんウチ",
   "おもち100均マニア",
@@ -282,10 +284,237 @@
   "山陽新聞",
   "毎日新聞",
   "産業タイムズ社",
+  "재경일보",
   "ｄメニューニュース"
  ],
- "count": 401,
+ "count": 404,
  "items": [
+  {
+   "id": "a600c3a3d32de646",
+   "url": "https://news.allabout.co.jp/articles/o/136495",
+   "title_original": "「もう1つ買おうか検討しています！」3COINSの“CARバックシート収納”が330円で優秀。ティッシュもペットボトルもすっきり",
+   "source": "All About ニュース",
+   "image": "https://ix-news.aacdn.jp/aa_news/article/2026/12/24/6b2c813edaa1c.jpg?im=AspectCrop=(16,9);Resize=(1600,900)",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-27T05:00:00+00:00",
+   "title_ja": "3COINSのCARバックシート収納がすっきり片付く",
+   "summary_ja": "3COINSのCARバックシート収納は330円で販売されています。ティッシュやペットボトルなどをまとめて車内をすっきり整理できる便利なアイテムです。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "CARバックシート収納",
+    "ティッシュ",
+    "ペットボトル"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "b171480802f92a35",
+   "url": "https://note.com/kurashi_ai_plus/n/n39f4d99057c7",
+   "title_original": "ダイソーで揃える1,000円以内の大掃除セット｜税込990円の買い物リスト・掃除の順番",
+   "source": "note #100均",
+   "image": "https://assets.st-note.com/production/uploads/images/356514898/rectangle_large_type_2_c468320d1b38c7fe92368d9ed0cab5cf.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-27T04:18:33+00:00",
+   "title_ja": "ダイソーで買い揃える税込1,000円以内の大掃除セット",
+   "summary_ja": "ダイソーの商品を組み合わせて税込990円で窓やキッチン、浴室などを掃除できる買い物リストです。すべて1点110円のアイテムで年末の掃除を効率よく進められます。",
+   "category": "掃除・洗濯",
+   "axis": "use",
+   "things": [
+    "掃除グッズ"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "19000d17c01bf650",
+   "url": "https://note.com/kurashi_ai_plus/n/na7f6650d5073",
+   "title_original": "【ダイソー大掃除】おすすめ掃除グッズ10選｜すべて税込110円・場所別に紹介",
+   "source": "note #100均",
+   "image": "https://assets.st-note.com/production/uploads/images/356514039/rectangle_large_type_2_4ae9c0fd6e3cc69396468d0131fe2de5.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-27T04:16:37+00:00",
+   "title_ja": "ダイソーの場所別おすすめ掃除グッズ10選",
+   "summary_ja": "ダイソーの公式ストアで確認できる税込110円の掃除グッズ10点を場所別に紹介しています。家にある道具を確認し、足りないものを選んで大掃除に活用できます。",
+   "category": "掃除・洗濯",
+   "axis": "use",
+   "things": [
+    "掃除グッズ"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "b28cc91411c132a6",
+   "url": "https://trilltrill.jp/articles/5293338",
+   "title_original": "ダイソーで悩みを一発解決！「バッグに入れとくとめちゃ便利！」お出かけが捗る優秀ケース3選",
+   "source": "TRILL",
+   "image": "https://media.trilltrill.jp/articles/5293338/featured-image.2952e8d7cd938d642bf90e13bbd3fa7c?w=1200",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-27T03:50:00+00:00",
+   "title_ja": "ダイソーで見つかるお出かけが便利になる優秀ケース3選",
+   "summary_ja": "ダイソーのバッグに入れておくとお出かけの悩みを一発で解決できる便利なケース3選です。日常のちょっとした不便を解消するアイテムが揃っています。",
+   "category": "ファッション・小物",
+   "axis": "use",
+   "things": [
+    "ケース"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "017445354d40fc49",
+   "url": "https://news.livedoor.com/article/detail/33165342",
+   "title_original": "ダイソーで買える神コスメ「これは買いです！」頭頂部の薄毛もぼかせるヘアシェーディングパウダー",
+   "source": "ライブドアニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-27T03:00:00+00:00",
+   "title_ja": "ダイソーのヘアシェーディングパウダーで薄毛をカバー",
+   "summary_ja": "ダイソーで販売されているヘアシェーディングパウダーは、頭頂部の薄毛を自然にぼかす効果があり、手軽に使えると評判です。価格は記載されていませんが、100円ショップらしい低価格で提供されており、薄毛が気になる人におすすめです。",
+   "category": "コスメ・美容",
+   "axis": "use",
+   "things": [
+    "ヘアシェーディングパウダー"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "2070d9875010809f",
+   "url": "https://www.chiba-tv.com/plus/detail/2026122362809",
+   "title_original": "セリアがハイブリッドタイプ出してきた！「2つをまとめられるの便利！」「こんな使い方も！？」",
+   "source": "千葉テレビ放送株式会社",
+   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1509752511074059570/origin_1.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-27T02:58:09+00:00",
+   "title_ja": "セリアのハイブリッドタイプ新商品が登場",
+   "summary_ja": "セリアが2つの機能を組み合わせたハイブリッドタイプ商品を発売。収納と整理を同時に行える便利さが特徴で、使い方のバリエーションも紹介されています。",
+   "category": "その他",
+   "axis": "new",
+   "things": [
+    "ハイブリッドタイプ"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "7ed2f99741b3a720",
+   "url": "https://topics.smt.docomo.ne.jp/amp/article/ftnews/trend/ftnews-47d4a7e69288c831a53b1cf5dc6ece7b2075d534",
+   "title_original": "「100円で家事がちょっとラクに！」【ダイソー】暮らしに取り入れたい「便利グッズ」",
+   "source": "ｄメニューニュース",
+   "image": "https://img.topics.smt.news.goo.ne.jp/picture/ftnews/m_ftnews-47d4a7e69288c831a53b1cf5dc6ece7b2075d534.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-27T02:05:00+00:00",
+   "title_ja": "ダイソーの便利グッズで家事を時短",
+   "summary_ja": "ダイソーで手に入る100円の便利グッズを活用すれば、掃除や洗濯、料理の作業が少し楽になると提案。具体的な商品は紹介されていないが、低コストで家事効率化が可能です。",
+   "category": "掃除・洗濯",
+   "axis": "use",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "79d8e0030ea2b9c4",
+   "url": "https://article.auone.jp/1ec05a03-d852-4001-b48c-6df1e4cf7c3c",
+   "title_original": "これダイソーで売っていいの！？「値段とクオリティが釣り合ってない！」高コスパすぎる便利文具",
+   "source": "au Webポータル",
+   "image": "https://portal.auone.jp/media/thumbnails/2026/12/27/https___michill_jp_lifestyle_254841_w1200.webp",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-27T02:00:00+00:00",
+   "title_ja": "ダイソーの高コスパ文具が話題に",
+   "summary_ja": "ダイソーで販売されている価格と品質のバランスが優れた便利文具が注目されており、コスパの良さから多くのユーザーに支持されています。具体的な商品名は記載なし。",
+   "category": "文具・手帳",
+   "axis": "use",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "c6cdd61117b34c1c",
+   "url": "https://limo.media/articles/-/154907",
+   "title_original": "【100均DIY】サッと引き出せる セリアのワイヤーラティスなどで作る「引き出し収納」",
+   "source": "LIMO | くらしとお金の経済メディア",
+   "image": "https://img.limo.media/mw/6f13c3b723719774cdf854f465098c20641900.jpg?v=3&variant=ogp",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T23:11:00+00:00",
+   "title_ja": "セリアのワイヤーラティスで作る引き出し収納",
+   "summary_ja": "セリアで販売されているワイヤーラティスを活用し、引き出し内部にすっきりとした収納スペースを簡単に作るDIY方法を紹介します。材料費は100円程度で手軽に実践可能です。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "ワイヤーラティス"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "ca684a70032f43a5",
+   "url": "https://news.livedoor.com/article/detail/33164510/?from_page=internal",
+   "title_original": "セリアさんゴメン、正直見た目はダサい…けど手放せない！毎月のお手入れが楽になるお助けグッズ",
+   "source": "ライブドアニュース",
+   "image": "https://image.news.livedoor.com/newsimage/stf/e/f/ef8c9_1650_cd241451_80f65c0c.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T23:00:00+00:00",
+   "title_ja": "セリアの見た目はダサいが手放せないお手入れグッズ",
+   "summary_ja": "セリアの見た目はシンプルですが、毎月の掃除やメンテナンスを楽にする便利なお助けグッズをピックアップ。実際の使用感やコスパをレポートしています。",
+   "category": "掃除・洗濯",
+   "axis": "use",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "b2bd2ccb78009561",
+   "url": "https://news.yahoo.co.jp/articles/e9dbc3516f7f64d6ab4ed42fb194610180439ff6/images/000",
+   "title_original": "リビングにちょっと服を掛けたい→セリアの商品を550円分組み合わせると…… 便利な完成品に「すごい!!」「やってみます」",
+   "source": "Yahoo!ニュース",
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ49lY0ZGSrptPJx7578A5xbhLQD17WXB8tornrPNWVtKj6-_ayqs7dWlBHx13trnsuNK20_sy2JZXxGewIdx8w0dLdv6DV2RTxuHUeinVo86l",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T22:57:32+00:00",
+   "title_ja": "550円分のセリア商品でリビングに服掛けを作る",
+   "summary_ja": "550円分のセリア商品を組み合わせ、リビングの壁や棚に服を掛けられる収納システムを作る手順を解説。限られた予算でも実用的な収納が実現できます。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "c8e2e321fe6ed444",
+   "url": "https://www.chiba-tv.com/plus/detail/2026122362265",
+   "title_original": "ダイソー、バカ売れ！救世主にファン熱狂「最高だった」「便利やで」「これ助かるわ」地味にすごい実力派グッズ3選",
+   "source": "千葉テレビ放送株式会社",
+   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1509688044487312542/origin_1.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T22:41:38+00:00",
+   "title_ja": "ダイソーの人気グッズ3選が熱狂的ファンを魅了",
+   "summary_ja": "ダイソーで大人気の実力派グッズ3点を紹介。日常生活で「これがないと困る」ほど便利な使い方や評価が高い理由を詳しく解説します。",
+   "category": "その他",
+   "axis": "use",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "67e443807d6f37c2",
+   "url": "https://news.yahoo.co.jp/expert/articles/20c498eff01f6b7d996e5a469086d31fecc9537f",
+   "title_original": "【ダイソー】再販でやっと見つけた！使い勝手が良い100均収納アイテム（なないろの扉） - エキスパート",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/nanaironotobira/02796143/title-1798272086678.jpeg?exp=10800",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T21:30:57+00:00",
+   "title_ja": "ダイソー再販の収納アイテム「なないろの扉」",
+   "summary_ja": "ダイソーで再販された100円の収納アイテム「なないろの扉」は、シンプルなデザインと取り付けやすさが評価され、使い勝手の良さが話題です。多くのユーザーが購入し、収納の悩みを解決しています。",
+   "category": "収納・整理",
+   "axis": "new",
+   "things": [
+    "なないろの扉"
+   ],
+   "importance": 3
+  },
   {
    "id": "9fd082bd58b1d81f",
    "url": "https://yomuno.jp/posts/144699",
@@ -411,6 +640,24 @@
     "シャンパングラス"
    ],
    "importance": 2
+  },
+  {
+   "id": "0cc9935e62792281",
+   "url": "https://news.jkn.co.kr/editions/japanese/post/1199001",
+   "title_original": "ダイソーの5000ウォン「中綿ベスト」、発売から6日でオンライン完売",
+   "source": "재경일보",
+   "image": "https://images.jkn.co.kr/data/images/full/118/28/1182806.jpg?v=1798282653&width=1200&aspect_ratio=40:21",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T14:20:10+00:00",
+   "title_ja": "ダイソーの5000ウォン中綿ベスト、発売6日で完売",
+   "summary_ja": "ダイソーで販売された5000ウォンの中綿ベストが、発売から6日でオンライン完売し、注目を集めています。軽量で暖かさが好評で、冬の防寒アイテムとして人気です。",
+   "category": "ファッション・小物",
+   "axis": "new",
+   "things": [
+    "中綿ベスト"
+   ],
+   "importance": 4
   },
   {
    "id": "af89c0fe81276ed6",
@@ -752,6 +999,24 @@
     "ポケモン30周年ミニタオル"
    ],
    "importance": 4
+  },
+  {
+   "id": "41930d14a46a53d3",
+   "url": "https://www.diarypoint.com/ja/news/8720/daiso-korea-s-5-000-won-expandable-travel-tote-item-no-1077586-and-stock",
+   "title_original": "韓国ダイソー5000ウォン拡張トートバッグ、品番1077586と在庫確認",
+   "source": "www.diarypoint.com",
+   "image": "https://www.diarypoint.com/media/0ea09751-add7-4eeb-b655-92329ba539f6.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-26T08:58:43+00:00",
+   "title_ja": "韓国ダイソー5000ウォン拡張トートバッグ在庫確認",
+   "summary_ja": "韓国のダイソーで販売されている5000ウォンの拡張トートバッグ（品番1077586）の在庫情報が報じられました。旅行や通勤に便利な大容量が特徴です。",
+   "category": "ファッション・小物",
+   "axis": "new",
+   "things": [
+    "拡張トートバッグ"
+   ],
+   "importance": 3
   },
   {
    "id": "ead8979e6e8aa105",
@@ -2061,6 +2326,26 @@
     "雑貨"
    ],
    "importance": 5
+  },
+  {
+   "id": "2effff629584b962",
+   "url": "https://article.auone.jp/0f52ccce-6755-4d7c-a101-db145b97dcc3",
+   "title_original": "“平成ファンシー”グッズが「キャンドゥ」に登場！ 『ラブ友』や『ぷくぷくあわわちゃん』など集結",
+   "source": "au Webポータル",
+   "image": "https://portal.auone.jp/media/thumbnails/2026/12/25/https___m_crank-in_net_trend_item_196893_w650.webp",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-25T01:55:00+00:00",
+   "title_ja": "キャンドゥに平成ファンシーグッズが登場",
+   "summary_ja": "キャンドゥからラブ友やぷくぷくあわわちゃんといった平成ファンシーグッズが登場しました。懐かしいキャラクターたちが集結しています。",
+   "category": "キャラクター・コラボ",
+   "axis": "new",
+   "things": [
+    "ラブ友",
+    "ぷくぷくあわわちゃん",
+    "平成ファンシーグッズ"
+   ],
+   "importance": 4
   },
   {
    "id": "8d8a514d5fc5656b",
@@ -4892,6 +5177,24 @@
    "importance": 3
   },
   {
+   "id": "626cdea890bba6f5",
+   "url": "https://abvmucet25.co.in/culture/hyakkinpirukeesu-80134",
+   "title_original": "薬・サプリ管理が劇的にラクになる百均ピルケース特集！ダイソー・セリア・キャンドゥの優秀ケース",
+   "source": "abvmucet25.co.in",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-21T23:40:14+00:00",
+   "title_ja": "ダイソー・セリア・キャンドゥのピルケース特集",
+   "summary_ja": "ダイソー、セリア、キャンドゥで買える優秀なピルケースを集めた特集記事。薬やサプリの管理が劇的にラクになる便利な活用法や商品を紹介している。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "ピルケース"
+   ],
+   "importance": 4
+  },
+  {
    "id": "a4c63d210aea6029",
    "url": "https://abvmucet25.co.in/outdoor/100hitoshimaruchitsuuruuribahikaku-59992",
    "title_original": "100均マルチツールはどこに売ってる？ダイソー・セリア・キャンドゥの品揃えとリアルな実力！",
@@ -6267,22 +6570,6 @@
    "importance": 3
   },
   {
-   "id": "e54a5688f422c995",
-   "url": "https://note.com/limber_toucan621/n/nfee8b34612b9",
-   "title_original": "推し活手帳は100均から始めていい！お金をかけずに楽しむ自分だけの推し活",
-   "source": "note #100均",
-   "image": "https://assets.st-note.com/production/uploads/images/352862622/rectangle_large_type_2_ae2dfb78f23617641b3384ff90d30e55.png?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-20T13:03:09+00:00",
-   "title_ja": "100均で作る推し活手帳の始め方",
-   "summary_ja": "100円ショップで手に入る文具を組み合わせ、推し活用の手帳を低コストで作る方法を紹介。必要なアイテムやレイアウト例を解説し、初心者でも簡単に始められる。",
-   "category": "文具・手帳",
-   "axis": "use",
-   "things": [],
-   "importance": 4
-  },
-  {
    "id": "c2627867dabd4bbb",
    "url": "https://limo.media/articles/-/152331",
    "title_original": "【100均DIY】カーテン用のふさかけを家電の背面に2つ 床に広がっていたコードを巻いて掛け、キッチンの引き出しにはゴミ袋を",
@@ -7171,153 +7458,6 @@
    "importance": 4
   },
   {
-   "id": "c6c2e142f125c978",
-   "url": "https://yomuno.jp/posts/145545",
-   "title_original": "3COINS（スリーコインズ）の旅行や帰省に便利！年末年始に便利なトラベルグッズ2選",
-   "source": "ヨムーノ",
-   "image": "https://image.yomuno.jp/store/article/145545/header_image/large-5c522f9fa6edb61edb65baf55ebcd13f.jpeg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T21:00:44+00:00",
-   "title_ja": "3COINSの年末年始の旅行や帰省に便利なトラベルグッズ",
-   "summary_ja": "3COINSで販売されている、年末年始の旅行や帰省の移動に便利なトラベルグッズの紹介記事。どのようなアイテムが揃っているかを知ることができます。",
-   "category": "ファッション・小物",
-   "axis": "new",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "0da7eaf47ae83d96",
-   "url": "https://www.walkerplus.com/article/1044540/image10414205.html",
-   "title_original": "＜画像1 / 15＞総制作費はわずか400円！100均の粘土キットで作ったハンバーグが超リアル",
-   "source": "ウォーカープラス",
-   "image": "https://news.walkerplus.com/article/1044540/10414205_615.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T14:57:58+00:00",
-   "title_ja": "100均の粘土キットで作るリアルなハンバーグ",
-   "summary_ja": "総制作費わずか400円で、100均の粘土キットを使って本物のようにリアルなハンバーグを制作した話題を紹介しています。",
-   "category": "その他",
-   "axis": "use",
-   "things": [
-    "粘土キット"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "66b0623271c304e8",
-   "url": "https://limo.media/articles/-/153503",
-   "title_original": "【100均DIY】穴あけ不要で床すっきり！ダイソーの板材などで作る「トイレの浮かせ棚」",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "image": "https://img.limo.media/mw/37548a03d8e0b44694b4879d45da67b1592119.jpg?v=3&variant=ogp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T14:04:00+00:00",
-   "title_ja": "ダイソーの板材で作るトイレ用浮かせ棚",
-   "summary_ja": "ダイソーで販売中の板材を利用し、穴を開けずに取り付け可能なトイレ用の浮かせ棚の作り方を紹介。床がすっきりし、収納力が向上する。",
-   "category": "収納・整理",
-   "axis": "use",
-   "things": [
-    "板材"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "bea4f38e8b18d1e4",
-   "url": "https://news.yahoo.co.jp/articles/8d8c4cc004fcc98216d4da8d4bb6ae1f87d7f016",
-   "title_original": "【100均DIY】工具も木材カットも不要！曲げたワイヤーネットに杉板2枚をはめるだけで作れる「330円の高見え棚」（LIMO）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015174-toushin-000-1-view.jpg?exp=10800",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T13:37:00+00:00",
-   "title_ja": "ワイヤーネットと杉板で作る330円の棚",
-   "summary_ja": "工具も木材カットも不要で、曲げたワイヤーネットに杉板2枚をはめ込むだけで簡単に作れる330円の棚のDIYアイデアです。",
-   "category": "収納・整理",
-   "axis": "use",
-   "things": [
-    "ワイヤーネット",
-    "杉板",
-    "棚"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "cafdd833e634769a",
-   "url": "https://limo.media/articles/-/152435",
-   "title_original": "【100均DIY】曲げたワイヤーネットに杉板2枚をはめるだけ！工具も木材カットもいらない330円（税込）の高見え棚",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "image": "https://img.limo.media/mw/59b8dd8d5f79d95f2315fb9f6fe69eb3199917.jpg?v=3&variant=ogp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T13:37:00+00:00",
-   "title_ja": "工具不要で作れる330円のワイヤーネット棚",
-   "summary_ja": "工具も木材カットも必要なく、曲げたワイヤーネットに杉板2枚をはめるだけで作れる330円の棚のDIY方法です。",
-   "category": "収納・整理",
-   "axis": "use",
-   "things": [
-    "ワイヤーネット",
-    "杉板",
-    "棚"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "d65b4077a328d3ef",
-   "url": "https://www.youtube.com/watch?v=lfFe-gn35z0",
-   "title_original": "【100均ベストバイ】2026年の大当たり！買ってよかった優秀な便利グッズ28選｜ダイソー・セリア",
-   "source": "おもち100均マニア",
-   "image": "https://i1.ytimg.com/vi/lfFe-gn35z0/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-19T13:00:07+00:00",
-   "title_ja": "ダイソーとセリアの買ってよかった便利グッズ28選",
-   "summary_ja": "ダイソーやセリアなどの100円ショップで実際に使って大当たりだった、優秀な便利グッズ28個を紹介しています。",
-   "category": "その他",
-   "axis": "use",
-   "things": [
-    "便利グッズ"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "5e1607ea3ac050e7",
-   "url": "https://nlab.itmedia.co.jp/cont/articles/4143988/image",
-   "title_original": "「本当に100均なんですか？」 100均造花で作るリース “ナチュラル＆高見え”で「めっちゃ素敵」「私もやってみたい」",
-   "source": "ねとらぼ",
-   "image": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1797234445_co.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T13:00:00+00:00",
-   "title_ja": "100円ショップの造花で作るリース",
-   "summary_ja": "100円ショップの造花を材料にして、ナチュラルで高級感のあるリースを手作りするアイデアを紹介しています。",
-   "category": "インテリア・季節",
-   "axis": "use",
-   "things": [
-    "造花",
-    "リース"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "7f8ceafecf9b8937",
-   "url": "https://topics.smt.docomo.ne.jp/article/saitapuls/life/saitapuls-47600",
-   "title_original": "クイックルワイパーにスポッとかぶせるだけで掃除のストレスが一気に減った【100均アイテム活用術】",
-   "source": "ｄメニューニュース",
-   "image": "https://img.topics.smt.news.goo.ne.jp/picture/saitapuls/m_saitapuls-47600.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T12:45:00+00:00",
-   "title_ja": "クイックルワイパーにかぶせる100均掃除アイテム",
-   "summary_ja": "クイックルワイパーにスポッとかぶせるだけで、日々の掃除のストレスを大幅に軽減してくれる100円ショップのアイテム活用術です。",
-   "category": "掃除・洗濯",
-   "axis": "use",
-   "things": [
-    "クイックルワイパー"
-   ],
-   "importance": 3
-  },
-  {
    "id": "c1319bb7bb08d502",
    "url": "https://article.auone.jp/46606f69-c56b-4e99-b7e3-6160c8e35415",
    "title_original": "【セリア】知らない間のカメラ盗撮対策に！貼るだけでプライバシーを守る110円の防犯グッズ",
@@ -7332,24 +7472,6 @@
    "axis": "new",
    "things": [
     "防犯グッズ"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "1aea2c52993c3e36",
-   "url": "https://hochi.news/articles/20261122-YHK1T51001.html?genre=life",
-   "title_original": "＜冬の結露＞をサクッとお掃除！【ダイソー】の『便利グッズ』は「◯◯に合わせて選ぶのがおすすめ」",
-   "source": "スポーツ報知",
-   "image": "https://hochi.news/images/subsite/yohakuto/2026/11/22/20261122-YHK1I51012-C.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T12:00:00+00:00",
-   "title_ja": "ダイソーの便利グッズで冬の結露を掃除する方法",
-   "summary_ja": "冬の悩ましい結露をサクッとお掃除できるダイソーの便利グッズです。場所や状況に合わせて選ぶことで、効率よく結露対策ができます。",
-   "category": "掃除・洗濯",
-   "axis": "use",
-   "things": [
-    "便利グッズ"
    ],
    "importance": 4
   },
@@ -7372,65 +7494,6 @@
    "importance": 3
   },
   {
-   "id": "70bba56db9693bbf",
-   "url": "https://www.youtube.com/watch?v=clg7i4EaMFY",
-   "title_original": "【ダイソー】買わなきゃ損！DAISO Can★Doで見つけた便利アイテム7選！/100均",
-   "source": "ヨッパン・100均紹介",
-   "image": "https://i4.ytimg.com/vi/clg7i4EaMFY/hqdefault.jpg",
-   "media": "youtube",
-   "region": "国内",
-   "published": "2026-12-19T11:30:36+00:00",
-   "title_ja": "【ダイソー・キャンドゥ】新作や便利アイテム7選",
-   "summary_ja": "ダイソーとキャンドゥで見つけた新作や人気アイテムを紹介しています。フック付調味料ラックは330円、シリコーンキッチンツール置きは110円、肩叩き棒 パンダは440円、ダイアリーキャニスターSは330円、ラクラク調味料入れは440円です。",
-   "category": "キッチン",
-   "axis": "new",
-   "things": [
-    "フック付調味料ラック",
-    "シリコーンキッチンツール置き",
-    "肩叩き棒 パンダ",
-    "ダイアリーキャニスターS"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "f1830793334a1e07",
-   "url": "https://news.yahoo.co.jp/articles/9cff7ae097a9335637ea0f15d4136c2172cbba7b",
-   "title_original": "「え、たれぱんだ！？」セリアで『たれぱんだのシールとシール帳』が売られていました！当時ものっぽい【購入レビュー】（LIMO）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015152-toushin-000-1-view.jpg?exp=10800",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T11:10:00+00:00",
-   "title_ja": "セリアで発見した懐かしい「たれぱんだ」のシールとシール帳",
-   "summary_ja": "セリアで懐かしいたれぱんだのシールとシール帳が販売されているのを購入したレビュー記事です。当時を思い出すようなデザインのアイテムが店頭に並んでおり、ファン必見の可愛らしい商品となっています。",
-   "category": "キャラクター・コラボ",
-   "axis": "new",
-   "things": [
-    "シール",
-    "シール帳"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "dd49a5a11b0e1d99",
-   "url": "https://limo.media/articles/-/153931",
-   "title_original": "たれぱんだって覚えてる？セリアに「たれぱんだのシールとシール帳」を発見！当時ものみたいにかわいいからお気に入りです",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "image": "https://img.limo.media/mw/15ee3b599a089db5728e1d63b41980253882860.jpg?v=3&variant=ogp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T11:10:00+00:00",
-   "title_ja": "【セリア】当時ものみたいにかわ美味しいたれぱんだのシールとシール帳",
-   "summary_ja": "セリアで懐か美味しいたれぱんだのシールとシール帳を発見できます。当時を思い出すようなかわいいデザインが特徴です。",
-   "category": "キャラクター・コラボ",
-   "axis": "new",
-   "things": [
-    "シール",
-    "シール帳"
-   ],
-   "importance": 3
-  },
-  {
    "id": "202f59566ed900e1",
    "url": "https://www.youtube.com/shorts/eCkudWLN1J8",
    "title_original": "【100均】新商品速報‼️ダイソーからついに出た！コスパ最強のスマホスタンド♡ #100均 #ダイソー #ダイソー新商品 #ダイソー購入品 #スマホスタンド #shorts",
@@ -7447,25 +7510,6 @@
     "スマホスタンド"
    ],
    "importance": 4
-  },
-  {
-   "id": "184db20a67c44e5a",
-   "url": "https://news.yahoo.co.jp/articles/a01a0999a8e5f93d2ee62ef6b49fc7eac9772767",
-   "title_original": "これ全部100均!? セリアのクッキーミックス＆クッキー型で、冬のおうち時間がちょっと特別に（レタスクラブ）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01465030-lettucec-000-1-view.jpg?exp=10800",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-19T10:35:00+00:00",
-   "title_ja": "セリアのクッキーミックスと型で冬の手作りおやつ",
-   "summary_ja": "セリアで販売されているクッキーミックスとクッキー型を使い、冬の自宅時間を特別な手作りスイーツで彩る方法が紹介されています。材料は全て100円ショップで揃います。",
-   "category": "キッチン",
-   "axis": "use",
-   "things": [
-    "クッキーミックス",
-    "クッキー型"
-   ],
-   "importance": 2
   },
   {
    "id": "89242da15b111ed3",
