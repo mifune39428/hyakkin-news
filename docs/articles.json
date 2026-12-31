@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T23:10:10.281278+09:00",
+ "updated_at": "2027-01-01T08:19:48.844651+09:00",
  "categories": [
   "収納・整理",
   "キッチン",
@@ -27,35 +27,39 @@
   "国内"
  ],
  "digest": {
-  "generated_at": "2026-12-31T23:16:09.520723+09:00",
+  "generated_at": "2027-01-01T08:21:11.315116+09:00",
   "days": 3,
-  "period": "12月30日〜12月31日",
+  "period": "12月31日〜1月1日",
   "count": 45,
-  "new_count": 14,
-  "use_count": 31,
-  "overview": "セリアやダイソーなどの100円ショップや3COINSにおける、新商品の展開や掃除・収納などの具体的な活用法を紹介する記事が集まっています。",
-  "new": "ダイソーの1100円スクエアタップやセリアの60W給電対応ケーブルなど、ガジェットやコラボ新作が登場しています。",
-  "use": "セリアの開封カッターやダイソーのバナナスタンドなど、日常の不便を解消する便利な活用法が多く紹介されています。",
+  "new_count": 11,
+  "use_count": 34,
+  "overview": "ダイソー、セリア、3COINSなどの100円ショップやプチプラショップについて、収納やスマホ関連グッズ、新作アイテムの紹介や具体的な活用法が多数報じられています。",
+  "new": "ダイソーの1100円スクエアタップやセリアの60W給電対応Type-Cケーブル、3COINSのタブレット用タッチペンなどが登場しています。",
+  "use": "玄関や本棚での収納術をはじめ、パラコードを使ったキーホルダー作りや、旅行・掃除での便利な活用法が詳しく紹介されています。",
   "points": [
    {
-    "title": "ガジェット新作",
-    "body": "ダイソーの1100円2個口スクエアタップや770円充電器ポート、セリアの100円で60W給電対応のType-Cケーブルなどが新商品として紹介されています。"
+    "title": "ダイソーの傘立て比較",
+    "body": "引越し先の狭い玄関に合わせて、ドア幅18cmのダイソー330円傘立てとtowerの幅16cmの製品を比較しています。磁石付きの平面があればダイソーが候補になり、出っ張りや開閉の確認が重要とされています。"
    },
    {
-    "title": "収納・整理術",
-    "body": "セリアのタオルホルダーによるマフラー収納や、ダイソーのバナナスタンドをケーブル収納や小物トレイとして使う活用法が注目されています。"
+    "title": "セリアのパラコード小物",
+    "body": "セリアのパラコードを平編みし、文字ビーズを1つずつ通していくことで、オリジナルの名前入りキーホルダーを手軽に作れるアレンジ方法が注目を集めています。"
    },
    {
-    "title": "便利な使い方",
-    "body": "セリアの3way開封カッターを使ったダンボールの開封やラベル剥がし、ダイソーのゴミも捨てられるティッシュケースなどのアイデアが紹介されています。"
+    "title": "ダイソーの収納とスタンド",
+    "body": "ダイソーのお助け本棚を活用して積読の収納量を増やす方法や、バナナスタンドをケーブル収納や小物トレイとして使うアイデアが紹介されています。"
+   },
+   {
+    "title": "3COINSの多彩な新商品",
+    "body": "3COINSでは、バッグの紐に巻けるスマホスタンドになるポーチや、防災用吊り下げケース、1320円のタブレット用タッチペンなど幅広いアイテムが展開されています。"
    }
   ],
   "keywords": [
    "ダイソー",
    "セリア",
    "3COINS",
-   "新作",
-   "収納"
+   "収納",
+   "便利グッズ"
   ]
  },
  "things": [
@@ -68,6 +72,10 @@
    "count": 5
   },
   {
+   "name": "パラコード",
+   "count": 4
+  },
+  {
    "name": "フック",
    "count": 4
   },
@@ -77,6 +85,10 @@
   },
   {
    "name": "キッチングッズ",
+   "count": 3
+  },
+  {
+   "name": "キーホルダー",
    "count": 3
   },
   {
@@ -112,10 +124,6 @@
    "count": 2
   },
   {
-   "name": "ひも付きロールポリ袋",
-   "count": 2
-  },
-  {
    "name": "アクスタ",
    "count": 2
   },
@@ -125,14 +133,6 @@
   },
   {
    "name": "スマホスタンド付きガジェットポーチ",
-   "count": 2
-  },
-  {
-   "name": "パラコード",
-   "count": 2
-  },
-  {
-   "name": "フィルム",
    "count": 2
   },
   {
@@ -157,6 +157,10 @@
   },
   {
    "name": "指先スポンジ",
+   "count": 2
+  },
+  {
+   "name": "文字ビーズ",
    "count": 2
   },
   {
@@ -218,7 +222,7 @@
   "きこの100均パトロール",
   "きのっこ",
   "さかにゅー",
-  "たまひよ",
+  "すきなもんちゅーぶ",
   "とも【100均紹介】",
   "ねとらぼ",
   "はるチャンネル【100均】",
@@ -233,7 +237,6 @@
   "ダイヤモンド・オンライン",
   "ナタリー",
   "ニコニコニュース",
-  "マイベスト",
   "モデルプレス",
   "ヨッパン・100均紹介",
   "ヨムーノ",
@@ -251,6 +254,111 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "f6af891e7846d193",
+   "url": "https://note.com/brainy_zebra3914/n/nd14220e80e4c",
+   "title_original": "狭い賃貸玄関、傘立ては330円で十分？ towerとダイソーをドアの幅18cmで比べる",
+   "source": "note #ダイソー",
+   "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/950f181676cf9d71036c33723117c2bb7aef9a4a.png",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-31T23:04:05+00:00",
+   "title_ja": "ダイソー330円傘立ては狭い玄関に最適か比較",
+   "summary_ja": "引っ越し先の狭い玄関で、ドア幅18cmに合わせてダイソーの330円傘立てとtowerの幅16cmの傘立てを比較。磁石付き平面があればダイソーが候補になるが、出っ張りや開閉も要確認。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "ダイソー 330円傘立て",
+    "tower 傘立て"
+   ],
+   "importance": 3
+  },
+  {
+   "id": "001742ffccec709a",
+   "url": "https://article.auone.jp/242709ee-772d-478d-aaeb-e38322e35c65",
+   "title_original": "可愛さに油断した！セリアのクマさんは、いざという時の「スゴ腕助っ人」でした♡",
+   "source": "au Webポータル",
+   "image": "https://portal.auone.jp/media/thumbnails/2026/12/31/https___news_jp_i_1511497407001870536_w450.webp",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-31T22:31:03+00:00",
+   "title_ja": "セリアのクマさんは便利なスゴ腕助っ人",
+   "summary_ja": "セリアで販売されているクマさんキャラクター商品が、可愛さだけでなく実用的な機能を持ち、いざという時の頼れる助っ人として紹介されている。",
+   "category": "キャラクター・コラボ",
+   "axis": "use",
+   "things": [
+    "クマさん"
+   ],
+   "importance": 2
+  },
+  {
+   "id": "ec6ab9bf9c569dee",
+   "url": "https://yomuno.jp/posts/145999",
+   "title_original": "330円は安すぎる!!「電池不要で何度も使える」「あえて\"透明\"なのが良いんです!!」複数買いもおすすめ5選",
+   "source": "ヨムーノ",
+   "image": "https://image.yomuno.jp/store/article/145999/header_image/large-14d9220f208312a03fec83ff0f646cf0.jpeg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-31T20:01:45+00:00",
+   "title_ja": "330円で買える電池不要透明アイテム5選",
+   "summary_ja": "330円で手に入る電池不要の透明アイテムを5つピックアップ。繰り返し使えて便利な点や、複数購入でさらにお得になる理由を解説している。",
+   "category": "その他",
+   "axis": "use",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "00dc473f3fb824b4",
+   "url": "https://www.sanyonews.jp/article/2034458",
+   "title_original": "「これが100円はすごいな…」ダイソーの『イラスト練習帳』に「現代っ子羨ましすぎ」「うわー買う」",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/4/4/c/7/44c714ad5e07a5e745ab74dd83cda308_1.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-31T19:58:12+00:00",
+   "title_ja": "ダイソーのイラスト練習帳が話題に",
+   "summary_ja": "ダイソーの『イラスト練習帳』がSNSで話題となり、現代の子どもたちから『羨ましい』と称賛されている。手軽にイラスト練習ができる点が評価されている。",
+   "category": "文具・手帳",
+   "axis": "new",
+   "things": [
+    "イラスト練習帳"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "62651f1738a20bc5",
+   "url": "https://www.fukuishimbun.co.jp/articles/gallery/2772903?ph=1",
+   "title_original": "3COINS、新作ボードゲームシリーズ全16種発売中止を発表 19日発売予定も「既存のボードゲーム作品との類似性に関するご指摘」",
+   "source": "福井新聞社",
+   "image": "https://fki.ismcdn.jp/mwimgs/1/4/-/img_14c7e319c066d1f939eadc6ea8a7d2c393551.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-31T19:23:00+00:00",
+   "title_ja": "3COINS、新作ボードゲーム全16種の発売中止を発表",
+   "summary_ja": "3COINSは、19日に発売を予定していた新作ボードゲームシリーズ全16種の発売中止を発表しました。既存のボードゲーム作品との類似性に関する指摘を受けたためとしています。",
+   "category": "その他",
+   "axis": "new",
+   "things": [
+    "ボードゲーム"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "6cf78def03deeb54",
+   "url": "https://www.youtube.com/watch?v=q3Rf5RuNva0",
+   "title_original": "【ダイソー&セリア】100均｜ニトリもびっくり！買って大正解だった7選！",
+   "source": "すきなもんちゅーぶ",
+   "image": "https://i2.ytimg.com/vi/q3Rf5RuNva0/hqdefault.jpg",
+   "media": "youtube",
+   "region": "国内",
+   "published": "2026-12-31T12:00:24+00:00",
+   "title_ja": "ダイソーとセリアで買って大正解だった収納アイテム7選",
+   "summary_ja": "ダイソーやセリアなどの100円ショップで購入できる、整理収納アドバイザーが選んだ買って大正解のアイテムを紹介する。アイデア収納の活用法が分かる内容となっている。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [],
+   "importance": 4
+  },
   {
    "id": "ae0dd0afa556f51d",
    "url": "https://news.yahoo.co.jp/articles/1ce240406510c6bdc8782d6147e8e7b4fa324d43",
@@ -413,6 +521,24 @@
    "importance": 3
   },
   {
+   "id": "5e9133ccef08df0d",
+   "url": "https://news.allabout.co.jp/articles/o/136780",
+   "title_original": "「積読の強い味方だ…」ダイソーの\"お助け本棚\"で収納量が一気に増えると話題。「めっちゃ助かる」の声も",
+   "source": "All About ニュース",
+   "image": "https://ix-news.aacdn.jp/aa_news/article/2026/12/28/6b31fe5a7b2ca.jpg?im=AspectCrop=(16,9);Resize=(1600,900)",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-31T09:00:00+00:00",
+   "title_ja": "ダイソーのお助け本棚で積読の収納量を増やす方法",
+   "summary_ja": "ダイソーのお助け本棚を使うことで、積読の収納量が大きく増えると話題になっている。本棚を活用してすっきりと整理するための便利なお役立ちアイテムとして紹介されている。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "本棚"
+   ],
+   "importance": 4
+  },
+  {
    "id": "8eae161eb31ee758",
    "url": "https://news.infoseek.co.jp/article/allabout_171319",
    "title_original": "「660円で安いのでまた購入したい」3COINSの“3穴リングラメバインダー”に推し活ファンから熱視線。持ち歩きやすいサイズでリフィル10枚付き",
@@ -480,6 +606,62 @@
    "axis": "use",
    "things": [],
    "importance": 3
+  },
+  {
+   "id": "047424144bdd93ed",
+   "url": "https://note.com/nana_plus_diary/n/n0d949fe4dc15",
+   "title_original": "660円・880円・1,210円でそろえる、3COINSプチギフト予算別ガイド",
+   "source": "note #3COINS",
+   "image": "https://assets.st-note.com/production/uploads/images/357631388/rectangle_large_type_2_728c58cbe787b31f6d8f4ba77a9b6eb7.png?fit=bounds&quality=85&width=1280",
+   "media": "blog",
+   "region": "国内",
+   "published": "2026-12-31T08:02:16+00:00",
+   "title_ja": "3COINSの価格帯別プチギフトの選び方ガイド",
+   "summary_ja": "ちょっとしたお礼に便利なプチギフトの選び方を紹介。660円、880円、1210円の予算別にアイテムをそろえるコツや、相手に気を使わせない選び方のヒントを解説している。",
+   "category": "お店・ブランド",
+   "axis": "new",
+   "things": [],
+   "importance": 3
+  },
+  {
+   "id": "48089dd488f83895",
+   "url": "https://news.yahoo.co.jp/articles/1a69908acb16631ea073720787e0510376c14d26",
+   "title_original": "100均セリアのパラコードを平編みしながら、文字ビーズを1つずつ通していくと……名前入りのキーホルダーに「これ作りたい」「わかりやすいです」（LIMO）",
+   "source": "Yahoo!ニュース",
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00015108-toushin-000-1-view.jpg?exp=10800",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-31T07:56:00+00:00",
+   "title_ja": "セリアのパラコードで作る名前入りキーホルダー",
+   "summary_ja": "セリアのパラコードを平編みし、文字ビーズを1つずつ通していくことでオリジナルの名前入りキーホルダーが作れる。簡単に作れて可愛いと注目を集めているアレンジ方法。",
+   "category": "ファッション・小物",
+   "axis": "use",
+   "things": [
+    "パラコード",
+    "文字ビーズ",
+    "キーホルダー"
+   ],
+   "importance": 4
+  },
+  {
+   "id": "70be84bc96b66d56",
+   "url": "https://limo.media/articles/-/154728",
+   "title_original": "100均セリアの材料3つで作る、パラコードの「ネームキーホルダー」！文字ビーズを編み込んで名前入りに",
+   "source": "LIMO | くらしとお金の経済メディア",
+   "image": "https://img.limo.media/mw/8981695fba22dd0e33b4ec9b280edfc3108244.jpg?v=3&variant=ogp",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-31T07:56:00+00:00",
+   "title_ja": "セリアの材料3つで作るネームキーホルダーの作り方",
+   "summary_ja": "セリアの材料を3つ使い、パラコードを編み込んで名前入りのネームキーホルダーを作る方法を紹介。文字ビーズを組み込むことで、自分だけのオリジナルアイテムが手軽に作れる。",
+   "category": "ファッション・小物",
+   "axis": "use",
+   "things": [
+    "パラコード",
+    "文字ビーズ",
+    "キーホルダー"
+   ],
+   "importance": 4
   },
   {
    "id": "0b002ff8b2027873",
@@ -778,6 +960,24 @@
    "importance": 4
   },
   {
+   "id": "5d0550d9d0f4ff32",
+   "url": "https://news.livedoor.com/article/detail/33192733",
+   "title_original": "ダイソーのこれ考えた人に感謝！調理中のイラッ…をなくしてくれる！ストレス知らずなツール置き",
+   "source": "ライブドアニュース",
+   "image": "",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-30T23:00:00+00:00",
+   "title_ja": "ダイソー新発売ツール置きで調理中のイラッと解消",
+   "summary_ja": "ダイソーから新しく登場したツール置きは、調理中に調理器具が散らばるのを防ぎ、作業ストレスを減らす設計となっています。",
+   "category": "キッチン",
+   "axis": "new",
+   "things": [
+    "ツール置き"
+   ],
+   "importance": 4
+  },
+  {
    "id": "5bd397ec58c8043e",
    "url": "https://note.com/ique_from_yuu/n/nbe3711a0061f",
    "title_original": "100円ショップのカレンダーで作る、カオス手帳",
@@ -1029,6 +1229,24 @@
    "category": "その他",
    "axis": "new",
    "things": [],
+   "importance": 3
+  },
+  {
+   "id": "1818eab913086690",
+   "url": "https://nlab.itmedia.co.jp/cont/articles/4164282",
+   "title_original": "ダブルクリップがカーテン留めやペンホルダーに！ 暮らしに役立つ活用法5選（1/2） | ライフハック ねとらぼ",
+   "source": "ねとらぼ",
+   "image": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1798025757_eyecatch.jpg",
+   "media": "news",
+   "region": "国内",
+   "published": "2026-12-30T10:30:00+00:00",
+   "title_ja": "ダブルクリップ活用法5選：カーテン留めやペンホルダーに",
+   "summary_ja": "ダブルクリップを使った暮らしの便利術を5つ紹介。カーテンの固定やペンのホルダーなど、身近なアイテムの活用法が分かります。",
+   "category": "収納・整理",
+   "axis": "use",
+   "things": [
+    "ダブルクリップ"
+   ],
    "importance": 3
   },
   {
@@ -6933,40 +7151,6 @@
    "importance": 3
   },
   {
-   "id": "aa08cadb996a7454",
-   "url": "https://note.com/abyss_chan/n/nea239a81385a",
-   "title_original": "ｺﾝﾋﾞﾆ＆ﾀﾞｲｿｰで証明写真",
-   "source": "note #ダイソー",
-   "image": "https://assets.st-note.com/production/uploads/images/354772805/rectangle_large_type_2_fe6d9e04de6817f38adebd2d395b5ce6.jpeg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-24T03:50:50+00:00",
-   "title_ja": "ダイソーでもできる証明写真の印刷方法",
-   "summary_ja": "コンビニだけでなくダイソーでも証明写真を印刷できることを紹介しています。手持ちの写真データを使って手軽にプリントしたい場合に便利な活用方法です。",
-   "category": "その他",
-   "axis": "use",
-   "things": [],
-   "importance": 2
-  },
-  {
-   "id": "ec4d3ed44f0f2753",
-   "url": "https://note.com/lucid_salvia7925/n/ne8d8dd9ed9af",
-   "title_original": "【建築学生必見】模型代に1万円かかった僕がおすすめする100均アイテム5選",
-   "source": "note #100均",
-   "image": "https://assets.st-note.com/production/uploads/images/354763895/rectangle_large_type_2_145593aafe4247693589df7742bc4b0e.jpg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-24T03:28:45+00:00",
-   "title_ja": "建築模型の制作費を抑える100均アイテム活用術",
-   "summary_ja": "模型代に悩む建築学生に向けて、100均のカラーボードなどのアイテムを建築模型の制作に代用するコツを紹介しています。検討段階のスタディ模型で材料費を節約したい場合に役立ちます。",
-   "category": "文具・手帳",
-   "axis": "use",
-   "things": [
-    "カラーボード"
-   ],
-   "importance": 3
-  },
-  {
    "id": "4241321adf463867",
    "url": "https://grapee.jp/lifehack/100yen-shop/2393416",
    "title_original": "冷蔵庫横に吊るせる『ミニバインダー』 セリア110円の50枚入りが「使い勝手も優秀」",
@@ -7015,24 +7199,6 @@
    "axis": "new",
    "things": [],
    "importance": 4
-  },
-  {
-   "id": "57db1448eaf7c82c",
-   "url": "https://note.com/haru_tamago_note/n/nbc0066495948",
-   "title_original": "子どもの片付けをGeminiで100均550円設計【印刷ラベル付】",
-   "source": "note #100均",
-   "image": "https://assets.st-note.com/production/uploads/images/354731821/rectangle_large_type_2_4329d2581b4f8fa674d028c4f35ad9cd.jpeg?fit=bounds&quality=85&width=1280",
-   "media": "blog",
-   "region": "国内",
-   "published": "2026-12-24T03:00:00+00:00",
-   "title_ja": "セリア等のアイテムを使い550円で子供の片付け環境を構築",
-   "summary_ja": "兼業主夫がAIを活用し、100円ショップのアイテムを使って子どものおもちゃやプリントの片付けを550円で設計する方法を紹介しています。印刷ラベル付きです。",
-   "category": "収納・整理",
-   "axis": "use",
-   "things": [
-    "印刷ラベル"
-   ],
-   "importance": 3
   },
   {
    "id": "92e51b2bb6f54cbf",
@@ -7197,166 +7363,6 @@
    "axis": "use",
    "things": [
     "仕切り"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "93f7678ef00ec082",
-   "url": "https://www.chiba-tv.com/plus/detail/2026122352345",
-   "title_original": "【セリア】推し活ポーチに100均のフタを2つ貼るだけ！ティッシュもシートも秒で出せる最強ケースが完成♡",
-   "source": "千葉テレビ放送株式会社",
-   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1508601950855235157/origin_1.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-23T22:45:50+00:00",
-   "title_ja": "セリアのフタで作る推し活ポーチ",
-   "summary_ja": "セリアで購入できる100円のフタを2枚貼り付けるだけで、ティッシュやシートがすぐに取り出せる推し活用ポーチが完成します。簡単DIYでファン活動を快適に。",
-   "category": "ファッション・小物",
-   "axis": "use",
-   "things": [
-    "フタ"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "0aa112bc3df500ba",
-   "url": "https://news.livedoor.com/article/detail/33140311",
-   "title_original": "ダイソーのティンクルアイペンシルが優秀すぎる！ボビイブラウンと比較してわかった実力",
-   "source": "ライブドアニュース",
-   "image": "",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-23T22:30:00+00:00",
-   "title_ja": "ダイソーのアイペンシルとボビイブラウンを比較",
-   "summary_ja": "ダイソーのティンクルアイペンシルとボビイブラウンを比較して実力を検証した記事。コスパの良いコスメの実力を確かめたい人におすすめの使い方情報。",
-   "category": "コスメ・美容",
-   "axis": "use",
-   "things": [
-    "ティンクルアイペンシル"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "1954fdc73caeea53",
-   "url": "https://news.livedoor.com/article/image_detail/33140005/?img_id=58484237",
-   "title_original": "【画像】【3COINS】「ひも付きロールポリ袋」はLサイズも便利！冬のお出かけで役立つ“2つの使い方” 11/11",
-   "source": "ライブドアニュース",
-   "image": "https://image.news.livedoor.com/newsimage/stf/0/4/04f9d_1899_683d4e0a7fb669f8cfc88290c7654ac7.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-23T21:03:00+00:00",
-   "title_ja": "3COINSのひも付きロールポリ袋Lサイズをお出かけで使う便利テク",
-   "summary_ja": "3COINSで販売されている「ひも付きロールポリ袋」のLサイズについて、冬のお出かけ時に役立つ2つの使い方が紹介されています。持ち手が付いた仕様で、お出かけ時のゴミ箱や荷物整理などに活用できます。",
-   "category": "掃除・洗濯",
-   "axis": "use",
-   "things": [
-    "ひも付きロールポリ袋"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "c88070f6793c9816",
-   "url": "https://news.livedoor.com/topics/detail/33140005",
-   "title_original": "【3COINS】「ひも付きロールポリ袋」はLサイズも便利！冬のお出かけで役立つ“2つの使い方” (2026年12月24日掲載)",
-   "source": "ライブドアニュース",
-   "image": "",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-23T21:03:00+00:00",
-   "title_ja": "3COINSのひも付きロールポリ袋Lサイズ活用法",
-   "summary_ja": "3COINSで販売中のひも付きロールポリ袋Lサイズが登場し、冬のお出かけで便利な2つの具体的な使い方を提案している。例えば、荷物のまとめや防寒対策に活用できる。",
-   "category": "収納・整理",
-   "axis": "use",
-   "things": [
-    "ひも付きロールポリ袋"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "979bac3352acda10",
-   "url": "https://yomuno.jp/posts/145809",
-   "title_original": "【セリア】旅行や防災に！買ってよかったおすすめ「トラベルグッズ」4選",
-   "source": "ヨムーノ",
-   "image": "https://image.yomuno.jp/store/article/header_image/large-67fb4e5c3a515eeaaa9472cab8308609.jpeg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-23T20:03:14+00:00",
-   "title_ja": "セリアのおすすめトラベルグッズ4選",
-   "summary_ja": "旅行や防災で役立つセリアのトラベルグッズ4選を紹介。買ってよかった便利なアイテムの活用方法が分かる内容。",
-   "category": "ファッション・小物",
-   "axis": "use",
-   "things": [
-    "トラベルグッズ"
-   ],
-   "importance": 4
-  },
-  {
-   "id": "7fabf60cf8194245",
-   "url": "https://my-best.com/24326",
-   "title_original": "iPhone12用フィルムのおすすめ人気ランキング【2026年12月】",
-   "source": "マイベスト",
-   "image": "https://img.my-best.com/contents/b5ed6ef1bf5991e3b76e2b9ac9ad78eb.jpg?ixlib=rails-4.3.1&q=70&lossless=0&w=1200&h=900&fit=crop&s=b20964f90b3d5869e593c43abefa3ada",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-23T15:00:00+00:00",
-   "title_ja": "マイベストが選ぶiPhone12用フィルムのおすすめ",
-   "summary_ja": "マイベストで公開されたiPhone12用フィルムのおすすめ人気ランキングを紹介する記事。スマートフォン画面を保護するための定番アクセサリとして活用できる。",
-   "category": "スマホ・ガジェット",
-   "axis": "use",
-   "things": [
-    "フィルム"
-   ],
-   "importance": 3
-  },
-  {
-   "id": "df3c72c06d0dcd5e",
-   "url": "https://st.benesse.ne.jp/ikuji/content/?id=222439",
-   "title_original": "3COINS「こんなの探してた」「コーデのアクセントに◎」話題のファッショングッズ4選",
-   "source": "たまひよ",
-   "image": "https://img.benesse-cms.jp/tamahiyo/item/image/normal/resized/resized_e2ee8aa8-3d8d-4fb1-8f5a-73a3d1ad6835.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-23T15:00:00+00:00",
-   "title_ja": "3COINSで話題のファッショングッズ4選！アクセントになる注目アイテム",
-   "summary_ja": "3COINSで注目を集めているおすすめのファッショングッズ4選を紹介します。コーディネートのアクセントとして活躍する、おしゃれで実用的なファッション小物が揃っています。",
-   "category": "ファッション・小物",
-   "axis": "new",
-   "things": [],
-   "importance": 3
-  },
-  {
-   "id": "a9ac8636aec1f25a",
-   "url": "https://www.walkerplus.com/article/1268154/image14669462.html",
-   "title_original": "画像17 / 21＞セリアで「ピングー」の最新グッズ発見！キッチン用品から文具、デコアイテムまでぜ～んぶ110円",
-   "source": "ウォーカープラス",
-   "image": "https://news.walkerplus.com/article/1268154/14669475_615.jpg",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-23T13:06:05+00:00",
-   "title_ja": "セリアで登場したピングー最新グッズが全品110円",
-   "summary_ja": "セリアで新たに発売されたピングーの最新グッズが、キッチン用品、文具、デコアイテムなど全品110円で購入できることが発表された。",
-   "category": "キャラクター・コラボ",
-   "axis": "new",
-   "things": [],
-   "importance": 4
-  },
-  {
-   "id": "a468220eaa556f0b",
-   "url": "https://limo.media/articles/-/152334",
-   "title_original": "【100均DIY】ダイソーの突っ張り棒にモールを巻いて 工具なしで廊下の上を飾るクリスマスのリボン",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "image": "https://img.limo.media/mw/631eeab2e617480637def3336c2ebddc100911.jpg?v=3&variant=ogp",
-   "media": "news",
-   "region": "国内",
-   "published": "2026-12-23T13:04:00+00:00",
-   "title_ja": "ダイソーの突っ張り棒を活用して工具なしで廊下をクリスマス風に飾るDIY",
-   "summary_ja": "ダイソーの突っ張り棒にモールを巻き付け、工具を使わずに廊下の上をクリスマスのリボンで装飾するDIYアイデアを紹介しています。手軽なお部屋の空間デコレーション方法を工夫しています。",
-   "category": "インテリア・季節",
-   "axis": "use",
-   "things": [
-    "突っ張り棒",
-    "モール",
-    "リボン"
    ],
    "importance": 3
   }
